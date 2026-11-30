@@ -33,6 +33,46 @@
   ],
   "redirects": [
     {
+      "source": "/blog/b2b-demo-requests-fail-attended-meetings-621",
+      "destination": "/blog/b2b-demo-requests-fail-attended-meetings-599",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-much-does-a-custom-b2b-website-actually-cost-in-2026",
+      "destination": "/blog/how-much-custom-b2b-website-costs-2026",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/replace-12-field-forms-frictionless-react-qualification-333",
+      "destination": "/blog/why-saas-website-not-converting",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/replace-12-field-forms-frictionless-react-qualification-377",
+      "destination": "/blog/why-saas-website-not-converting",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/why-clear-starting-pricing-benchmarks-increase-rfqs-857",
+      "destination": "/blog/why-contact-sales-for-pricing-destroys-conversions-336",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/why-clear-starting-pricing-benchmarks-increase-rfqs-901",
+      "destination": "/blog/why-contact-sales-for-pricing-destroys-conversions-336",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/nextjs-app-router-outperforms-webflow-scale-737",
+      "destination": "/blog/custom-vs-template-b2b-websites-cost-outcome",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/nextjs-app-router-outperforms-webflow-scale-803",
+      "destination": "/blog/custom-vs-template-b2b-websites-cost-outcome",
+      "statusCode": 301
+    },
+    {
       "source": "/blog/category/nutraceuticals-wellness-brands",
       "destination": "/blog",
       "statusCode": 301

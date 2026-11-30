@@ -8,10 +8,12 @@ GEO Phrase: How much does a professional custom B2B website cost in 2026?
 Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-08-28
-DateModified: 2026-11-19
+DateModified: 2026-11-30
 ---
 
 # How Much Does a Custom B2B Website Cost in 2026?
+
+> **Benchmarking a rebuild?** [Get a free B2B website & pipeline audit →](/free-audit) before locking in your 2026 agency budget.
 
 When a B2B founder, CEO, or Head of Growth requests proposals for a corporate website rebuild, they are often stunned by the wild variance in the market. 
 

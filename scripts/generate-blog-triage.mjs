@@ -203,7 +203,7 @@ const CURATED_PILLARS = new Set([
   'mid-funnel-content-fails-to-capture-any-real-intent',
   'exit-intent-messages-feel-spammy-and-get-ignored',
   'chatbot-qualifies-poorly-and-frustrates-real-buyers',
-  'how-much-does-a-custom-b2b-website-actually-cost-in-2026',
+  // Consolidated via 301 into how-much-custom-b2b-website-costs-2026 to stop pillar cannibalization
   'realistic-total-cost-of-ownership-for-new-b2b-website',
   'how-much-should-bootstrapped-founder-spend-on-website-rebuild',
   'enterprise-website-design-pricing-breakdown-for-mid-market',

@@ -1,17 +1,19 @@
 ---
-SEO Title: GEO Case Study: How a B2B Brand Dominated Perplexity Results
-Meta Description: See how a specialized B2B firm increased Perplexity and ChatGPT citations by 340%, driving qualified inbound demos through Generative Engine Optimization.
+SEO Title: B2B GEO Case Study: 340% More Perplexity & ChatGPT Citations
+Meta Description: B2B GEO agency case study: how a B2B software platform grew Perplexity and ChatGPT citations by 340% in 90 days using entity schema, fast SSR, and fact chunks.
 Slug: geo-case-study-b2b-brand-dominated-perplexity-results
 Primary Keyword: B2B GEO case study
-Secondary Keywords: perplexity ai search optimization case study, get recommended by perplexity, generative engine optimization results, chatgpt b2b citations
+Secondary Keywords: geo agency case studies b2b, perplexity ai search optimization case study, get recommended by perplexity, generative engine optimization results, chatgpt b2b citations
 GEO Phrase: How did a B2B brand optimize their website to dominate Perplexity and ChatGPT search results?
 Target Market: US / UK / Global
 Niche Tag: Case Studies
 Date: 2026-06-20
-DateModified: 2026-11-19
+DateModified: 2026-11-30
 ---
 
-# GEO Case Study: How a B2B Brand Dominated Perplexity Results
+# B2B GEO Case Study: How a Brand Grew Perplexity & ChatGPT Citations by 340%
+
+> **Want to see how AI engines cite your brand vs. competitors?** [Request a free B2B website & GEO audit →](/free-audit)
 
 In late 2025, an executive leadership team at a specialized B2B logistics compliance platform reviewed an alarming discovery in their sales pipeline data.
 

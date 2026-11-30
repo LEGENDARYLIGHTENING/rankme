@@ -189,7 +189,7 @@ async function runPrebuildChecks() {
       const files = walkFiles(fullSd, ['.js', '.jsx', '.json', '.md']);
       for (const file of files) {
         const rel = path.relative(rootDir, file);
-        if (rel === 'src/data/goneSlugs.json') continue;
+        if (rel === 'src/data/goneSlugs.json' || rel === 'src/data/legacyRedirects.json') continue;
         const txt = fs.readFileSync(file, 'utf8');
         for (const m of txt.matchAll(/\/blog\/([a-z0-9-]+)/gi)) {
           if (blockedSlugs.has(m[1])) {
