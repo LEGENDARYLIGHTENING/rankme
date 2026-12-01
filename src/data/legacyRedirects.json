@@ -1,5 +1,20 @@
 [
   {
+    "source": "/blog/b2b-pricing-page-bounces-high-intent-buyers-376",
+    "destination": "/blog/b2b-pricing-page-bounces-high-intent-buyers-332",
+    "statusCode": 301
+  },
+  {
+    "source": "/blog/anatomy-high-margin-b2b-case-study-page-379",
+    "destination": "/blog/anatomy-high-margin-b2b-case-study-page-335",
+    "statusCode": 301
+  },
+  {
+    "source": "/blog/why-contact-sales-for-pricing-destroys-conversions-358",
+    "destination": "/blog/why-contact-sales-for-pricing-destroys-conversions-336",
+    "statusCode": 301
+  },
+  {
     "source": "/blog/b2b-demo-requests-fail-attended-meetings-621",
     "destination": "/blog/b2b-demo-requests-fail-attended-meetings-599",
     "statusCode": 301
