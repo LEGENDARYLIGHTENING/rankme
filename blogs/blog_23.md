@@ -17,7 +17,7 @@ For venture-backed and bootstrapped B2B SaaS companies alike, the customer acqui
 
 Google Ads cost-per-click rates in competitive SaaS categories regularly exceed $90, driving Customer Acquisition Costs (CAC) past payback horizons. Review platform bids on Capterra and G2 continue to escalate. Meanwhile, traditional SEO traffic is eroding as Google injects AI Overviews above organic search results. 
 
-Simultaneously, enterprise procurement teams are bypassing classic search engines entirely. When a Chief Technology Officer or VP of Finance evaluates new software vendors, they prompt conversational AI engines like Perplexity, ChatGPT, Claude, and Google AI Overviews to compare feature sets, audit SOC 2 compliance, analyze pricing models, and recommend shortlist candidates.
+Simultaneously, enterprise procurement teams are bypassing classic search engines entirely. When a Chief Technology Officer or VP of Finance evaluates new software vendors, they prompt conversational AI engines like Perplexity, ChatGPT, Claude, and Google AI Overviews to compare feature sets, audit SOC 2 compliance, analyze pricing models, and recommend shortlist candidates—making [systematic AI brand mention monitoring](/blog/monitoring-ai-search-mentions-b2b-brand) essential for visibility.
 
 The SaaS companies that establish dominant entity authority in AI search today will lock in category leadership for the next three to five years. Those that delay will find themselves completely excluded from generative shortlists.
 

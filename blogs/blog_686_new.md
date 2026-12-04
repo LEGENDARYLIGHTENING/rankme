@@ -1,5 +1,6 @@
 ---
-SEO Title: Contract Terms Every Founder Must Insist On Before Hiring an
+SEO Title: Contract Terms Every Founder Must Insist On Before Hiring an Agency
+SeoTitle: Contract Terms Founders Must Require Before Hiring Agencies
 Meta Description: Contract Terms Every Founder Must Insist On Before Hiring an Agency. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
 Slug: contract-terms-every-founder-must-insist-on-agency-686
 Primary Keyword: contract terms founder insist before hiring agency

@@ -1,5 +1,6 @@
 ---
 SEO Title: Why Most B2B Websites Fail to Convert International Buyers (and How to Fix Yours)
+SeoTitle: Why Most B2B Websites Fail to Convert International Buyers
 Meta Description: Generating international traffic but no qualified leads? Discover exactly why B2B websites fail to convert foreign enterprise buyers and the strategic frameworks needed to fix it.
 Slug: why-b2b-websites-fail-to-convert-international
 Primary Keyword: Why Most B2B Websites Fail to Convert International Buyers (and How to Fix Yours)

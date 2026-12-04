@@ -1,5 +1,6 @@
 ---
 SEO Title: Choosing the Right Nutraceutical Contract Manufacturing Partner
+SeoTitle: Choosing a Nutraceutical Contract Manufacturing Partner
 Meta Description: Learn how to select a reliable nutraceutical contract manufacturing partner to scale your supplement brand effectively across the US and EU markets.
 Slug: nutraceutical-contract-manufacturing-partner
 Primary Keyword: nutraceutical contract manufacturing

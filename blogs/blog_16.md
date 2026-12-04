@@ -21,7 +21,7 @@ When an enterprise procurement director uses an AI engine such as Perplexity, Ch
 
 If marketing leadership attempts to **measure GEO success** using legacy pageview and traffic volume metrics, they will draw dangerously flawed conclusions. A company could experience a 20% drop in overall organic website visits while simultaneously doubling its qualified enterprise sales pipeline because high-intent buyers are receiving validated recommendations directly from generative models.
 
-To evaluate digital capital allocation accurately, B2B executives must adopt a new measurement paradigm. Here are the definitive **B2B GEO metrics** and performance indicators required to track generative visibility and demonstrate tangible commercial ROI.
+To evaluate digital capital allocation accurately, B2B executives must adopt a new measurement paradigm. Here are the definitive **B2B GEO metrics** and performance indicators—starting with [monitoring AI search mentions for your B2B brand](/blog/monitoring-ai-search-mentions-b2b-brand)—required to track generative visibility and demonstrate tangible commercial ROI.
 
 ---
 

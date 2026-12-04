@@ -1,5 +1,6 @@
 ---
 SEO Title: How Export Compliance Consultants Protect Your International Shipments
+SeoTitle: How Export Compliance Consultants Protect Global Shipments
 Meta Description: Export compliance consultants help manufacturers avoid costly shipment delays and sanctions violations. Learn what they do and when to hire one.
 Slug: export-compliance-consultants-international-shipments
 Primary Keyword: export compliance consultants

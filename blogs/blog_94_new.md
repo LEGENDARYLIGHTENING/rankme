@@ -24,7 +24,7 @@ When a Head of Global Sourcing in London, Frankfurt, or Chicago evaluates an ove
 
 To dominate cross-border supply chain procurement, industrial exporters must weaponize local SEO.
 
-Here is the operational blueprint for deploying local search architecture to establish cross-border trust and capture high-margin international export contracts.
+Here is the operational blueprint for deploying local search architecture alongside proven [manufacturer export lead generation tactics](/blog/export-lead-generation-tactics-manufacturers) to establish cross-border trust and capture high-margin international export contracts.
 
 ---
 

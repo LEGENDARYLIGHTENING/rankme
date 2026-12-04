@@ -61,7 +61,7 @@ When you hand those designs to a developer, you discover that the animations req
 ### Trap 3: The Post-Launch Traffic Collapse (Ignoring Redirects)
 The most catastrophic mistake in web redesigns occurs when an agency launches a visually stunning new site without conducting a rigorous **301 redirect audit**. 
 
-They change URL slugs, delete old blog posts, and alter page structures without mapping legacy URLs. Google crawls the new site, encounters hundreds of 404 errors, and your organic search rankings collapse by 50% to 80% overnight.
+They change URL slugs, delete old blog posts, and alter page structures without [mapping legacy URLs during a site migration](/blog/website-migration-guide-growing-b2b-companies). Google crawls the new site, encounters hundreds of 404 errors, and your organic search rankings collapse by 50% to 80% overnight.
 
 **The Fix:** Demand a formal **301 Redirect Mapping Protocol** in your contract scope. Every single historical URL with existing Google search authority must be mapped with a single-hop 301 redirect to its exact canonical destination, with zero redirect chains or loops.
 

@@ -1,5 +1,6 @@
 ---
 SEO Title: OEM Manufacturing Services: What Procurement Teams Need to Know
+SeoTitle: OEM Manufacturing Services: A Guide for Procurement Teams
 Meta Description: Need reliable OEM manufacturing services? Learn how scaling hardware startups vet partners, manage risks, and build resilient production lines for the US, UK, and Australia.
 Slug: oem-manufacturing-services-procurement
 Primary Keyword: OEM manufacturing services

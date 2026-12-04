@@ -94,7 +94,7 @@ Your marketing team writes content, updates case studies, and edits landing page
 
 The moment they click "Publish," an automated edge webhook triggers a static revalidation. The custom React frontend compiles the page in seconds and deploys it to hundreds of global CDN edge servers.
 
-Marketing gets the intuitive visual editing interface they love, while executive leadership gets the enterprise speed, ironclad security, and conversion velocity they require.
+Marketing gets the intuitive visual editing interface they love, while executive leadership gets the enterprise speed, ironclad security, and conversion velocity they require. For teams planning the move away from legacy CMS setups, our [B2B website migration guide](/blog/website-migration-guide-growing-b2b-companies) outlines how to transition platforms without losing organic visibility.
 
 ---
 

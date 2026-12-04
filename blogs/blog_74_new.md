@@ -1,5 +1,6 @@
 ---
 SEO Title: Headless CMS vs Traditional for B2B: Which Delivers Better ROI?
+SeoTitle: Headless CMS vs Traditional for B2B Websites: ROI Guide
 Meta Description: Plain-English guide to Headless CMS vs Traditional CMS for B2B executives. Discover the speed, security, and content editing ROI of decoupled architectures.
 Slug: headless-cms-vs-traditional-for-b2b-websites
 Primary Keyword: headless cms vs traditional for b2b websites

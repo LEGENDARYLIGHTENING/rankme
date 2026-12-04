@@ -1,5 +1,6 @@
 ---
 SEO Title: Difference Between Ranking For Information And Ranking For Buyers
+SeoTitle: Ranking for Information vs Ranking for Enterprise Buyers
 Meta Description: Difference Between Ranking For Information And Ranking For Buyers. Learn how B2B founders fix pipeline leakage, page speed, and conversion friction to gene
 Slug: difference-between-ranking-for-information-and-ranking-for-buyers
 Primary Keyword: informational vs buyer intent ranking

@@ -1,5 +1,6 @@
 ---
 SEO Title: Why Cheap Web Agencies Cost $100k+ in Lost Enterprise Pipeline
+SeoTitle: Why Cheap Web Agencies Cost $100k+ in Lost B2B Pipeline
 Meta Description: The $4,000 agency quote looks tempting until you calculate the lost pipeline. Discover the true multi-year cost of cheap B2B websites and how to avoid them.
 Slug: cheap-web-agencies-cost-100k-lost-pipeline-328
 Primary Keyword: why cheap web agencies cost 100k lost pipeline

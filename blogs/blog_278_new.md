@@ -18,7 +18,7 @@ A successful launch modernizes your brand, accelerates page speed, and expands o
 
 In enterprise software and B2B services, traffic drops following a redesign are never "bad luck"; they are the predictable result of omitting forensic pre-launch and post-launch technical audits.
 
-Here is the operational checklist for executing a zero-loss technical SEO migration protocol before and after deploying a new web platform.
+Here is the operational checklist for executing a zero-loss [technical website migration for growing B2B companies](/blog/website-migration-guide-growing-b2b-companies) before and after deploying a new web platform.
 
 ---
 

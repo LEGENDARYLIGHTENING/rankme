@@ -114,7 +114,7 @@ Short booking horizons preserve emotional urgency and maintain demo attendance r
 
 ## 4. Phase 4: Pre-Launch & Post-Launch SEO Governance
 
-The most catastrophic risk of a website redesign is the post-launch traffic collapse caused by careless SEO migration:
+The most catastrophic risk of a website redesign is the post-launch traffic collapse caused by a careless [B2B website migration](/blog/website-migration-guide-growing-b2b-companies):
 
 ```
 +-------------------------------------------------------------------------------+

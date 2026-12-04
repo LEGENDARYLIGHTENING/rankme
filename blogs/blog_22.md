@@ -21,7 +21,7 @@ However, the rapid adoption of Generative Engine Optimization (GEO) has exposed 
 
 When an enterprise procurement director asks an AI engine like Perplexity, ChatGPT, Claude, or Google AI Overviews to resolve a high-stakes technical or commercial question, the engine does not seek a polite summary of existing public knowledge. To prevent hallucination, minimize liability, and deliver factual utility, the AI's retrieval algorithms actively filter out secondary aggregators and hunt for *primary-source authority*.
 
-If your website merely re-packages what industry analysts or competitor blogs have already stated, you are invisible to generative search. To capture dominant citation share, you must become the definitive primary source. Here is the executive blueprint for **creating source-authoritative content for AI systems** that large language models cite as undeniable ground truth.
+If your website merely re-packages what industry analysts or competitor blogs have already stated, that visibility gap becomes obvious once you see [how to track AI search mentions of your brand](/blog/monitoring-ai-search-mentions-b2b-brand). To capture dominant citation share, you must become the definitive primary source. Here is the executive blueprint for **creating source-authoritative content for AI systems** that large language models cite as undeniable ground truth.
 
 ---
 

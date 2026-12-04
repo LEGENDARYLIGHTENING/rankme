@@ -16,7 +16,7 @@ UK exporters in 2026 are operating in the most complex regulatory environment si
 
 The result is predictable: delayed shipments, unexpected duty costs, failed customs entries, and in the worst cases, penalties from HMRC or the Export Control Joint Unit. None of these outcomes are inevitable - they are the result of running an export operation without a current, properly documented compliance framework.
 
-This post gives UK exporters a practical international trade compliance checklist for 2026 - covering customs documentation, sanctions screening, export licensing, and how to stay compliant when shipping to EU, Middle East, and US markets. Use it as an audit tool against your current processes.
+This post gives UK exporters a practical international trade compliance checklist for 2026 - covering customs documentation, sanctions screening, export licensing, and how to stay compliant when shipping to EU, Middle East, and US markets. Use it alongside your [industrial export lead generation playbook](/blog/export-lead-generation-tactics-manufacturers) as an audit tool against your current processes.
 
 ---
 

@@ -1,5 +1,6 @@
 ---
 SEO Title: How To Evaluate Agency Past Work Beyond Attractive Screenshots
+SeoTitle: Evaluate Agency Past Work Beyond Attractive Screenshots
 Meta Description: How To Evaluate Agency Past Work Beyond Attractive Screenshots. Learn how B2B founders fix pipeline leakage, page speed, and conversion friction to generat
 Slug: how-to-evaluate-agency-past-work-beyond-attractive-screenshots
 Primary Keyword: evaluate agency past work results

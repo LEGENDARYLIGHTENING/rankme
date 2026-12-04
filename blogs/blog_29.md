@@ -25,7 +25,7 @@ When an overseas procurement team evaluating a $250,000 component run searches f
 
 If your website is an ancient, 10-year-old brochure with broken mobile layouts, scanned PDF catalogs, and a generic "Contact Us" email link, you are disqualified before you ever know you were considered.
 
-This guide details the modern **manufacturing RFQ generation** playbook. We examine how industrial buyers evaluate suppliers online, how to structure digital capability pages, and how to engineer an inbound quote engine that predictably captures high-margin industrial contracts.
+This guide details the modern **manufacturing RFQ generation** playbook. We examine how industrial buyers evaluate suppliers online, how to structure digital capability pages, and how to pair [export lead generation tactics for manufacturers](/blog/export-lead-generation-tactics-manufacturers) with an inbound quote engine that captures high-margin industrial contracts.
 
 ---
 

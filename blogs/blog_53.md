@@ -22,7 +22,7 @@ This post covers how to find, vet, and manage contract manufacturing partners fo
 
 ## Why Contract Manufacturing Partner Selection Has Changed in 2026
 
-The post-pandemic sourcing reset has permanently changed how product companies evaluate contract manufacturing partnerships. Near-shoring is real - some US and UK brands have moved production to Mexico, Eastern Europe, or India to reduce supply chain risk. But for electronics contract manufacturing specifically, Asia remains dominant: China, Vietnam, Taiwan, and South Korea account for the majority of global electronics contract production, with Vietnam gaining rapidly as companies diversify away from single-country exposure.
+The post-pandemic sourcing reset has permanently changed how product companies evaluate [OEM manufacturing services and supplier procurement](/blog/oem-manufacturing-services-procurement). Near-shoring is real - some US and UK brands have moved production to Mexico, Eastern Europe, or India to reduce supply chain risk. But for electronics contract manufacturing specifically, Asia remains dominant: China, Vietnam, Taiwan, and South Korea account for the majority of global electronics contract production, with Vietnam gaining rapidly as companies diversify away from single-country exposure.
 
 In 2026, buyers doing AI-assisted supplier searches are asking more specific vetting questions earlier in the process. They want to know about a contract manufacturer's component sourcing relationships, not just their assembly capability. They want audit transparency, not just certification documents. And they want IP protection clauses and technology transfer agreements reviewed before any production data is shared.
 
