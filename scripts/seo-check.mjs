@@ -12,6 +12,8 @@ const sharp = require('sharp');
 const isPostbuild = process.argv.includes('--postbuild');
 const errors = [];
 
+const DANGLING_TITLE_END_RE = /\b(?:for|of|in|on|to|at|by|with|from|into|than|and|or|but|nor|so|yet|a|an|the|that|which|who|whom|whose|your|our|their|my|its|need)\s*$/i;
+
 function fail(msg) {
   errors.push(msg);
 }
@@ -152,6 +154,25 @@ async function runPrebuildChecks() {
     }
   }
 
+  const blogsIndexPath = path.join(rootDir, 'src/data/blogs-index.json');
+  if (fs.existsSync(blogsIndexPath)) {
+    const blogPosts = JSON.parse(fs.readFileSync(blogsIndexPath, 'utf8'));
+    for (const bp of blogPosts) {
+      const cleanFull = (bp.title || '').replace(/\s*\|\s*Rankur\s*$/i, '').trim();
+      if (cleanFull.length > 60 && !bp.seoTitle) {
+        fail(`[T2] Post "${bp.slug}" (${bp.filename}) title is ${cleanFull.length} chars (>60) with no explicit SeoTitle`);
+      }
+      const chosenRaw = bp.seoTitle || cleanFull;
+      const chosenClean = String(chosenRaw).replace(/\s*\|\s*Rankur\s*$/i, '').trim();
+      if (chosenClean.length > 60) {
+        fail(`[T2] Post "${bp.slug}" SeoTitle exceeds 60 chars (${chosenClean.length}): "${chosenClean}"`);
+      }
+      if (DANGLING_TITLE_END_RE.test(chosenClean)) {
+        fail(`[T2] Post "${bp.slug}" title ends on dangling word: "${chosenClean}"`);
+      }
+    }
+  }
+
   // B3 triage CSV existence & >=3 inbound links on kept posts
   const triagePath = path.join(rootDir, 'audit/blog-triage.csv');
   if (!fs.existsSync(triagePath)) {
@@ -172,17 +193,22 @@ async function runPrebuildChecks() {
     }
   }
 
-  // Wave 1 Invariant: Fail if any internal link anywhere points to a 410 or 301 URL
-  const proposalV2Path = path.join(rootDir, 'redirects-proposal-v2.csv');
-  if (fs.existsSync(proposalV2Path)) {
-    const pLines = fs.readFileSync(proposalV2Path, 'utf8').trim().split(/\r?\n/).slice(1);
-    const blockedSlugs = new Set();
-    for (const pl of pLines) {
-      const m = pl.match(/^"([^"]+)","([^"]+)"/);
-      if (m && (m[2] === '410' || m[2] === '301')) {
-        blockedSlugs.add(m[1]);
-      }
+  // Wave 1 Invariant: Fail if any internal link anywhere points to a 410 or 301 blog URL
+  const blockedSlugs = new Set();
+  const gonePath = path.join(rootDir, 'src/data/goneSlugs.json');
+  if (fs.existsSync(gonePath)) {
+    for (const s of JSON.parse(fs.readFileSync(gonePath, 'utf8'))) {
+      if (typeof s === 'string' && !s.includes('/')) blockedSlugs.add(s);
     }
+  }
+  const legacyPath = path.join(rootDir, 'src/data/legacyRedirects.json');
+  if (fs.existsSync(legacyPath)) {
+    for (const r of JSON.parse(fs.readFileSync(legacyPath, 'utf8'))) {
+      const m = r && typeof r.source === 'string' && r.source.match(/^\/blog\/([a-z0-9-]+)$/i);
+      if (m) blockedSlugs.add(m[1]);
+    }
+  }
+  if (blockedSlugs.size > 0) {
     const scanDirs = ['src', 'app', 'blogs'];
     for (const sd of scanDirs) {
       const fullSd = path.join(rootDir, sd);
@@ -455,6 +481,10 @@ function checkBuiltHtmlFile(filePath, relLabel) {
     const ogt = decodeHtmlEntities(ogTitles[0][1]);
     if (t !== ogt) fail(`[T2] title "${t}" !== og:title "${ogt}" in ${relLabel}`);
     if (t.length > 60) fail(`[T2] title length ${t.length} > 60 in ${relLabel}: "${t}"`);
+    const baseTitle = t.replace(/\s*\|\s*Rankur\s*$/i, '').trim();
+    if (DANGLING_TITLE_END_RE.test(baseTitle)) {
+      fail(`[T2] title ends on dangling word in ${relLabel}: "${t}"`);
+    }
   }
 
   if (descs.length !== 1) {
@@ -645,6 +675,7 @@ async function runPostbuildChecks() {
     const rel = path.relative(nextAppDir, full).replace(/\\/g, '/');
     if (noindexCountries.has(rel)) continue;
     if (excludedPrefixes.some((p) => rel === p || rel.startsWith(`${p}/`) || rel === `${p}.html`)) continue;
+    const isCategoryHub = rel.startsWith('blog/category/');
     const html = fs.readFileSync(full, 'utf8');
     if (/\bTODO\b/i.test(html)) {
       fail(`[P0] Rendered page HTML contains "TODO": ${rel}`);
@@ -685,6 +716,7 @@ async function runPostbuildChecks() {
     }
     const rMatch = html.match(/<meta[^>]*name=["']robots["'][^>]*content=["']([^"']+)["']/i);
     if (rMatch && /noindex/i.test(rMatch[1])) continue;
+    if (isCategoryHub) continue; // Live and linked, intentionally excluded from blogs.xml per Fix 3
     const route = rel === 'index.html' ? '' : '/' + rel.replace(/\.html$/, '');
     indexableBuiltSet.add(`https://rankursite.com${route}`);
   }

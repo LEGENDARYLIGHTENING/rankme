@@ -7,6 +7,7 @@ const footerNav = [
   { to: '/case-studies', label: 'Case Studies' },
   { to: '/locations', label: 'Markets' },
   { to: '/about', label: 'About' },
+  { to: '/philosophy', label: 'Philosophy' },
   { to: '/process', label: 'Process' },
   { to: '/certifications', label: 'Certifications' },
 ];

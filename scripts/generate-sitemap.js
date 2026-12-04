@@ -4,8 +4,10 @@ import { fileURLToPath } from 'url';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+const ROOT_DIR = path.resolve(__dirname, '..');
 
 const BASE_URL = 'https://rankursite.com';
+const STATIC_FALLBACK_DATE = '2026-11-28';
 
 const INDEXABLE_COUNTRY_SLUGS = new Set([
   'usa',
@@ -16,32 +18,34 @@ const INDEXABLE_COUNTRY_SLUGS = new Set([
   'saudi-arabia',
 ]);
 
-const coreRoutes = [
-  '/',
-  '/services',
-  '/case-studies',
-  '/about',
-  '/locations',
-  '/philosophy',
-  '/certifications',
-  '/process',
-  '/blog',
-  '/free-audit',
-  '/contact',
-  '/saas-websites',
-  '/privacy',
-  '/terms'
-];
-
-const getTodayDate = () => {
-  const date = new Date();
-  return date.toISOString().split('T')[0];
+// Committed static lastmod map (safe on Vercel shallow clones where prebuild runs)
+// Update a route's date here only when its page content/UI materially changes.
+const CORE_ROUTE_LASTMOD = {
+  '/': '2026-11-28',
+  '/services': '2026-11-28',
+  '/case-studies': '2026-11-28',
+  '/about': '2026-11-28',
+  '/locations': '2026-11-10',
+  '/philosophy': '2026-11-28',
+  '/certifications': '2026-11-28',
+  '/process': '2026-11-28',
+  '/blog': '2026-11-28',
+  '/free-audit': '2026-11-25',
+  '/contact': '2026-11-28',
+  '/saas-websites': '2026-11-28',
+  '/privacy': '2026-11-19',
+  '/terms': '2026-11-19',
 };
 
+const COUNTRY_LASTMOD = '2026-11-28';
+
+const coreRoutes = Object.keys(CORE_ROUTE_LASTMOD);
+
 const getValidDate = (dateString) => {
-  if (!dateString) return getTodayDate();
+  if (!dateString) return STATIC_FALLBACK_DATE;
+  if (/^\d{4}-\d{2}-\d{2}/.test(dateString)) return dateString.slice(0, 10);
   const parsed = Date.parse(dateString);
-  if (isNaN(parsed)) return getTodayDate();
+  if (isNaN(parsed)) return STATIC_FALLBACK_DATE;
   return new Date(parsed).toISOString().split('T')[0];
 };
 
@@ -83,13 +87,13 @@ async function generateSitemap() {
 
   let allValidUrls = [];
 
-  // 1. Generate Core Pages Sitemap
+  // 1. Generate Core Pages Sitemap (committed static lastmod per route)
   const coreUrls = coreRoutes.map(route => {
     const fullUrl = `${BASE_URL}${route === '/' ? '' : route}`;
     allValidUrls.push(fullUrl);
     return {
       url: fullUrl,
-      lastModified: getTodayDate(),
+      lastModified: CORE_ROUTE_LASTMOD[route] || STATIC_FALLBACK_DATE,
       changeFrequency: route === '/' ? 'weekly' : 'monthly',
       priority: route === '/' ? '1.0' : '0.9'
     };
@@ -100,6 +104,7 @@ async function generateSitemap() {
   // 2. Generate Authoritative Country Silos Sitemap (only indexed active hubs)
   let countryUrls = [];
   const countriesPath = path.resolve(__dirname, '../countries.json');
+  const countryLastMod = COUNTRY_LASTMOD;
   let countriesList = [];
   try {
     if (fs.existsSync(countriesPath)) {
@@ -110,7 +115,7 @@ async function generateSitemap() {
         allValidUrls.push(fullUrl);
         return {
           url: fullUrl,
-          lastModified: getTodayDate(),
+          lastModified: countryLastMod,
           changeFrequency: 'weekly',
           priority: '0.85'
         };
@@ -128,7 +133,7 @@ async function generateSitemap() {
     const singleCountryXml = generateXml([
       {
         url: cUrl,
-        lastModified: getTodayDate(),
+        lastModified: countryLastMod,
         changeFrequency: 'weekly',
         priority: '0.85'
       }
@@ -137,7 +142,7 @@ async function generateSitemap() {
   }
   console.log(`✓ Generated ${countriesList.length} individual country sitemaps (uk.xml, usa.xml, etc.)`);
 
-  // 4. Generate Canonical Blogs Sitemap (Category Hubs + Articles)
+  // 4. Generate Canonical Blogs Sitemap (Authoritative KEEP articles only; categories remain live & linked)
   let blogUrls = [];
   try {
     const dataPath = path.resolve(__dirname, '../src/data/blogs-index.json');
@@ -160,19 +165,6 @@ async function generateSitemap() {
 
       const curatedPosts = blogIndex.filter(post => post.slug && (!keepSlugsSet || keepSlugsSet.has(post.slug)));
 
-      // Category hub URLs (ONLY for categories that have at least one keep post)
-      const catSlugs = [...new Set(curatedPosts.map(p => p.categorySlug).filter(Boolean))];
-      for (const cSlug of catSlugs) {
-        const catUrl = `${BASE_URL}/blog/category/${cSlug}`;
-        allValidUrls.push(catUrl);
-        blogUrls.push({
-          url: catUrl,
-          lastModified: getTodayDate(),
-          changeFrequency: 'weekly',
-          priority: '0.75'
-        });
-      }
-
       curatedPosts.forEach(post => {
         const fullUrl = `${BASE_URL}/blog/${post.slug}`;
         allValidUrls.push(fullUrl);
@@ -188,7 +180,7 @@ async function generateSitemap() {
     console.warn('Could not read blog index for sitemap generation:', error.message);
   }
   fs.writeFileSync(path.join(sitemapDir, 'blogs.xml'), generateXml(blogUrls));
-  console.log(`✓ Generated sitemap/blogs.xml (${blogUrls.length} Canonical Blog & Category URLs)`);
+  console.log(`✓ Generated sitemap/blogs.xml (${blogUrls.length} Canonical Blog URLs)`);
 
   // 5. Generate Master Root Sitemap Index
   const masterSitemaps = [

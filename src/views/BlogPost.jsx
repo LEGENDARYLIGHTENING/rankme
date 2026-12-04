@@ -59,11 +59,7 @@ export default function BlogPost({ postMeta, content, relatedPosts }) {
           </Link>
         }
         title={cleanTitle}
-        subtitle={
-          <span>
-            B2B Architectural Breakdown &amp; Strategic Execution Guide
-          </span>
-        }
+        subtitle={postMeta.excerpt || undefined}
       />
 
       <section className="section" id="blog-content" style={{ paddingTop: '2.5rem' }}>
@@ -149,32 +145,6 @@ export default function BlogPost({ postMeta, content, relatedPosts }) {
               )}
             </figure>
           )}
-
-          {/* Executive Key Takeaways / TL;DR Box */}
-          <div className="executive-takeaways-card">
-            <div className="takeaways-header">
-              <div className="takeaways-icon">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
-                </svg>
-              </div>
-              <span className="takeaways-title">Executive Brief · Strategic Takeaways</span>
-            </div>
-            <ul className="takeaways-list">
-              <li>
-                <span className="takeaway-bullet-icon">✓</span>
-                <span><strong>Core Commercial Focus:</strong> Practical strategic analysis on {postMeta.tag} engineered for high-intent B2B search and buyer conversion.</span>
-              </li>
-              <li>
-                <span className="takeaway-bullet-icon">✓</span>
-                <span><strong>Architecture Standard:</strong> Eliminating bloated plugins, fragile templates, and delivering rapid load times that prevent executive buyer drop-offs.</span>
-              </li>
-              <li>
-                <span className="takeaway-bullet-icon">✓</span>
-                <span><strong>Pipeline Impact:</strong> Structuring technical search signals and entity authority to capture qualified inquiries and generative AI answer citations.</span>
-              </li>
-            </ul>
-          </div>
 
           {/* Table of Contents (TOC) */}
           {headings.length > 1 && (

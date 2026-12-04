@@ -39,6 +39,7 @@ export async function generateMetadata({ params }) {
 
   return constructMetadata({
     title: cleanTitle,
+    seoTitle: post.seoTitle || null,
     description: post.excerpt,
     canonical: `/blog/${post.slug}`,
     image: post.image || '/og-image.jpg',

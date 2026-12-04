@@ -149,8 +149,9 @@ const blogIndex = files.map((filename) => {
   function parseLineByLine(startIdx) {
     let i = startIdx;
     const knownKeys = [
-      'seo title', 'meta description', 'slug', 'primary keyword',
-      'secondary keywords', 'geo phrase', 'target market', 'niche tag', 'date'
+      'seo title', 'seotitle', 'meta description', 'slug', 'primary keyword',
+      'secondary keywords', 'geo phrase', 'target market', 'niche tag', 'date',
+      'datemodified', 'date modified'
     ];
     while (i < lines.length) {
       const line = lines[i].trim();
@@ -168,10 +169,13 @@ const blogIndex = files.map((filename) => {
         if (knownKeys.includes(lowerKey) || (i - startIdx < 15 && /^[A-Za-z][a-zA-Z\s]+$/.test(key))) {
           data[key] = value;
           if (lowerKey === 'seo title') data['SEO Title'] = value;
+          if (lowerKey === 'seotitle') data['SeoTitle'] = value;
           if (lowerKey === 'meta description') data['Meta Description'] = value;
           if (lowerKey === 'slug') data['Slug'] = value;
           if (lowerKey === 'niche tag') data['Niche Tag'] = value;
           if (lowerKey === 'date') data['Date'] = value;
+          if (lowerKey === 'datemodified' || lowerKey === 'date modified') data['Date Modified'] = value;
+          if (lowerKey === 'datemodified' || lowerKey === 'date modified') data['Date Modified'] = value;
           i++;
           continue;
         }
@@ -199,10 +203,12 @@ const blogIndex = files.map((filename) => {
           data[key] = value;
           const lowerKey = key.toLowerCase();
           if (lowerKey === 'seo title') data['SEO Title'] = value;
+          if (lowerKey === 'seotitle') data['SeoTitle'] = value;
           if (lowerKey === 'meta description') data['Meta Description'] = value;
           if (lowerKey === 'slug') data['Slug'] = value;
           if (lowerKey === 'niche tag') data['Niche Tag'] = value;
           if (lowerKey === 'date') data['Date'] = value;
+          if (lowerKey === 'datemodified' || lowerKey === 'date modified') data['Date Modified'] = value;
         }
       });
       contentLines = lines.slice(closingIndex + 1);
@@ -280,6 +286,7 @@ const blogIndex = files.map((filename) => {
   return {
     filename,
     title,
+    seoTitle: data['SeoTitle'] || null,
     tag: taxInfo.tag,
     categorySlug: taxInfo.slug,
     lane,

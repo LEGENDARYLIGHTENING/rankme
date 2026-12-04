@@ -1,20 +1,20 @@
-export function fitSeoTitle(rawTitle, maxLen = 60) {
-  let t = String(rawTitle || '').replace(/\s+/g, ' ').trim();
+export function fitSeoTitle(rawTitle, seoTitle = null, maxLen = 60) {
+  if (typeof seoTitle === 'number') {
+    maxLen = seoTitle;
+    seoTitle = null;
+  }
+  const source = seoTitle && String(seoTitle).trim() ? seoTitle : rawTitle;
+  let t = String(source || '').replace(/\s+/g, ' ').trim();
   // Strip any and all trailing "| Rankur" occurrences to avoid double branding
   while (/\s*\|\s*Rankur\s*$/i.test(t)) {
     t = t.replace(/\s*\|\s*Rankur\s*$/i, '').trim();
   }
   const brand = ' | Rankur';
-  const availableLen = maxLen - brand.length;
-  if (t.length <= availableLen) {
+  if (`${t}${brand}`.length <= maxLen) {
     return `${t}${brand}`;
   }
-  // Trim cleanly at word boundary without adding ellipsis or cutting a word
-  const slice = t.slice(0, availableLen);
-  const lastSpace = slice.lastIndexOf(' ');
-  const candidate = lastSpace > Math.floor(availableLen * 0.55) ? slice.slice(0, lastSpace) : slice;
-  const clean = candidate.replace(/[\s:\-,;|/]+$/, '').trim();
-  return `${clean}${brand}`;
+  // Drop the suffix before touching the title itself; never auto-trim mid-phrase
+  return t;
 }
 
 export function fitSeoDescription(rawDesc, maxLen = 155) {
@@ -33,6 +33,7 @@ export function fitSeoDescription(rawDesc, maxLen = 155) {
 
 export function constructMetadata({
   title = 'B2B Web Development, Technical SEO & GEO | Rankur',
+  seoTitle = null,
   description = 'Custom Next.js web platforms, technical SEO, and generative engine optimization for B2B and mission-driven organisations. 100% source code ownership.',
   canonical = 'https://rankursite.com',
   image = 'https://rankursite.com/og-image.jpg',
@@ -53,7 +54,7 @@ export function constructMetadata({
     ? image
     : `https://rankursite.com${image.startsWith('/') ? image : `/${image}`}`;
 
-  const finalTitle = fitSeoTitle(title, 60);
+  const finalTitle = fitSeoTitle(title, seoTitle, 60);
   const finalDesc = fitSeoDescription(description, 155);
   const finalAlt = (imageAlt || finalTitle).trim();
 

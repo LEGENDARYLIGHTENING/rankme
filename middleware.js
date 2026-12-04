@@ -3,6 +3,11 @@ import goneSlugs from './src/data/goneSlugs.json';
 
 const GONE_SLUGS_SET = new Set(goneSlugs);
 
+const GONE_HEADERS = {
+  'Content-Type': 'text/plain; charset=utf-8',
+  'X-Robots-Tag': 'noindex',
+};
+
 export function middleware(request) {
   const { pathname, search } = request.nextUrl;
   const hostname = request.headers.get('host') || '';
@@ -10,17 +15,22 @@ export function middleware(request) {
   const strippedPath =
     pathname !== '/' && pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
 
-  // 0. Serve HTTP 410 Gone for Wave 1 archived blog slugs (data-driven lookup)
+  // 0. Serve HTTP 410 Gone for archived paths, /blog/<gone-slug>, and /blog/<gone-slug>/in/<region> directly
+  const relPath = strippedPath.startsWith('/') ? strippedPath.slice(1) : strippedPath;
+  if (relPath && GONE_SLUGS_SET.has(relPath)) {
+    return new NextResponse('410 Gone', { status: 410, headers: GONE_HEADERS });
+  }
   if (strippedPath.startsWith('/blog/')) {
+    const inMatch = strippedPath.match(/^\/blog\/([^/]+)\/in\/.+$/);
+    if (inMatch) {
+      if (GONE_SLUGS_SET.has(inMatch[1])) {
+        return new NextResponse('410 Gone', { status: 410, headers: GONE_HEADERS });
+      }
+      return NextResponse.redirect(new URL(`/blog/${inMatch[1]}${search}`, request.url), 301);
+    }
     const slug = strippedPath.slice('/blog/'.length);
     if (slug && !slug.includes('/') && GONE_SLUGS_SET.has(slug)) {
-      return new NextResponse('410 Gone', {
-        status: 410,
-        headers: {
-          'Content-Type': 'text/plain; charset=utf-8',
-          'X-Robots-Tag': 'noindex',
-        },
-      });
+      return new NextResponse('410 Gone', { status: 410, headers: GONE_HEADERS });
     }
   }
 

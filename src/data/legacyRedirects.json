@@ -75,8 +75,38 @@
     "statusCode": 301
   },
   {
-    "source": "/blog/:slug/in/:region*",
-    "destination": "/blog/:slug",
+    "source": "/uk/locations",
+    "destination": "/uk",
+    "statusCode": 301
+  },
+  {
+    "source": "/usa/locations",
+    "destination": "/usa",
+    "statusCode": 301
+  },
+  {
+    "source": "/germany/locations",
+    "destination": "/germany",
+    "statusCode": 301
+  },
+  {
+    "source": "/ireland/locations",
+    "destination": "/ireland",
+    "statusCode": 301
+  },
+  {
+    "source": "/australia/locations",
+    "destination": "/australia",
+    "statusCode": 301
+  },
+  {
+    "source": "/our-work/web-design",
+    "destination": "/case-studies",
+    "statusCode": 301
+  },
+  {
+    "source": "/services/b2b-web-design",
+    "destination": "/services",
     "statusCode": 301
   },
   {

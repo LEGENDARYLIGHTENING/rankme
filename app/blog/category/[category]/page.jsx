@@ -11,8 +11,11 @@ const curatedPosts = rawBlogPosts.filter((p) => keepSet.has(p.slug));
 
 const categoryMap = new Map();
 for (const p of curatedPosts) {
-  if (p.categorySlug && p.tag && !categoryMap.has(p.categorySlug)) {
-    categoryMap.set(p.categorySlug, { tag: p.tag, slug: p.categorySlug, image: p.image });
+  if (p.categorySlug && p.tag) {
+    if (!categoryMap.has(p.categorySlug)) {
+      categoryMap.set(p.categorySlug, { tag: p.tag, slug: p.categorySlug, image: p.image, count: 0 });
+    }
+    categoryMap.get(p.categorySlug).count += 1;
   }
 }
 
@@ -33,6 +36,8 @@ export async function generateMetadata({ params }) {
     imageWidth: 1200,
     imageHeight: 630,
     imageAlt: `${cat.tag} Guides | Rankur`,
+    noIndex: cat.count < 3,
+    robotsFollow: true,
   });
 }
 
