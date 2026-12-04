@@ -33,6 +33,11 @@
   ],
   "redirects": [
     {
+      "source": "/ae",
+      "destination": "/uae",
+      "statusCode": 301
+    },
+    {
       "source": "/blog/b2b-pricing-page-bounces-high-intent-buyers-376",
       "destination": "/blog/b2b-pricing-page-bounces-high-intent-buyers-332",
       "statusCode": 301
