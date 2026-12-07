@@ -12,74 +12,116 @@ import CTABlock from '../components/CTABlock';
 import { SeoJsonLd } from '../components/Seo';
 import './Services.css';
 
+const productizedScopes = [
+  {
+    tier: 'Scope 01 · Diagnostic & Cleanup',
+    name: 'Technical SEO, Redirect & Speed Rescue',
+    timeline: '7–10 Business Days · Fixed Scope',
+    summary:
+      'For B2B teams dealing with index bloat, post-redesign ranking drops, canonical conflicts, or sluggish Core Web Vitals on an existing site.',
+    includes: [
+      'Crawl, canonical, 1-hop 301/410 redirect matrix & sitemap parity cleanup',
+      'Core Web Vitals & third-party script main-thread optimization',
+      'Nested Organization, Service, Person & FAQ JSON-LD schema injection',
+      'Consent-gated GA4 conversion event instrumentation',
+    ],
+  },
+  {
+    tier: 'Scope 02 · Flagship Build',
+    name: 'Custom Next.js B2B Web Platform',
+    timeline: '2–4 Weeks · Milestone Sign-Off',
+    summary:
+      'Complete custom Next.js App Router rebuild replacing bloated WordPress or Webflow themes with prerendered edge delivery.',
+    includes: [
+      'Above-the-fold positioning rewrite & commercial capability pages',
+      'Static/SSR Next.js 16 architecture deployed on Vercel Edge',
+      '2-step progressive demo/RFQ forms wired to CRM or email',
+      '100% GitHub repository & IP transfer with automated SEO build checks',
+    ],
+  },
+  {
+    tier: 'Scope 03 · Demand & AI Citations',
+    name: 'Commercial Search & GEO Authority Sprint',
+    timeline: 'Monthly or 90-Day Sprint · Zero Lock-In',
+    summary:
+      'Bottom-of-funnel comparison hubs, migration guides, and structured entity architecture for Google and AI search citations.',
+    includes: [
+      'High-intent comparison, pricing, and alternative landing pages',
+      'Factual answer restructuring & /llms.txt machine-readable index',
+      'Search Console decay tracking & priority page refreshes',
+      'Bi-weekly pipeline & conversion attribution review',
+    ],
+  },
+];
+
 const servicesData = [
   {
     icon: Compass,
-    title: 'Strategic Positioning & Market Authority',
+    title: 'Strategic Positioning & Buyer Clarity',
     badge: 'Discovery & Copy',
     description:
-      'We translate complex technical capabilities into high-trust commercial messaging that commands authority and accelerates executive buying cycles.',
+      'I translate complex technical capabilities into plain-English commercial messaging that clarifies who you serve and accelerates executive evaluation.',
     deliverables: [
-      'Executive Positioning & Competitive Moat Analysis',
-      'Above-the-Fold Value Proposition Engineering',
-      'Commercial Capability Architecture & Specification Maps',
-      'Frictionless Qualification & Objection-Resolution Systems',
+      'Above-the-Fold Value Proposition Rewrite',
+      'Competitive Differentiation & Buyer Risk Matrix',
+      'Commercial Capability & Specification Architecture',
+      'Objection-Handling FAQ & Proof Placement',
     ],
-    timeline: 'Scoped during discovery milestone',
+    timeline: 'Included in every flagship build',
   },
   {
     icon: Code2,
-    title: 'High-Converting Web Infrastructure & Pipeline Engineering',
-    badge: 'Performance & Revenue',
+    title: 'Custom Next.js Web Infrastructure',
+    badge: 'Engineering & Speed',
     description:
-      'We build custom Next.js platforms engineered for B2B pipeline: clean architecture, frictionless inquiry flows, and 100% intellectual property ownership.',
+      'Custom-engineered Next.js App Router platforms built for B2B pipeline: clean React components, progressive inquiry flows, and 100% code ownership.',
     deliverables: [
-      'Custom Next.js Architecture Built on Vercel',
-      'High-Intent Demo & RFQ Inbound Pathways',
-      'Clean Conversion & Pipeline Attribution Tracking',
-      '100% Codebase Transfer With Zero Vendor Lock-in',
+      'Custom Next.js 16 Architecture Built on Vercel',
+      '2-Step Progressive Demo & RFQ Capture Flows',
+      'Zero CMS Plugin Sprawl or Theme Bloat',
+      '100% GitHub Codebase Transfer With Zero Lock-In',
     ],
     timeline: 'Milestone-based sign-off, terms in proposal',
   },
   {
     icon: Search,
-    title: 'Search Authority & Generative AI Discovery',
-    badge: 'Technical SEO & GEO',
+    title: 'Technical SEO & Generative AI Discovery (GEO)',
+    badge: 'Search & AI Citations',
     description:
-      'Technical SEO and GEO architecture engineered for Google, ChatGPT, and Perplexity so crawlers and AI systems can parse your services and proof clearly.',
+      'Technical SEO and GEO architecture engineered for Google, ChatGPT, and Perplexity so crawlers and AI retrieval systems parse your capabilities accurately.',
     deliverables: [
       'Clean Technical Crawlability for Google & AI Bots',
-      'JSON-LD Structured Data for Services, FAQs, and Entities',
-      'Intent-Mapped Commercial & Pillar Pages',
-      'Remove Technical Friction Blocking Organic Indexation',
+      'JSON-LD Entity, Service, Person & FAQ Schema Graphs',
+      '1-Hop 301 Redirect Protection & Sitemap Governance',
+      'Machine-Readable /llms.txt & Factual Chunking',
     ],
-    timeline: 'Integrated into every website build or audit',
+    timeline: 'Integrated into every website build or rescue',
   },
   {
     icon: FileText,
-    title: 'Commercial Demand & Category Authority',
-    badge: 'Content Strategy',
+    title: 'Bottom-of-Funnel Demand & Comparison Hubs',
+    badge: 'Commercial Content',
     description:
-      'We construct authoritative commercial ecosystems and executive decision frameworks that systematically capture and convert high-ticket enterprise buyers actively evaluating vendors.',
+      'I replace thin top-of-funnel blog churn with high-intent comparison pages, migration guides, and technical teardown assets built for active buyers.',
     deliverables: [
-      'High-Value Solution Architecture & Intent Mapping',
-      'Authoritative Commercial Decision Frameworks',
-      'Defensible Search Equity Distribution',
-      'High-Trust Thought Leadership Standards',
+      'Category & Competitor Comparison Pages',
+      'Technical Migration & Cost Breakdown Guides',
+      'Editorial Internal Link Architecture',
+      'Automated Prebuild Content Quality Gates',
     ],
     timeline: 'Scoped per content roadmap',
   },
   {
     icon: BarChart3,
-    title: 'Conversion Flow & Pipeline Velocity',
+    title: 'Conversion Flow & GA4 Pipeline Telemetry',
     badge: 'Analytics & CRO',
     description:
-      'We eliminate friction at critical decision points, ensuring high-intent visitors transition seamlessly into qualified sales conversations and booked calls.',
+      'I eliminate friction at critical decision points and wire consent-clean GA4 conversion tracking so every qualified inquiry is measurable.',
     deliverables: [
-      'Frictionless Inbound Flow Engineering',
-      'Enterprise Inquiry Qualification Protocols',
-      'Full-Funnel Pipeline Telemetry',
-      'Frictionless Conversion Pathway Testing',
+      'Form Field Reduction & Progressive Qualification UX',
+      'Consent-Gated GA4 Conversion Event Instrumentation',
+      'Search Console Indexation & Decay Auditing',
+      'Post-Launch Ranking & Conversion Verification',
     ],
     timeline: 'Integrated into every engagement',
   },
@@ -90,50 +132,50 @@ const methodologyStages = [
     step: '01',
     title: 'Forensic Diagnostic Audit',
     subtitle: '48-Hour Technical & Commercial Teardown',
-    desc: 'We inspect every layer of your existing digital presence: Core Web Vitals across international device cohorts, technical crawl efficiency, cannibalized search queries, index bloat, and buyer qualification friction. You receive a prioritized, factual roadmap with zero fluff.',
+    desc: 'I inspect every layer of your existing digital presence: Core Web Vitals, technical crawl efficiency, cannibalized search queries, index bloat, and buyer form friction. You receive a prioritized written roadmap.',
   },
   {
     step: '02',
-    title: 'Precision Architecture & Wireframing',
-    subtitle: 'Bespoke Engineering Sprint',
-    desc: 'We discard generic CMS templates and author clean, modular semantic components engineered on modern edge frameworks. We design user journeys specifically tailored to B2B and mission-driven decision makers.',
+    title: 'Precision Architecture & Build',
+    subtitle: 'Direct Founder Engineering Sprint',
+    desc: 'I discard generic CMS templates and author clean, modular React and Next.js components tailored to B2B decision-makers—with milestone sign-offs agreed before coding starts.',
   },
   {
     step: '03',
-    title: 'Generative Engine & Semantic Search Readiness',
-    subtitle: 'Structured Data Graph Construction',
-    desc: 'We structure your complete service catalog, case proof, and founder authority into verified Schema.org entity graphs. This ensures Large Language Models (ChatGPT, Claude, Perplexity) parse and cite your brand as the definitive recommendation.',
+    title: 'Semantic Schema & AI Search Readiness',
+    subtitle: 'Structured Entity Graph Construction',
+    desc: 'I structure your service catalog, case proof, and leadership credentials into verified Schema.org entity graphs and clean static HTML so Google and AI search tools index your brand accurately.',
   },
   {
     step: '04',
-    title: 'Conversion Telemetry & Repository Transfer',
+    title: 'GA4 Telemetry & Repository Transfer',
     subtitle: 'Verified Handoff & Milestone Completion',
-    desc: 'We implement consent-clean GA4 and CRM event pipelines to monitor every qualified demo request. Upon final milestone sign-off, 100% of the production git repository and intellectual property are transferred directly to your organization.',
+    desc: 'I wire consent-clean GA4 conversion events to track qualified inquiries. Upon final milestone sign-off, 100% of the production GitHub repository and IP transfer directly to your organization.',
   },
 ];
 
 const technicalStack = [
-  { category: 'Web Architecture', tools: 'Custom Next.js App Router, React Components, Static & SSR Routes' },
-  { category: 'Lead Routing & Forms', tools: 'Web3Forms / CRM API Integration, Short Qualification Flows' },
-  { category: 'Hosting & Ownership', tools: 'Vercel Hosting, GitHub Repository Transfer, Zero Plugin Bloat' },
-  { category: 'Analytics & Search', tools: 'GA4 Conversion Events, Google Search Console, JSON-LD Structured Data' },
+  { category: 'Web Architecture', tools: 'Next.js 16 App Router, React 19, Static & SSR Edge Routes' },
+  { category: 'Lead Routing & Forms', tools: 'Progressive 2-Step Forms, Web3Forms / CRM API Integration' },
+  { category: 'Hosting & Ownership', tools: 'Vercel Edge Hosting, Full GitHub Repository Transfer' },
+  { category: 'Analytics & Search', tools: 'Consent-Gated GA4 Events, Search Console, JSON-LD Schema' },
 ];
 
 const faqs = [
   {
     question: 'How do you price B2B web engineering and SEO engagements?',
     answer:
-      'Projects are scoped per deliverable after a technical audit, using written proposals and milestone-based sign-off terms rather than generic bundled templates.',
+      'Projects are scoped per deliverable after a technical audit, using written proposals and milestone-based sign-off terms rather than generic bundled templates or open-ended retainers.',
   },
   {
-    question: 'Why build on custom Next.js architecture instead of template themes?',
+    question: 'Why build on custom Next.js architecture instead of WordPress or Webflow?',
     answer:
-      'Custom Next.js architecture gives you full control over frontend code, avoids third-party WordPress plugin sprawl, and gives you complete intellectual property ownership via GitHub.',
+      'Custom Next.js architecture gives you full control over frontend code, avoids third-party plugin sprawl and runtime bloat, and gives you 100% intellectual property ownership via GitHub.',
   },
   {
     question: 'What does Generative Engine Optimization (GEO) mean in practice?',
     answer:
-      'Generative Engine Optimization (GEO) establishes your brand as an authority cited by AI search models like ChatGPT, Perplexity, and Google. We engineer semantic graphs and factual capability positioning so AI systems accurately surface your solutions to decision makers.',
+      'GEO structures your technical HTML, JSON-LD entity graphs, /llms.txt index, and factual comparison tables so AI search tools like ChatGPT, Perplexity, and Google AI Overviews retrieve and cite your brand accurately.',
   },
   {
     question: 'Do you sign mutual NDAs before reviewing internal specs?',
@@ -173,32 +215,79 @@ export default function Services() {
       <SeoJsonLd data={faqSchema} />
 
       <HeroSection
-        label="B2B Inbound Pipeline & Growth Infrastructure"
+        label="Founder-Led B2B Web & Search Engineering"
         title={
           <>
-            Inbound Growth Infrastructure Built to <span className="text-gold">Turn Visitors Into Pipeline</span>
+            Custom Next.js Systems Built to <span className="text-gold">Turn Visitors Into Pipeline</span>
           </>
         }
-        subtitle="We replace bloated agency retainers with custom Next.js web platforms, AI search citations, and frictionless inquiry funnels that convert enterprise decision-makers."
+        subtitle="I replace bloated agency retainers with custom Next.js web platforms, technical SEO, and frictionless inquiry funnels—executed directly by founder Moksh Parjapati with 100% source code ownership."
         primaryCTA={{ to: '/free-audit', label: 'Claim Free Pipeline Audit' }}
-        secondaryCTA={{ to: '/case-studies', label: 'View Case Studies' }}
+        secondaryCTA={{ to: '/case-studies', label: 'Inspect Production Proof' }}
       />
 
       <ClientTrustBar />
 
-      {/* Core Services Section with Aceternity Spotlight Cards */}
+      {/* Productized Engagement Scopes */}
+      <section style={{ padding: 'var(--space-5xl) 0', backgroundColor: 'var(--color-dark-surface)', borderBottom: '1px solid var(--color-border)' }}>
+        <div className="container">
+          <div style={{ textAlign: 'center', maxWidth: '780px', margin: '0 auto var(--space-4xl)' }}>
+            <p className="section-label">Clear Engagement Models</p>
+            <h2 className="section-title">Three Ways We Can Work Together</h2>
+            <p className="section-subtitle">
+              Fixed-scope milestones with written acceptance criteria—no open-ended agency billing or forced retainers.
+            </p>
+          </div>
+
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))', gap: 'var(--space-xl)' }}>
+            {productizedScopes.map((scope, idx) => (
+              <SpotlightCard key={idx} style={{ padding: 'var(--space-2xl)' }}>
+                <div style={{ display: 'flex', flexDirection: 'column', height: '100%', justifyContent: 'space-between' }}>
+                  <div>
+                    <span className="cert-skill-tag" style={{ color: 'var(--color-gold)', borderColor: 'rgba(201, 168, 76, 0.35)', marginBottom: 'var(--space-md)', display: 'inline-block' }}>
+                      {scope.tier}
+                    </span>
+                    <h3 style={{ fontSize: '1.3rem', color: 'var(--color-white)', fontWeight: 700, marginBottom: '0.4rem' }}>
+                      {scope.name}
+                    </h3>
+                    <p style={{ fontSize: '0.85rem', color: 'var(--color-gold)', fontWeight: 600, marginBottom: 'var(--space-md)' }}>
+                      {scope.timeline}
+                    </p>
+                    <p style={{ color: 'var(--color-text-muted)', fontSize: '0.92rem', lineHeight: '1.65', marginBottom: 'var(--space-lg)' }}>
+                      {scope.summary}
+                    </p>
+                    <ul style={{ paddingLeft: '1.2rem', margin: 0, color: 'var(--color-text-muted)', fontSize: '0.88rem', display: 'flex', flexDirection: 'column', gap: '0.45rem' }}>
+                      {scope.includes.map((item, iIdx) => (
+                        <li key={iIdx}>{item}</li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <div style={{ marginTop: 'var(--space-xl)', paddingTop: 'var(--space-md)', borderTop: '1px solid rgba(255,255,255,0.08)' }}>
+                    <Link href="/free-audit" style={{ color: 'var(--color-gold)', fontWeight: 600, textDecoration: 'none', fontSize: '0.9rem' }}>
+                      Start With Free Audit &rarr;
+                    </Link>
+                  </div>
+                </div>
+              </SpotlightCard>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Core Capabilities Section */}
       <section className="section" id="services-full" style={{ padding: 'var(--space-5xl) 0' }}>
         <div className="container">
           <div style={{ textAlign: 'center', maxWidth: '780px', margin: '0 auto var(--space-4xl)' }}>
             <div className="aceternity-badge" style={{ margin: '0 auto var(--space-md)' }}>
               <span className="aceternity-badge__dot"></span>
-              Full-Lifecycle B2B Capabilities
+              Core Capabilities
             </div>
             <h2 className="section-title" style={{ marginBottom: 'var(--space-md)' }}>
-              Comprehensive Web Engineering &amp; Search Authority
+              Web Engineering, Technical SEO &amp; Conversion Systems
             </h2>
             <p className="section-subtitle">
-              Every deliverable is engineered to remove buyer friction, defend search equity across <Link href="/blog/geo-optimization-saas-ai-search-2026" style={{ color: 'var(--color-gold)', textDecoration: 'underline' }}>AI answer engines and B2B GEO</Link>, and systematically convert demand compared with <Link href="/blog/saas-website-development-agency-us" style={{ color: 'var(--color-gold)', textDecoration: 'underline' }}>traditional SaaS web agencies</Link>.
+              Every deliverable is engineered to remove buyer friction, strengthen <Link href="/blog/geo-optimization-saas-ai-search-2026" style={{ color: 'var(--color-gold)', textDecoration: 'underline' }}>AI search citation readiness</Link>, and outperform <Link href="/blog/saas-website-development-agency-us" style={{ color: 'var(--color-gold)', textDecoration: 'underline' }}>bloated agency templates</Link>.
             </p>
           </div>
 
@@ -257,17 +346,16 @@ export default function Services() {
         </div>
       </section>
 
-      {/* Production Tech Stack & Standards */}
       <TechStackBar />
 
       {/* Methodology Section */}
       <section style={{ padding: 'var(--space-5xl) 0', backgroundColor: 'var(--color-dark-surface)', borderTop: '1px solid var(--color-border)', borderBottom: '1px solid var(--color-border)' }}>
         <div className="container">
           <div style={{ textAlign: 'center', maxWidth: '820px', margin: '0 auto var(--space-4xl)' }}>
-            <p className="section-label">Our Protocol</p>
+            <p className="section-label">Execution Protocol</p>
             <h2 className="section-title">The 4-Stage Engagement Methodology</h2>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '1.05rem', lineHeight: '1.8' }}>
-              How we take B2B companies from fragmented digital brochures to custom Next.js web platforms with GA4 pipeline attribution.
+              How I take B2B companies from fragmented digital brochures to custom Next.js web platforms with GA4 pipeline attribution.
             </p>
           </div>
 

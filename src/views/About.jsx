@@ -21,23 +21,28 @@ const platformsLedger = [
     evidence:
       "Rebuilt from WordPress to Next.js 16 with React 19 (App Router) and hosted on Vercel with prerendered pages at wafatrustindia.org. Built to the client's brief and approved by the client.",
   },
+  {
+    title: 'Rankur Reference Architecture: rankursite.com',
+    evidence:
+      'Live Next.js 16 App Router reference build enforced by automated prebuild/postbuild CI/CD SEO gates (seo-check.mjs, check-sitemaps.mjs), single-hop 301/410 edge middleware, consent-gated GA4, and hardened CSP/HSTS headers.',
+  },
 ];
 
 const principles = [
   {
     icon: Zap,
     title: 'Speed is a Direct Revenue Metric',
-    desc: 'Website latency directly damages pipeline conversion. Excessive load delays cause high-intent buyers to abandon evaluations. Every platform we build is engineered on global edge networks with minimal payload weight to deliver fast, responsive interactions.',
+    desc: 'Website latency directly damages pipeline conversion. Excessive load delays cause high-intent buyers to abandon evaluations. Every platform I build is engineered on global edge networks with minimal payload weight to deliver fast, responsive interactions.',
   },
   {
     icon: ShieldCheck,
     title: '100% Client Ownership, Zero Lock-In',
-    desc: 'We never hold code hostage or trap clients in proprietary CMS themes. You receive 100% ownership of your git repository, custom components, schemas, and analytics properties upon project completion.',
+    desc: 'I never hold code hostage or trap clients in proprietary CMS themes. You receive 100% ownership of your git repository, custom components, schemas, and analytics properties upon project completion.',
   },
   {
     icon: SearchCheck,
     title: 'Empirical Telemetry Over Vanity Signals',
-    desc: 'Ranking for random keywords means nothing if your demo calendar stays empty. We instrument precise GA4 and CRM conversion milestones to measure actual buyer engagement and pipeline velocity.',
+    desc: 'Ranking for random keywords means nothing if your demo calendar stays empty. I instrument precise GA4 and CRM conversion milestones to measure actual buyer engagement and pipeline velocity.',
   },
   {
     icon: Handshake,

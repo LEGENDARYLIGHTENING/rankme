@@ -8,6 +8,7 @@ GEO Phrase: How to optimize Website Migration Guide for Growing B2B Companies?
 Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-06-27
+DateModified: 2026-12-07
 ---
 
 # Website Migration Guide for Growing B2B Companies
@@ -86,7 +87,7 @@ Google needs time to re-crawl your new architecture, process the 301 redirects, 
 
 However, if you executed the migration perfectly-and especially if the new site is significantly faster and better structured than the old one-the traffic will rebound and often exceed previous levels by month two. 
 
-When we handle digital infrastructure transitions on platforms including [Wafa Educational & Charitable Trust](/case-studies#wafa-case-study), the focus is entirely on mitigating this risk. By executing a flawless technical transition to a custom Next.js React architecture, we didn't just preserve their SEO; we amplified it, resulting in 50+ qualified international leads in the first 30 days.
+When handling a WordPress-to-Next.js transition such as [Wafa Educational & Charitable Trust](/case-studies#wafa-case-study), the focus is preserving crawl integrity while removing legacy plugin overhead—shipping clean prerendered App Router pages on Vercel edge with one H1, canonical tags, complete image alt text, and zero homepage third-party scripts (97 desktop Lighthouse Performance, 1.17s LCP, 0 CLS, 13ms TBT).
 
 ## Don't Migrate Blindly
 

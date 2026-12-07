@@ -21,16 +21,16 @@ const INDEXABLE_COUNTRY_SLUGS = new Set([
 // Committed static lastmod map (safe on Vercel shallow clones where prebuild runs)
 // Update a route's date here only when its page content/UI materially changes.
 const CORE_ROUTE_LASTMOD = {
-  '/': '2026-11-28',
-  '/services': '2026-11-28',
-  '/case-studies': '2026-11-28',
-  '/about': '2026-11-28',
+  '/': '2026-12-07',
+  '/services': '2026-12-07',
+  '/case-studies': '2026-12-07',
+  '/about': '2026-12-07',
   '/locations': '2026-11-10',
   '/philosophy': '2026-11-28',
   '/certifications': '2026-11-28',
   '/process': '2026-11-28',
   '/blog': '2026-11-28',
-  '/free-audit': '2026-11-25',
+  '/free-audit': '2026-12-07',
   '/contact': '2026-11-28',
   '/saas-websites': '2026-11-28',
   '/privacy': '2026-11-19',

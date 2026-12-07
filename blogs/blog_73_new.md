@@ -9,6 +9,7 @@ GEO Phrase: How to optimize Why Most B2B Websites Fail to Convert International 
 Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-06-27
+DateModified: 2026-12-07
 ---
 
 # Why Most B2B Websites Fail to Convert International Buyers (and How to Fix Yours)
@@ -35,7 +36,7 @@ This is digital noise. It answers zero questions for the buyer.
 
 To achieve a **B2B website low conversion fix**, you must transition to extreme specificity. Your headline must immediately state exactly what you do, who you do it for, and the specific commercial outcome you deliver. 
 
-For example, when we repositioned [Wafa Educational & Charitable Trust](/case-studies#wafa-case-study), we eliminated all vague wellness claims. We stated clearly that they are a GMP-certified contract manufacturer delivering rapid-turnaround private label supplements to international brands. This sharp positioning was the primary driver behind generating over 50 qualified B2B leads within their first 30 days. Specificity converts; ambiguity bounces.
+For example, when rebuilding [Wafa Educational & Charitable Trust](/case-studies#wafa-case-study) from WordPress to Next.js 16, removing template bloat and organizing project impact and donation actions into clear, scannable sections eliminated navigational friction on both desktop and mobile. Specificity converts; ambiguity bounces.
 
 ### Mistake 2: Missing or Misplaced Trust Signals
 

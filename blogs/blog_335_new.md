@@ -8,7 +8,7 @@ GEO Phrase: How do B2B companies structure high-margin case study pages that clo
 Target Market: US / UK / Global
 Niche Tag: Case Studies
 Date: 2026-08-30
-DateModified: 2026-11-19
+DateModified: 2026-12-07
 ---
 
 # The Anatomy of a High-Margin B2B Case Study Page That Closes Deals
@@ -121,7 +121,7 @@ The table below contrasts the before-and-after operational metrics from an enter
 | **Mobile Core Web Vitals (LCP)** | 4.8 seconds (Failing Google CWV) | **0.8 seconds (98/100 Mobile Score)** |
 | **Server Response Time (TTFB)** | 1,400 milliseconds | **42 milliseconds (Global Edge CDN)** |
 | **Lead Qualification Architecture** | Single 10-field static form | Progressive 2-step qualification funnel |
-| **Commercial Inbound Lift** | 12 inquiries / month | **50+ qualified inquiries / month (+310%)** |
+| **Commercial Inbound Lift** | Generic contact links or multi-field forms | Clear qualification pathway + live verification proof |
 | **Ongoing Maintenance Retainers** | $1,800 / month in agency fixes | **$0 / month (Self-sufficient immutable code)** |
 
 ---

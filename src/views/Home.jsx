@@ -119,8 +119,8 @@ const comparisonData = [
 
 const niches = [
   { label: 'B2B SaaS & Tech', to: '/saas-websites' },
-  { label: 'Industrial & manufacturing' },
-  { label: 'Professional services' },
+  { label: 'Industrial & manufacturing', to: '/blog/rfq-generation-content-strategies-b2b-manufacturers' },
+  { label: 'Professional services', to: '/services' },
   { label: 'Wafa Educational & Charitable Trust (Client Case Study)', to: '/case-studies#wafa-case-study' },
 ];
 
@@ -179,16 +179,16 @@ export default function Home() {
   return (
     <>
       <HeroSection
-        label="B2B & Mission-Driven Web Infrastructure"
+        label="Founder-Led B2B Web & Technical SEO"
         title={
           <>
             Stop Losing Qualified Inquiries to a Website That{' '}
             <span className="text-gold">Looks Busy But Converts Nothing</span>
           </>
         }
-        subtitle="We build custom Next.js web platforms for B2B and mission-driven organisations that turn existing organic and direct traffic into qualified inquiries and sales pipeline: with 100% source code ownership and zero retainer lock-in."
+        subtitle="I build custom Next.js web platforms for B2B and mission-driven organisations that turn organic and direct traffic into qualified inquiries—with 100% GitHub source code ownership and zero retainer lock-in."
         primaryCTA={{ to: '/free-audit', label: 'Claim Free Pipeline Audit' }}
-        secondaryCTA={{ to: '/case-studies', label: 'View Platforms Built' }}
+        secondaryCTA={{ to: '/case-studies', label: 'Inspect Live Builds' }}
       />
 
       <ClientTrustBar />
@@ -488,10 +488,10 @@ export default function Home() {
 
       <section className="niche-strip" id="niche-strip">
         <div className="container">
-          <p className="section-label">Target B2B Sectors</p>
-          <h2 className="section-title">Built Exclusively for B2B Leaders Scaling Inbound Pipeline</h2>
+          <p className="section-label">Who This Architecture Serves</p>
+          <h2 className="section-title">Built for B2B &amp; Mission-Driven Teams Scaling Inbound Pipeline</h2>
           <p style={{ maxWidth: '680px', margin: '0 auto var(--space-2xl)', textAlign: 'center', color: 'var(--color-text-muted)', fontSize: '1rem', lineHeight: '1.7' }}>
-            We partner with funded founders, revenue executives, and technical enterprise teams selling high-ticket solutions. Engineered for serious commercial pipeline, not generic templates or DIY experiments.
+            I partner directly with founders, revenue leaders, and technical teams selling high-consideration products and services—delivering custom Next.js platforms without agency templates or retainer lock-in.
           </p>
           <div className="niche-strip__grid">
             {niches.map((niche, i) =>
