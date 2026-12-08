@@ -30,10 +30,10 @@ function SpotlightCard({ children, className = '', style = {} }) {
       style={{
         position: 'relative',
         overflow: 'hidden',
-        backgroundColor: '#0c0e12',
-        border: isHovered ? '1px solid rgba(201, 168, 76, 0.45)' : '1px solid rgba(255, 255, 255, 0.08)',
+        backgroundColor: '#FFFFFF',
+        border: isHovered ? '1px solid #94A3B8' : '1px solid #E2E8F0',
         borderRadius: '16px',
-        boxShadow: isHovered ? '0 12px 30px -10px rgba(201, 168, 76, 0.15)' : 'none',
+        boxShadow: isHovered ? '0 12px 30px -10px rgba(15, 23, 42, 0.1)' : '0 1px 3px rgba(15, 23, 42, 0.04)',
         transition: 'border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease',
         ...style,
       }}
@@ -123,7 +123,7 @@ export default function Certifications() {
                   </div>
 
                   {cert.verifyUrl ? (
-                    <div style={{ paddingTop: 'var(--space-md)', borderTop: '1px solid rgba(255, 255, 255, 0.08)' }}>
+                    <div style={{ paddingTop: 'var(--space-md)', borderTop: '1px solid var(--color-border)' }}>
                       <a
                         href={cert.verifyUrl}
                         target="_blank"
@@ -139,7 +139,7 @@ export default function Certifications() {
                       </a>
                     </div>
                   ) : (
-                    <div style={{ paddingTop: 'var(--space-md)', borderTop: '1px solid rgba(255, 255, 255, 0.08)' }}>
+                    <div style={{ paddingTop: 'var(--space-md)', borderTop: '1px solid var(--color-border)' }}>
                       <span style={{ fontSize: '0.85rem', color: 'var(--color-text-muted)' }}>
                         Verified Practical Apprenticeship
                       </span>

@@ -122,7 +122,7 @@ const TECH_ECOSYSTEM = [
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <rect x="2" y="2" width="20" height="20" rx="6" fill="rgba(201, 168, 76, 0.12)" stroke="var(--color-gold)" strokeWidth="1.6" />
         <path d="M7 12h10M12 7v10" stroke="var(--color-gold)" strokeWidth="1.8" strokeLinecap="round" />
-        <circle cx="12" cy="12" r="3" fill="#06080b" stroke="var(--color-gold)" strokeWidth="1.5" />
+        <circle cx="12" cy="12" r="3" fill="#FFFFFF" stroke="var(--color-gold)" strokeWidth="1.5" />
       </svg>
     ),
   },
@@ -132,7 +132,7 @@ const TECH_ECOSYSTEM = [
     category: 'Web Performance Auditing',
     renderIcon: () => (
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="12" cy="12" r="10" stroke="rgba(255,255,255,0.2)" strokeWidth="2" />
+        <circle cx="12" cy="12" r="10" stroke="rgba(15, 23, 42, 0.15)" strokeWidth="2" />
         <path d="M12 6v6l4 2" stroke="var(--color-gold)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
         <path d="M4 12a8 8 0 0 1 14.93-4" stroke="#10B981" strokeWidth="2.5" strokeLinecap="round" />
       </svg>

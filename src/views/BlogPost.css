@@ -83,10 +83,10 @@
 /* Big, Properly Formatted Featured Image */
 .blog-post__featured-image {
   border-radius: 1.25rem;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
-  border: 1px solid rgba(201, 168, 76, 0.25);
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.1);
+  border: 1px solid #E2E8F0;
   aspect-ratio: 16/9;
-  background-color: #0b0d13;
+  background-color: #F1F5F9;
   width: 100%;
   max-width: 960px;
   margin: 1.5rem auto 3.5rem;
@@ -115,12 +115,13 @@
 
 /* Executive Key Takeaways / TL;DR Box */
 .executive-takeaways-card {
-  background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, rgba(18, 20, 26, 0.95) 100%);
-  border: 1px solid rgba(201, 168, 76, 0.35);
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-left: 4px solid var(--color-gold);
   border-radius: 1rem;
   padding: 1.75rem 2rem;
   margin: 0 auto 3rem;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
 }
 
 .takeaways-header {
@@ -321,7 +322,7 @@
 .probiota-blockquote {
   position: relative;
   border-left: 4px solid var(--color-gold);
-  background: linear-gradient(90deg, rgba(201, 168, 76, 0.08) 0%, rgba(20, 20, 20, 0.6) 100%);
+  background: #F8FAFC;
   padding: 1.75rem 2rem 1.75rem 3.5rem;
   margin: 2.5rem 0;
   border-radius: 0 0.75rem 0.75rem 0;
@@ -385,8 +386,8 @@
 }
 
 .markdown-prose th {
-  background-color: #1a1e27;
-  color: var(--color-gold);
+  background-color: #F8FAFC;
+  color: #0F172A;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   text-align: left;
@@ -404,11 +405,11 @@
 }
 
 .markdown-prose tr:nth-child(even) {
-  background-color: rgba(255, 255, 255, 0.02);
+  background-color: #F8FAFC;
 }
 
 .markdown-prose tr:hover {
-  background-color: rgba(201, 168, 76, 0.04);
+  background-color: #F1F5F9;
 }
 
 @media (max-width: 768px) {

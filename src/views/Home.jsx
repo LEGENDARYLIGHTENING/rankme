@@ -208,7 +208,7 @@ export default function Home() {
       </section>
 
       {/* Aceternity Verified Credentials Trust Bar */}
-      <section className="home-credentials-bar" style={{ padding: 'var(--space-2xl) 0', backgroundColor: '#080a0d', borderBottom: '1px solid var(--color-border)' }}>
+      <section className="home-credentials-bar" style={{ padding: 'var(--space-2xl) 0', backgroundColor: '#F8FAFC', borderBottom: '1px solid var(--color-border)' }}>
         <div className="container">
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 'var(--space-lg)' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
@@ -354,18 +354,18 @@ export default function Home() {
             </p>
           </div>
 
-          <div style={{ overflowX: 'auto', borderRadius: '16px', border: '1px solid rgba(255, 255, 255, 0.1)', background: '#0c0e12' }}>
+          <div style={{ overflowX: 'auto', borderRadius: '16px', border: '1px solid var(--color-border)', background: '#FFFFFF', boxShadow: '0 4px 16px rgba(15, 23, 42, 0.04)' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', minWidth: '640px' }}>
               <thead>
-                <tr style={{ borderBottom: '1px solid rgba(255, 255, 255, 0.1)', backgroundColor: 'rgba(255, 255, 255, 0.02)' }}>
+                <tr style={{ borderBottom: '1px solid var(--color-border)', backgroundColor: '#F8FAFC' }}>
                   <th style={{ padding: '1.25rem 1.5rem', color: 'var(--color-text-muted)', fontSize: '0.85rem', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Performance Factor</th>
-                  <th style={{ padding: '1.25rem 1.5rem', color: '#ef4444', fontSize: '0.85rem', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Legacy Agency / WordPress Theme</th>
+                  <th style={{ padding: '1.25rem 1.5rem', color: '#DC2626', fontSize: '0.85rem', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Legacy Agency / WordPress Theme</th>
                   <th style={{ padding: '1.25rem 1.5rem', color: 'var(--color-gold)', fontSize: '0.85rem', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Rankur Custom Edge System</th>
                 </tr>
               </thead>
               <tbody>
                 {comparisonData.map((row, idx) => (
-                  <tr key={idx} style={{ borderBottom: idx < comparisonData.length - 1 ? '1px solid rgba(255, 255, 255, 0.06)' : 'none' }}>
+                  <tr key={idx} style={{ borderBottom: idx < comparisonData.length - 1 ? '1px solid var(--color-border)' : 'none' }}>
                     <td style={{ padding: '1.25rem 1.5rem', fontWeight: 600, color: 'var(--color-white)', fontSize: '0.95rem' }}>
                       {row.metric}
                     </td>
@@ -427,7 +427,7 @@ export default function Home() {
                       <img
                         src="/wafa-trust-logo.jpeg"
                         alt="Wafa Educational And Charitable Trust logo"
-                        style={{ width: '68px', height: '68px', objectFit: 'contain', borderRadius: '10px', marginBottom: '0.65rem', boxShadow: '0 6px 16px rgba(0,0,0,0.6)', border: '1px solid rgba(255,255,255,0.1)' }}
+                        style={{ width: '68px', height: '68px', objectFit: 'contain', borderRadius: '10px', marginBottom: '0.65rem', boxShadow: '0 4px 12px rgba(15, 23, 42, 0.08)', border: '1px solid var(--color-border)' }}
                       />
                       <span style={{ color: 'var(--color-gold)', fontWeight: 700, fontSize: '1.2rem', letterSpacing: '-0.01em' }}>
                         Wafa Educational &amp; Charitable Trust

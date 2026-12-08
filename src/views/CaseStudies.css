@@ -116,8 +116,8 @@
 .case-full__tech-pill {
   font-size: 0.72rem;
   font-weight: var(--font-weight-medium);
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
   color: var(--color-gold);
   padding: 0.25rem 0.6rem;
   border-radius: var(--border-radius);
@@ -126,8 +126,8 @@
 .case-full__live-box {
   margin: var(--space-xl) 0;
   padding: var(--space-lg);
-  background: rgba(20, 20, 20, 0.9);
-  border: 1px solid rgba(201, 168, 76, 0.3);
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
   border-radius: var(--border-radius-lg);
   display: flex;
   align-items: center;
@@ -158,8 +158,8 @@
   align-items: center;
   gap: 0.35rem;
   padding: 0.55rem 1.25rem;
-  background: var(--color-gold);
-  color: #0A0A0A;
+  background: #0F172A;
+  color: #FFFFFF;
   font-weight: var(--font-weight-bold);
   font-size: 0.82rem;
   border-radius: var(--border-radius);
@@ -168,9 +168,10 @@
 }
 
 .case-full__verify-btn:hover {
-  background: var(--color-gold-hover);
+  background: #1E293B;
+  color: #FFFFFF;
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(201, 168, 76, 0.3);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
 }
 
 .case-full__content h3 {
@@ -214,14 +215,14 @@
   margin-top: var(--space-lg);
   padding: var(--space-lg);
   border-left: 3px solid var(--color-gold);
-  background-color: rgba(255, 255, 255, 0.02);
+  background-color: #F8FAFC;
   border-radius: 0 var(--border-radius) var(--border-radius) 0;
 }
 
 .case-full__quote-text {
   margin: 0;
   font-style: italic;
-  color: #E2E8F0;
+  color: #334155;
   line-height: 1.6;
 }
 

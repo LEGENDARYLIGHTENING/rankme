@@ -263,7 +263,7 @@ export default function Services() {
                     </ul>
                   </div>
 
-                  <div style={{ marginTop: 'var(--space-xl)', paddingTop: 'var(--space-md)', borderTop: '1px solid rgba(255,255,255,0.08)' }}>
+                  <div style={{ marginTop: 'var(--space-xl)', paddingTop: 'var(--space-md)', borderTop: '1px solid var(--color-border)' }}>
                     <Link href="/free-audit" style={{ color: 'var(--color-gold)', fontWeight: 600, textDecoration: 'none', fontSize: '0.9rem' }}>
                       Start With Free Audit &rarr;
                     </Link>
@@ -334,7 +334,7 @@ export default function Services() {
                     </div>
                   </div>
 
-                  <div style={{ paddingTop: 'var(--space-md)', borderTop: '1px solid rgba(255, 255, 255, 0.08)' }}>
+                  <div style={{ paddingTop: 'var(--space-md)', borderTop: '1px solid var(--color-border)' }}>
                     <span style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', fontStyle: 'italic' }}>
                       {service.timeline}
                     </span>

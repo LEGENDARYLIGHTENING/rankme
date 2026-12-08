@@ -186,7 +186,7 @@ export default function NichePage({
 
       {/* Featured Founder Guides Section */}
       {featuredBlogs && featuredBlogs.length > 0 && (
-        <section className="niche-blogs" style={{ backgroundColor: 'var(--color-bg-dark, #0d0f12)', padding: '4rem 0', borderTop: '1px solid var(--color-border)' }}>
+        <section className="niche-blogs" style={{ backgroundColor: '#F8FAFC', padding: '4rem 0', borderTop: '1px solid var(--color-border)' }}>
           <div className="container">
             <p className="section-label">Founder Insights</p>
             <h2 className="section-title">Recommended Growth Guides for {niche} Founders</h2>
@@ -197,7 +197,7 @@ export default function NichePage({
                   href={`/blog/${post.slug}`}
                   className="niche-blog-card"
                   style={{
-                    backgroundColor: 'var(--color-surface, #161920)',
+                    backgroundColor: '#FFFFFF',
                     padding: '1.5rem',
                     borderRadius: '8px',
                     border: '1px solid var(--color-border)',

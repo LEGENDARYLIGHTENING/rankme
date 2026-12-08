@@ -6,7 +6,7 @@ export default function SpotlightCard({
   children,
   className = '',
   style = {},
-  spotlightColor = 'rgba(201, 168, 76, 0.14)',
+  spotlightColor = 'rgba(180, 83, 9, 0.06)',
   radius = 500,
 }) {
   const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
@@ -29,10 +29,10 @@ export default function SpotlightCard({
       style={{
         position: 'relative',
         overflow: 'hidden',
-        backgroundColor: '#0c0e12',
-        border: isHovered ? '1px solid rgba(201, 168, 76, 0.45)' : '1px solid rgba(255, 255, 255, 0.08)',
+        backgroundColor: '#FFFFFF',
+        border: isHovered ? '1px solid #94A3B8' : '1px solid #E2E8F0',
         borderRadius: '16px',
-        boxShadow: isHovered ? '0 12px 30px -10px rgba(201, 168, 76, 0.15)' : 'none',
+        boxShadow: isHovered ? '0 12px 30px -10px rgba(15, 23, 42, 0.1)' : '0 1px 3px rgba(15, 23, 42, 0.04)',
         transition: 'border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease',
         ...style,
       }}

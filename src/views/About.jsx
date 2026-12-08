@@ -207,7 +207,7 @@ export default function About() {
                   </div>
 
                   {cert.verifyUrl ? (
-                    <div style={{ paddingTop: 'var(--space-md)', borderTop: '1px solid rgba(255, 255, 255, 0.08)' }}>
+                    <div style={{ paddingTop: 'var(--space-md)', borderTop: '1px solid var(--color-border)' }}>
                       <a
                         href={cert.verifyUrl}
                         target="_blank"
@@ -223,7 +223,7 @@ export default function About() {
                       </a>
                     </div>
                   ) : (
-                    <div style={{ paddingTop: 'var(--space-md)', borderTop: '1px solid rgba(255, 255, 255, 0.08)' }}>
+                    <div style={{ paddingTop: 'var(--space-md)', borderTop: '1px solid var(--color-border)' }}>
                       <span style={{ fontSize: '0.82rem', color: 'var(--color-text-muted)' }}>
                         Verified Practical Apprenticeship
                       </span>

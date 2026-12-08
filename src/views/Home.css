@@ -12,7 +12,7 @@
 }
 
 .home-credentials-bar {
-  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-top: 1px solid var(--color-border);
 }
 
 .home-cred-pill {
@@ -20,8 +20,8 @@
   align-items: center;
   gap: 0.5rem;
   padding: 0.35rem 0.85rem;
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
   border-radius: 9999px;
   font-size: 0.82rem;
   text-decoration: none;
@@ -105,9 +105,9 @@
 }
 
 .case-showcase-card:hover {
-  border-color: rgba(201, 168, 76, 0.4);
+  border-color: #94A3B8;
   transform: translateY(-4px);
-  box-shadow: 0 12px 30px -10px rgba(0, 0, 0, 0.6);
+  box-shadow: 0 12px 30px -10px rgba(15, 23, 42, 0.12);
 }
 
 .case-showcase-card__image-wrap {
@@ -131,9 +131,9 @@
   position: absolute;
   top: 12px;
   right: 12px;
-  background: rgba(10, 10, 10, 0.85);
-  border: 1px solid var(--color-gold);
-  color: var(--color-gold);
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #E2E8F0;
+  color: #0F172A;
   font-size: 0.72rem;
   font-weight: var(--font-weight-bold);
   padding: 0.3rem 0.65rem;
@@ -177,9 +177,9 @@
   gap: var(--space-md);
   margin-bottom: var(--space-lg);
   padding: var(--space-md);
-  background: rgba(255, 255, 255, 0.02);
+  background: #F8FAFC;
   border-radius: var(--border-radius);
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  border: 1px solid #E2E8F0;
 }
 
 .case-showcase-card__stat-item {
@@ -206,7 +206,7 @@
   justify-content: space-between;
   gap: var(--space-sm);
   padding-top: var(--space-md);
-  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-top: 1px solid var(--color-border);
 }
 
 .case-showcase-card__verify-link {

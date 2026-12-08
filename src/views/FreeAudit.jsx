@@ -189,8 +189,8 @@ export default function FreeAudit() {
                   fontWeight: 700,
                   padding: '0.35rem 0.85rem',
                   borderRadius: '999px',
-                  backgroundColor: step === 1 ? 'var(--color-gold)' : 'rgba(255,255,255,0.06)',
-                  color: step === 1 ? '#0a0a0a' : 'var(--color-text-muted)',
+                  backgroundColor: step === 1 ? '#0F172A' : '#F1F5F9',
+                  color: step === 1 ? '#FFFFFF' : 'var(--color-text-muted)',
                 }}
               >
                 Step 1 of 2 · Domain &amp; Email
@@ -201,8 +201,8 @@ export default function FreeAudit() {
                   fontWeight: 700,
                   padding: '0.35rem 0.85rem',
                   borderRadius: '999px',
-                  backgroundColor: step === 2 ? 'var(--color-gold)' : 'rgba(255,255,255,0.06)',
-                  color: step === 2 ? '#0a0a0a' : 'var(--color-text-muted)',
+                  backgroundColor: step === 2 ? '#0F172A' : '#F1F5F9',
+                  color: step === 2 ? '#FFFFFF' : 'var(--color-text-muted)',
                 }}
               >
                 Step 2 of 2 · Focus Area
