@@ -117,12 +117,12 @@ export default function Contact() {
                   </svg>
                 </div>
                 <div className="contact-method__details">
-                  <span>Founder Profile</span>
+                  <span>Company LinkedIn</span>
                   <a
-                    href="https://linkedin.com/in/moksh-parjapati"
+                    href="https://www.linkedin.com/company/rankursite/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Moksh Parjapati on LinkedIn"
+                    aria-label="Rankur on LinkedIn"
                   >
                     LinkedIn
                   </a>

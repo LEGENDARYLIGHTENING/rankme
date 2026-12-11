@@ -3,6 +3,7 @@ import '../src/styles/global.css';
 import Navbar from '../src/components/Navbar';
 import Footer from '../src/components/Footer';
 import ConsentBanner from '../src/components/ConsentBanner';
+import { APPROVED_TESTIMONIALS } from '../src/data/testimonials';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -55,6 +56,13 @@ export const metadata = {
   },
 };
 
+const testimonialReviews = APPROVED_TESTIMONIALS.map((t) => ({
+  '@type': 'Review',
+  itemReviewed: { '@id': 'https://rankursite.com/#service' },
+  author: { '@type': 'Organization', name: t.company || t.name },
+  reviewBody: t.quote,
+}));
+
 const masterSchema = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -89,11 +97,13 @@ const masterSchema = {
         availableLanguage: ['English'],
       },
       sameAs: [
-        'https://linkedin.com/in/moksh-parjapati',
+        'https://www.linkedin.com/company/rankursite/',
         'https://twitter.com/moksh_rankur',
         'https://www.crunchbase.com/organization/rankur-a39c',
         'https://clutch.co/profile/rankur',
         'https://wellfound.com/company/rankursite',
+        'https://www.sortlist.com/agency/rankur',
+        'https://github.com/LEGENDARYLIGHTENING',
       ],
       founder: {
         '@id': 'https://rankursite.com/#founder',
@@ -134,11 +144,13 @@ const masterSchema = {
         'Conversion Rate Optimization',
       ],
       sameAs: [
-        'https://linkedin.com/in/moksh-parjapati',
+        'https://www.linkedin.com/company/rankursite/',
         'https://twitter.com/moksh_rankur',
         'https://www.crunchbase.com/organization/rankur-a39c',
         'https://clutch.co/profile/rankur',
         'https://wellfound.com/company/rankursite',
+        'https://www.sortlist.com/agency/rankur',
+        'https://github.com/LEGENDARYLIGHTENING',
       ],
       hasCredential: [
         {
@@ -181,6 +193,7 @@ const masterSchema = {
         'Generative Engine Optimization (GEO)',
         'Technical SEO Auditing',
       ],
+      ...(testimonialReviews.length > 0 ? { review: testimonialReviews } : {}),
     },
   ],
 };

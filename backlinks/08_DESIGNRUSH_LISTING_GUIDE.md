@@ -22,26 +22,25 @@
 
 * **Agency Name:** `Rankur`
 * **Website:** `https://rankursite.com`
-* **Tagline:** `High-Converting B2B Web Systems & Custom React Engines`
+* **Company Slogan (78 / 100 chars):**
+  `Custom Next.js Web Engineering, Technical SEO & AI Search (GEO) for B2B Growth`
 * **Year Founded:** `2021`
 * **Hourly Rate:** `$50 - $99 / hr`
 * **Minimum Project Size:** `$2,500`
 * **Key Focus:**
-  * Custom Web Design (40%)
-  * SaaS Web Development (35%)
-  * Technical SEO & GEO (25%)
+  * Custom Web Design & Next.js Engineering (40%)
+  * Technical SEO & Zero-Loss Migrations (35%)
+  * AI Search / GEO & Conversion Architecture (25%)
 
 ---
 
-## Step 3: Agency Bio & Deliverables
+## Step 3: Short, Unique Description (527 / 600 chars — Do Not Copy-Paste From Site)
 
 ```text
-Rankur is a performance-focused B2B web engineering and inbound lead generation studio. We engineer custom React and Next.js digital platforms designed to maximize organic search rankings and convert B2B buyers into qualified sales opportunities.
-
-Specializing in SaaS marketing engines, enterprise B2B redesigns, and technical SEO architecture, Rankur provides founders with rapid 7-day sprint execution backed by a 100% money-back guarantee.
+Rankur builds search-first Next.js and React websites paired with automated technical SEO and Generative Engine Optimization (GEO) for B2B teams. Led directly by a principal web and SEO engineer, every engagement replaces slow, locked-in CMS templates with clean server-rendered architecture, zero-traffic-loss 301/410 migrations, structured JSON-LD schema for Google and AI search engines (ChatGPT, Perplexity), and conversion-focused landing pages. Clients receive 100% GitHub code ownership with zero ongoing agency lock-in.
 ```
 
 ---
 
 ## Step 4: Submit Case Study & Portfolio
-* Add your verified B2B Manufacturing and SaaS case studies with direct links to `https://rankursite.com/case-studies` and `https://rankursite.com/saas-websites`.
+* Link your live inspectable production builds and technical architecture at `https://rankursite.com/case-studies` and `https://rankursite.com/services`.
