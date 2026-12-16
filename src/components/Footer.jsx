@@ -49,7 +49,7 @@ export default function Footer() {
                 </svg>
               </a>
               <a
-                href="https://twitter.com/moksh_rankur"
+                href="https://x.com/Rankursiteoffic"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="footer__social-link"

@@ -92,7 +92,7 @@ export function constructMetadata({
       card: 'summary_large_image',
       title: finalTitle,
       description: finalDesc,
-      creator: '@moksh_rankur',
+      creator: '@Rankursiteoffic',
       images: [fullImage],
     },
   };

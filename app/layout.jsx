@@ -51,7 +51,7 @@ export const metadata = {
     title: 'B2B Web Development, Technical SEO & GEO | Rankur',
     description:
       'Custom Next.js web platforms, technical SEO, and generative engine optimization for B2B and mission-driven organisations. 100% source code ownership.',
-    creator: '@moksh_rankur',
+    creator: '@Rankursiteoffic',
     images: ['https://rankursite.com/twitter-image.jpg'],
   },
 };
@@ -98,7 +98,9 @@ const masterSchema = {
       },
       sameAs: [
         'https://www.linkedin.com/company/rankursite/',
-        'https://twitter.com/moksh_rankur',
+        'https://www.youtube.com/@RankursiteOfficial',
+        'https://www.facebook.com/profile.php?id=61597552055363',
+        'https://x.com/Rankursiteoffic',
         'https://www.crunchbase.com/organization/rankur-a39c',
         'https://clutch.co/profile/rankur',
         'https://wellfound.com/company/rankursite',
@@ -145,7 +147,9 @@ const masterSchema = {
       ],
       sameAs: [
         'https://www.linkedin.com/company/rankursite/',
-        'https://twitter.com/moksh_rankur',
+        'https://www.youtube.com/@RankursiteOfficial',
+        'https://www.facebook.com/profile.php?id=61597552055363',
+        'https://x.com/Rankursiteoffic',
         'https://www.crunchbase.com/organization/rankur-a39c',
         'https://clutch.co/profile/rankur',
         'https://wellfound.com/company/rankursite',
