@@ -66,7 +66,7 @@ Actionable roadmap for SaaS organic growth in 2026:
 
 I provide organic growth strategy for SaaS companies in the US and Canada that combines all four channels - SEO, GEO, LinkedIn content, and long-form content marketing - into a single integrated system. The work is designed for SaaS founders who want the predictability of paid acquisition and the long-term ROI of organic growth, without managing four separate agencies or freelancers.
 
-The approach is built around the specific ICP and pipeline targets of each SaaS company, with a 90-day roadmap that establishes the foundation before focusing on scaling the channels that show the strongest early results. No generic templates - every engagement is mapped to the specific buyer journey and competitive landscape of the individual SaaS product.
+The approach is built around the specific ICP and pipeline targets of each SaaS company, with a 90-day roadmap that establishes the foundation before focusing on scaling the channels that show the strongest early results. No generic templates - every engagement is mapped to the specific buyer journey and competitive market of the individual SaaS product.
 
 If your current organic growth strategy feels scattered or stalled, a free 30-minute growth audit with me will identify which channel is most likely to produce the fastest pipeline results for your specific situation - and what to do in the first 30 days to get momentum moving.
 

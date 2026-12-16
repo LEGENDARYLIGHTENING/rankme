@@ -44,7 +44,7 @@ For every valuable URL on the old site that is changing structure, you must map 
 
 If your old URL was `yourbrand.com/services/manufacturing-software` and your new architecture changes it to `yourbrand.com/software/manufacturing`, a 301 redirect tells Google: *"This page has moved permanently. Please transfer all the ranking power and backlink equity from the old URL to the new URL."*
 
-**Crucial Error to Avoid:** Do not redirect all old pages to the new homepage. This is a "soft 404" error. Google will recognize that the homepage is not relevant to the specific sub-page the user was looking for, and it will strip the SEO equity entirely. Every redirect must be 1-to-1 relevant.
+**Essential Error to Avoid:** Do not redirect all old pages to the new homepage. This is a "soft 404" error. Google will recognize that the homepage is not relevant to the specific sub-page the user was looking for, and it will strip the SEO equity entirely. Every redirect must be 1-to-1 relevant.
 
 ## Phase 2: Technical Architecture Setup
 

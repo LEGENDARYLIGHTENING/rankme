@@ -44,7 +44,7 @@ To achieve enterprise dominance, leadership must align four distinct corporate d
 
 When an enterprise buyer prompts an AI engine to evaluate your vertical, the AI synthesizes an answer drawing from every layer of your company's digital presence. If Product Marketing uses vague marketing buzzwords, Engineering deploys bloated client-side JavaScript, and Sales conceals pricing behind aggressive form gates, the entire growth engine stalls.
 
-True generative category leadership requires seamless cross-functional alignment.
+True generative category leadership requires smooth cross-functional alignment.
 
 ---
 
@@ -153,7 +153,7 @@ Achieving total organizational alignment around transparent digital infrastructu
 
 When Rankur engineered the digital platform and governance infrastructure for [Wafa Educational & Charitable Trust](https://www.wafatrustindia.org/), complete organizational alignment was required across leadership, operations, and external communications. In the philanthropic sector, institutional legitimacy requires absolute transparency, verifiable data, and zero discrepancy between real-world operations and digital records.
 
-Rankur structured a high-performance digital asset that seamlessly integrated institutional reporting, compliance filings, and real-time operational milestones. By creating an unassailable standard of digital transparency, the platform established permanent credibility with institutional partners and automated systems alike.
+Rankur structured a high-performance digital asset that smoothly integrated institutional reporting, compliance filings, and real-time operational milestones. By creating an unassailable standard of digital transparency, the platform established permanent credibility with institutional partners and automated systems alike.
 
 Commercial B2B enterprises must apply the exact same cross-functional discipline: when engineering, marketing, and leadership present a unified, verifiable digital asset, commercial velocity compounds.
 

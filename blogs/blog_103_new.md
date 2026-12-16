@@ -172,7 +172,7 @@ Read our complete breakdown of [Generative Engine Optimization for enterprise se
 
 ## Real-World Institutional Validation: Wafa Educational & Charitable Trust
 
-The power of executing rigorous competitor and landscape gap analyses to establish dominant institutional leadership is demonstrated in major non-profit transformations.
+The power of executing rigorous competitor and market gap analyses to establish dominant institutional leadership is demonstrated in major non-profit transformations.
 
 When Rankur engineered the digital infrastructure for [Wafa Educational & Charitable Trust](https://www.wafatrustindia.org/), the organization was operating in a crowded international philanthropic ecosystem dominated by massive legacy non-governmental organizations. These legacy institutions had decades of brand recognition but suffered from opaque reporting, slow-loading legacy websites, and disconnected stakeholder communication.
 

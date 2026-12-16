@@ -16,7 +16,7 @@ For over twenty years, the B2B digital marketing playbook followed a predictable
 
 That unified model has permanently splintered.
 
-The rapid adoption of generative search engines (including Perplexity, ChatGPT Search, and Google AI Overviews) has created a dual search landscape. High-ticket enterprise buyers are no longer manually browsing ten individual search results; they are prompting AI assistants to synthesize market research and provide vetted vendor recommendations.
+The rapid adoption of generative search engines (including Perplexity, ChatGPT Search, and Google AI Overviews) has created a dual search market. High-ticket enterprise buyers are no longer manually browsing ten individual search results; they are prompting AI assistants to synthesize market research and provide vetted vendor recommendations.
 
 To capture market share in 2026, enterprise leaders must master the structural divide between **Traditional SEO** and **Generative Engine Optimization (GEO)**.
 

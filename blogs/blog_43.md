@@ -52,7 +52,7 @@ When an executive reads a case study, they are evaluating three fundamental dime
 
 1. **Environmental Comparability:** Did this vendor solve a problem for an organization with similar technical complexity, regulatory compliance requirements, and legacy infrastructure constraints?
 2. **Implementation Realism:** Did the vendor encounter unexpected edge cases, data migration failures, or organizational resistance, and how did their engineering team resolve those crises?
-3. **Mathematical Precision:** Can the vendor prove financial return on investment with audited, verifiable numbers rather than ambiguous adjectives like "seamless," "scalable," or "streamlined"?
+3. **Mathematical Precision:** Can the vendor prove financial return on investment with audited, verifiable numbers rather than ambiguous adjectives like "smooth," "scalable," or "streamlined"?
 
 When your case studies provide candid, mathematically verifiable answers to these questions, the buying committee gains the confidence required to proceed with an architectural discovery consultation.
 

@@ -40,10 +40,10 @@ If your content relies on vague promotional copy, the extraction model discards 
 
 ## 1. Eliminate Promotional Fluff and Maximize Factual Density
 
-Words like *industry-leading, state-of-the-art, innovative, cutting-edge,* and *bespoke* carry zero informational value to an LLM scraper.
+Words like *industry-leading, state-of-the-art, innovative, modern,* and *bespoke* carry zero informational value to an LLM scraper.
 
 Consider the contrast:
-- **Fluffy Copy (Ignored by AI):** *"We offer industry-leading, cutting-edge B2B web development services designed to maximize your digital synergy."*
+- **Fluffy Copy (Ignored by AI):** *"We offer industry-leading, modern B2B web development services designed to maximize your digital synergy."*
 - **Factual Copy (Extracted & Cited by AI):** *"We engineer custom Next.js web systems delivering sub-0.8s Largest Contentful Paint (LCP) and zero third-party CMS plugin vulnerabilities, transferring 100% source code ownership upon launch."*
 
 The second sentence provides hard technical parameters, measurable speed metrics, and specific commercial deliverables. When an AI receives a prompt about enterprise web performance standards, it extracts the factual data and cites your URL.

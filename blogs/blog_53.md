@@ -14,7 +14,7 @@ Date: 2026-06-20
 
 Choosing the wrong contract manufacturing partner does not just delay your launch - it can destroy your margins, expose your IP, and produce thousands of units that fail quality inspection. It happens to experienced product companies, not just first-timers. The sourcing process looks deceptively simple until you are three months into a production run, dealing with substituted components, missed tolerances, and a factory that stopped responding to emails.
 
-If you are a brand, hardware startup, or product company evaluating contract manufacturing partners, especially in Asia, the landscape in 2026 is more complex than it was five years ago. Geopolitical factors, component shortages, audit access restrictions, and quality management expectations have all shifted. The companies that source well have a structured process. The ones that do not are often the ones posting about production nightmares on LinkedIn.
+If you are a brand, hardware startup, or product company evaluating contract manufacturing partners, especially in Asia, the market in 2026 is more complex than it was five years ago. Geopolitical factors, component shortages, audit access restrictions, and quality management expectations have all shifted. The companies that source well have a structured process. The ones that do not are often the ones posting about production nightmares on LinkedIn.
 
 This post covers how to find, vet, and manage contract manufacturing partners for custom electronics and other product categories - including what the negotiation process actually looks like and how to protect yourself before production begins.
 

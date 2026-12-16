@@ -127,7 +127,7 @@ Transforming a dormant B2B website into a high-margin lead generation asset does
 ```
 
 ### Week 1: Strip Away the Buzzwords
-Audit your top three landing pages. Delete every generic adjective ("world-class," "cutting-edge," "synergistic"). State exactly who you serve, what measurable outcome you deliver, and why your approach is structurally superior to commodity alternatives.
+Audit your top three landing pages. Delete every generic adjective ("world-class," "modern," "synergistic"). State exactly who you serve, what measurable outcome you deliver, and why your approach is structurally superior to commodity alternatives.
 
 ### Week 2: Inject Verifiable Evidence
 Remove all stock photography. Place authentic founder portraits and verified client success metrics above the fold. Ensure every testimonial features a full name, corporate title, and company logo.

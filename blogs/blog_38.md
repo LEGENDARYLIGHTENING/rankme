@@ -117,7 +117,7 @@ Instead of writing a standard, boring marketing case study, co-author a **High-P
 - Detail the exact baseline metrics vs post-launch outcomes with complete technical and financial transparency.
 - Provide the client with polished digital assets, quote cards, and executive summaries formatted for their personal LinkedIn audience.
 
-When the client executive shares this asset across their professional network, their peers naturally comment, inquire, and reach out. The case study acts as an organic referral magnet that brings prospective enterprise buyers directly to your digital platform.
+When the client executive shares this asset across their professional network, their peers naturally comment, inquire, and reach out. The case study functions as an organic referral magnet that brings prospective enterprise buyers directly to your digital platform.
 
 To learn how to structure high-converting case study pages, explore our masterclass on [The Anatomy of a High-Margin B2B Case Study Page](/blog/anatomy-high-margin-b2b-case-study-page-335).
 

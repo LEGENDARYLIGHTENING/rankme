@@ -23,7 +23,7 @@ Instead, a Chief Technology Officer, VP of Supply Chain, or Founder opens Perple
 
 > *"Compare the top three automated compliance platforms for mid-market trucking fleets, highlighting API integrations, pricing brackets, and customer review consensus."*
 
-In less than three seconds, the generative AI model reads real-time web sources, synthesizes the competitive landscape, and delivers a concise three-paragraph answer citing two specific software vendors.
+In less than three seconds, the generative AI model reads real-time web sources, synthesizes the competitive market, and delivers a concise three-paragraph answer citing two specific software vendors.
 
 If your company is not cited in that AI response, you have already lost the contract before your sales team ever knew the opportunity existed.
 
@@ -33,7 +33,7 @@ Welcome to the era of **Generative Engine Optimization (GEO)**. This comprehensi
 
 ## 1. The Dual Discovery Reality: Traditional SEO vs. Generative AI Search
 
-To win in the modern search landscape, executive leadership must understand that Googlebot and Generative AI engines evaluate web pages using fundamentally different mathematical mechanisms:
+To win in the modern search market, executive leadership must understand that Googlebot and Generative AI engines evaluate web pages using fundamentally different mathematical mechanisms:
 
 ```
 +-------------------------------------------------------------------------------+

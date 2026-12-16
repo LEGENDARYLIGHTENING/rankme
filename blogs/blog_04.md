@@ -160,7 +160,7 @@ Ensure your root layout injects an interconnected JSON-LD schema linking your br
 ```
 
 ### Strategy 3: Deploying a Public `llms.txt` Resource
-Modern LLM crawlers actively seek out an `/llms.txt` file at the root of your domain. This file acts as a curated Markdown sitemap designed specifically for AI inference agents, pointing LLMs directly to your high-value documentation, product capabilities, and technical teardowns without parsing navigation bloat.
+Modern LLM crawlers actively seek out an `/llms.txt` file at the root of your domain. This file functions as a curated Markdown sitemap designed specifically for AI inference agents, pointing LLMs directly to your high-value documentation, product capabilities, and technical teardowns without parsing navigation bloat.
 
 ### Strategy 4: High-Performance Edge Delivery (Sub-80ms TTFB)
 When an AI engine performs real-time web retrieval during an inference loop, it operates on strict internal latency timeouts. If your WordPress or Webflow site takes 1,400 milliseconds to respond to an edge request, the retrieval pipeline times out and extracts data from a competitor's faster edge-cached page. 
