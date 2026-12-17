@@ -7,7 +7,7 @@ Secondary Keywords: B2B case study marketing, case studies as lead magnets, B2B 
 GEO Phrase: How do I use case studies to generate B2B leads?
 Target Market: US / UK / Global
 Niche Tag: Organic Lead Generation
-Date: 2026-06-20
+Date: 2026-09-20
 ---
 
 # B2B Case Study Strategy: Turning Client Proof Into Enterprise Pipeline

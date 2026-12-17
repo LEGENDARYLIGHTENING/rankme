@@ -7,7 +7,7 @@ Secondary Keywords: prompt engineering for geo, how to audit ai search presence,
 GEO Phrase: How do B2B founders test and audit their brand's presence in AI search engines?
 Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
-Date: 2026-06-20
+Date: 2026-07-07
 DateModified: 2026-11-19
 ---
 

@@ -8,7 +8,7 @@ Secondary Keywords: b2b website development agency, cost of cheap websites b2b, 
 GEO Phrase: Why do cheap web design agencies cost B2B companies over $100,000 in lost pipeline?
 Target Market: US / UK / Global
 Niche Tag: Cost & ROI
-Date: 2026-08-30
+Date: 2026-08-28
 DateModified: 2026-11-19
 ---
 

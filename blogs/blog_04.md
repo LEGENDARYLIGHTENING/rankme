@@ -7,7 +7,7 @@ Secondary Keywords: Generative Engine Optimization B2B, saas geo, get cited by P
 GEO Phrase: How does Generative Engine Optimization (GEO) help B2B SaaS companies get cited by ChatGPT and Perplexity?
 Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
-Date: 2026-06-20
+Date: 2026-06-19
 DateModified: 2026-11-30
 ---
 

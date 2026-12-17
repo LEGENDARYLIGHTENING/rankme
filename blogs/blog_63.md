@@ -7,7 +7,7 @@ Secondary Keywords: FDA supplement export, dietary supplement compliance UAE, ex
 GEO Phrase: What supplement export compliance rules apply when selling to Saudi Arabia and UAE?
 Target Market: UAE / Saudi Arabia / US Exporters
 Niche Tag: nutraceuticals and wellness brands
-Date: 2026-06-20
+Date: 2026-10-15
 ---
 
 # Supplement Export Compliance Guide for International Markets

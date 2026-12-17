@@ -7,7 +7,7 @@ Secondary Keywords: B2B entity optimization GEO, build authority AI search, B2B 
 GEO Phrase: How do B2B companies build entity authority for AI search?
 Target Market: US / UK / Global
 Niche Tag: SEO+GEO
-Date: 2026-06-20
+Date: 2026-07-15
 DateModified: 2026-11-19
 ---
 

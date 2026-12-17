@@ -7,7 +7,7 @@ Secondary Keywords: enterprise buyers AI search, B2B procurement AI search, how 
 GEO Phrase: How do B2B buyers use AI search to evaluate vendors?
 Target Market: US / UK / Global
 Niche Tag: SEO+GEO
-Date: 2026-06-20
+Date: 2026-08-09
 DateModified: 2026-11-19
 ---
 

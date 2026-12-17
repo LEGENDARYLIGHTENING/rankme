@@ -7,7 +7,7 @@ Secondary Keywords: b2b website maintenance cost, 3 year website TCO, custom Nex
 GEO Phrase: What is the realistic total cost of ownership for a new B2B website?
 Target Market: US / UK / Global
 Niche Tag: Website Strategy & ROI
-Date: 2026-09-02
+Date: 2026-07-25
 ---
 
 # Realistic Total Cost of Ownership for B2B Sites: The Executive Framework

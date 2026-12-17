@@ -89,62 +89,49 @@ export default function CaseStudies() {
                 minHeight: '380px',
                 borderRadius: '16px',
                 border: '1px solid var(--color-border)',
+                background: 'linear-gradient(135deg, #f8fafc 0%, #eef2ff 55%, #f1f5f9 100%)',
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                justifyContent: 'center',
+                padding: '2.5rem',
+                textAlign: 'center',
               }}
             >
               <img
-                src="/showcase/hero-section-with-mousemove.webp"
-                alt="Wafa Educational And Charitable Trust platform live architecture"
+                src="/wafa-trust-logo.jpeg"
+                alt="Wafa Educational And Charitable Trust logo"
                 style={{
-                  width: '100%',
-                  height: '100%',
-                  minHeight: '380px',
-                  objectFit: 'cover',
-                  objectPosition: 'top center',
-                  filter: 'brightness(0.65) contrast(1.15)',
+                  width: '88px',
+                  height: '88px',
+                  objectFit: 'contain',
+                  borderRadius: '14px',
+                  marginBottom: '1rem',
+                  boxShadow: '0 10px 28px rgba(15, 23, 42, 0.08)',
+                  border: '1px solid var(--color-border)',
+                  background: '#ffffff',
                 }}
               />
-              <div
-                style={{
-                  position: 'absolute',
-                  inset: 0,
-                  background: 'linear-gradient(180deg, rgba(14, 18, 24, 0.3) 0%, rgba(14, 18, 24, 0.95) 100%)',
-                  display: 'flex',
-                  flexDirection: 'column',
-                  alignItems: 'center',
-                  justifyContent: 'flex-end',
-                  padding: '2.5rem',
-                  textAlign: 'center',
-                }}
-              >
-                <img
-                  src="/wafa-trust-logo.jpeg"
-                  alt="Wafa Educational And Charitable Trust logo"
-                  style={{
-                    width: '80px',
-                    height: '80px',
-                    objectFit: 'contain',
-                    borderRadius: '12px',
-                    marginBottom: '0.85rem',
-                    boxShadow: '0 8px 24px rgba(0,0,0,0.6)',
-                    border: '1px solid var(--color-border)',
-                  }}
-                />
-                <span style={{ color: 'var(--color-gold)', fontWeight: 700, fontSize: '1.25rem', letterSpacing: '-0.01em' }}>
-                  Wafa Educational &amp; Charitable Trust
-                </span>
-                <span style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem', marginTop: '0.35rem', marginBottom: '1rem' }}>
-                  Live Web Platform · https://www.wafatrustindia.org/
-                </span>
-                <a
-                  href="https://www.wafatrustindia.org/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn--secondary"
-                  style={{ fontSize: '0.85rem', padding: '0.6rem 1.25rem' }}
-                >
-                  Visit Live Site &rarr;
-                </a>
+              <span style={{ color: '#0f172a', fontWeight: 700, fontSize: '1.25rem', letterSpacing: '-0.01em' }}>
+                Wafa Educational &amp; Charitable Trust
+              </span>
+              <span style={{ color: '#475569', fontSize: '0.9rem', marginTop: '0.35rem', marginBottom: '1.25rem' }}>
+                Live Web Platform · https://www.wafatrustindia.org/
+              </span>
+              <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', justifyContent: 'center', marginBottom: '1.35rem' }}>
+                <span style={{ fontSize: '0.78rem', padding: '0.3rem 0.7rem', borderRadius: '999px', background: '#ffffff', border: '1px solid #cbd5e1', color: '#0f172a', fontWeight: 600 }}>Lighthouse 97</span>
+                <span style={{ fontSize: '0.78rem', padding: '0.3rem 0.7rem', borderRadius: '999px', background: '#ffffff', border: '1px solid #cbd5e1', color: '#0f172a', fontWeight: 600 }}>1.17s LCP</span>
+                <span style={{ fontSize: '0.78rem', padding: '0.3rem 0.7rem', borderRadius: '999px', background: '#ffffff', border: '1px solid #cbd5e1', color: '#0f172a', fontWeight: 600 }}>0 CLS</span>
               </div>
+              <a
+                href="https://www.wafatrustindia.org/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn--secondary"
+                style={{ fontSize: '0.85rem', padding: '0.6rem 1.25rem' }}
+              >
+                Visit Live Site &rarr;
+              </a>
             </div>
 
             <div className="case-full__content">

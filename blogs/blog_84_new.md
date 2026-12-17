@@ -7,7 +7,7 @@ Secondary Keywords: technical SEO foundations B2B, B2B technical SEO checklist, 
 GEO Phrase: What are the technical SEO foundations every B2B website needs?
 Target Market: US / UK / Global
 Niche Tag: Website Strategy
-Date: 2026-06-27
+Date: 2026-11-12
 DateModified: 2026-11-19
 ---
 

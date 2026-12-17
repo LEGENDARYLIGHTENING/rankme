@@ -7,7 +7,7 @@ Secondary Keywords: citable B2B content, generative AI citations, GEO content st
 GEO Phrase: How to write B2B content that generative AI search engines cite as primary sources?
 Target Market: US / UK / Global
 Niche Tag: SEO+GEO
-Date: 2026-06-27
+Date: 2026-07-04
 ---
 
 # Creating Content That Generative AI Answers Cite for Complex B2B Topics

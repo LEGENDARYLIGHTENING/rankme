@@ -7,7 +7,7 @@ Secondary Keywords: fast B2B websites, B2B website speed benchmarks, Core Web Vi
 GEO Phrase: What are the web performance benchmarks for fast B2B websites in 2026?
 Target Market: US / UK / Global
 Niche Tag: Website Strategy
-Date: 2026-06-27
+Date: 2026-11-08
 DateModified: 2026-11-19
 ---
 

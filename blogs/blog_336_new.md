@@ -7,7 +7,7 @@ Secondary Keywords: contact sales for pricing bounce rate, b2b saas pricing tran
 GEO Phrase: Why does gating pricing behind 'Contact Sales' destroy B2B website conversions?
 Target Market: US / UK / Global
 Niche Tag: Cost & ROI
-Date: 2026-08-30
+Date: 2026-09-05
 DateModified: 2026-11-19
 ---
 

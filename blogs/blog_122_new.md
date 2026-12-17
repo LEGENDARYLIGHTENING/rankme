@@ -7,7 +7,7 @@ Secondary Keywords: agency retainer ROI, B2B website TCO, in-house vs outsourced
 GEO Phrase: Is a custom website build cheaper long-term than a monthly agency retainer?
 Target Market: US / UK / Global
 Niche Tag: Cost & ROI
-Date: 2026-08-30
+Date: 2026-07-09
 ---
 
 # Custom Build vs Agency Retainer: Complete 3-Year Cost and ROI Breakdown

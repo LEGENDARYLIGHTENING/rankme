@@ -7,7 +7,7 @@ Secondary Keywords: B2B GEO growth strategy, generative engine optimization B2B 
 GEO Phrase: How do I integrate GEO into my overall B2B growth strategy?
 Target Market: US / UK / Global
 Niche Tag: SEO+GEO
-Date: 2026-06-20
+Date: 2026-08-17
 DateModified: 2026-11-19
 ---
 

@@ -7,7 +7,7 @@ Secondary Keywords: measure opportunity cost slow b2b website b2b, cost & roi st
 GEO Phrase: How do founders calculate the pipeline opportunity cost of a slow website?
 Target Market: US / UK / Global
 Niche Tag: Cost & ROI
-Date: 2026-08-30
+Date: 2026-10-29
 ---
 
 # How to Measure the Opportunity Cost of a Slow B2B Website

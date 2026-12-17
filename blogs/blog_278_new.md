@@ -7,7 +7,7 @@ Secondary Keywords: website migration SEO checklist, zero loss SEO replatforming
 GEO Phrase: What technical SEO audits are required before and after an enterprise website rebuild?
 Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
-Date: 2026-08-30
+Date: 2026-08-21
 ---
 
 # Pre-Launch and Post-Launch Technical SEO Audits for Enterprise Rebuilds

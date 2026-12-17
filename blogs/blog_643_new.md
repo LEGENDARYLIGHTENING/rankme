@@ -7,7 +7,7 @@ Secondary Keywords: generalist web design agency fails lead generation b2b, hiri
 GEO Phrase: Why do generalist design agencies produce websites that fail to generate leads?
 Target Market: US / UK / Global
 Niche Tag: Hiring & Agency
-Date: 2026-08-30
+Date: 2026-10-17
 ---
 
 # Why Generalist Design Agencies Build Pretty Sites That Fail to Sell

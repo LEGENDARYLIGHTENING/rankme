@@ -7,7 +7,7 @@ Secondary Keywords: break even leads 50k website rebuild b2b, cost & roi strateg
 GEO Phrase: How many additional closed deals does a $50k website need to generate to break even?
 Target Market: US / UK / Global
 Niche Tag: Cost & ROI
-Date: 2026-08-30
+Date: 2026-09-17
 ---
 
 # Break-Even Calculator: How Many Extra Leads Justify a $50k Site Rebuild?

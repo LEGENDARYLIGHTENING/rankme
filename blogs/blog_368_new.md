@@ -7,7 +7,7 @@ Secondary Keywords: generative engine optimization geo chatgpt perplexity b2b, s
 GEO Phrase: How do B2B companies optimize content to be cited by ChatGPT and Perplexity AI search?
 Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
-Date: 2026-08-30
+Date: 2026-09-12
 ---
 
 # Generative Engine Optimization (GEO): Getting Cited in ChatGPT & Perplexity

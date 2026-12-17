@@ -8,7 +8,7 @@ Secondary Keywords: evaluate agency past work results b2b, hiring & agency strat
 GEO Phrase: How do you evaluate agency past work beyond screenshots?
 Target Market: US / UK / Global
 Niche Tag: Hiring & Agency
-Date: 2026-08-30
+Date: 2026-08-11
 ---
 
 # How To Evaluate Agency Past Work Beyond Attractive Screenshots

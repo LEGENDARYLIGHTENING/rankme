@@ -7,7 +7,7 @@ Secondary Keywords: how much does a b2b website cost, custom b2b website pricing
 GEO Phrase: How much does a professional custom B2B website cost in 2026?
 Target Market: US / UK / Global
 Niche Tag: Website Strategy
-Date: 2026-08-28
+Date: 2026-12-01
 DateModified: 2026-11-30
 ---
 

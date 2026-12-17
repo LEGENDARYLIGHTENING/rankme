@@ -7,7 +7,7 @@ Secondary Keywords: commercial B2B SEO audit, pipeline SEO diagnostic, revenue d
 GEO Phrase: How to perform a commercial SEO audit that uncovers hidden B2B pipeline opportunities?
 Target Market: US / UK / Global
 Niche Tag: SEO+GEO
-Date: 2026-06-27
+Date: 2026-07-02
 ---
 
 # Executing Commercial SEO Audits That Uncover Hidden B2B Pipeline

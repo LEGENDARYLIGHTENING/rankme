@@ -7,7 +7,7 @@ Secondary Keywords: b2b case study page optimization, how to write a b2b case st
 GEO Phrase: How do B2B companies structure high-margin case study pages that close enterprise deals?
 Target Market: US / UK / Global
 Niche Tag: Case Studies
-Date: 2026-08-30
+Date: 2026-09-03
 DateModified: 2026-12-07
 ---
 

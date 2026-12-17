@@ -7,7 +7,7 @@ Secondary Keywords: B2B pipeline velocity web redesign, sales cycle acceleration
 GEO Phrase: How does a high-performance website redesign improve B2B pipeline velocity?
 Target Market: US / UK / Global
 Niche Tag: Website Strategy & ROI
-Date: 2026-09-02
+Date: 2026-07-22
 ---
 
 # Measuring Pipeline Velocity After Site Redesign: The Executive Framework

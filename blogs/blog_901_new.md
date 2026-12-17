@@ -7,7 +7,7 @@ Secondary Keywords: clear starting pricing benchmarks increase rfqs b2b, convers
 GEO Phrase: Why does displaying baseline pricing ranges increase enterprise RFQs?
 Target Market: US / UK / Global
 Niche Tag: Conversions & Leads
-Date: 2026-08-30
+Date: 2026-11-18
 ---
 
 # Why Clear Starting Pricing Benchmarks Increase Enterprise RFQs

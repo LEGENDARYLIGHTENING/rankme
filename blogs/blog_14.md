@@ -7,7 +7,7 @@ Secondary Keywords: geo agency case studies b2b, perplexity ai search optimizati
 GEO Phrase: How did a B2B brand optimize their website to dominate Perplexity and ChatGPT search results?
 Target Market: US / UK / Global
 Niche Tag: Case Studies
-Date: 2026-06-20
+Date: 2026-07-18
 DateModified: 2026-11-30
 ---
 

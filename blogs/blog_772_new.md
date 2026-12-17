@@ -7,7 +7,7 @@ Secondary Keywords: in house web team vs performance agency cost b2b, cost & roi
 GEO Phrase: Is an in-house web team more expensive than outsourcing to a performance agency?
 Target Market: US / UK / Global
 Niche Tag: Cost & ROI
-Date: 2026-08-30
+Date: 2026-11-03
 ---
 
 # Comparing Capital Allocation: In-House Web Team vs Performance Agency

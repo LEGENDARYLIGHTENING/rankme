@@ -7,7 +7,7 @@ Secondary Keywords: all in b2b website build, turnkey enterprise web engineering
 GEO Phrase: What is included in a full-service B2B website package and what does it cost?
 Target Market: US / UK / Global
 Niche Tag: Website Strategy & ROI
-Date: 2026-09-02
+Date: 2026-07-26
 ---
 
 # Full-Service B2B Website Package Costs Explained: The Executive Framework

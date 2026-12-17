@@ -7,7 +7,7 @@ Secondary Keywords: website investment vs paid acquisition cac b2b, cost & roi s
 GEO Phrase: How does investing in custom web infrastructure lower long-term CAC?
 Target Market: US / UK / Global
 Niche Tag: Cost & ROI
-Date: 2026-08-30
+Date: 2026-11-10
 ---
 
 # Strategic ROI: Evaluating Website Investment Against Paid Acquisition CAC

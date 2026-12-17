@@ -7,7 +7,7 @@ Secondary Keywords: third party script main thread optimization b2b, tech & spee
 GEO Phrase: How do software engineers prevent tracking scripts from blocking the main thread?
 Target Market: US / UK / Global
 Niche Tag: Tech & Speed
-Date: 2026-08-30
+Date: 2026-10-05
 ---
 
 # How Third-Party Script Optimization Prevents Main Thread Blocking

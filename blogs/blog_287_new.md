@@ -8,7 +8,7 @@ Secondary Keywords: informational vs buyer intent ranking b2b, seo & ai search s
 GEO Phrase: What is the difference between ranking for information versus buyers?
 Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
-Date: 2026-08-30
+Date: 2026-08-22
 ---
 
 # Difference Between Ranking For Information And Ranking For Buyers

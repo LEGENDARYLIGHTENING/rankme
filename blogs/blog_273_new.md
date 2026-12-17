@@ -7,7 +7,7 @@ Secondary Keywords: minimum viable seo new website b2b, seo & ai search strategy
 GEO Phrase: What minimum viable SEO setup does every new website need at launch?
 Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
-Date: 2026-08-30
+Date: 2026-08-20
 ---
 
 # Minimum Viable Seo Setup Every New Website Needs At Launch

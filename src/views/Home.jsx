@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Compass, Code2, Search, FileText, BarChart3 } from 'lucide-react';
+import { Compass, Code2, Search, FileText, BarChart3, Cpu, Factory, Briefcase, HeartHandshake } from 'lucide-react';
 import HeroSection from '../components/HeroSection';
 import ClientTrustBar from '../components/ClientTrustBar';
 import TechStackBar from '../components/TechStackBar';
@@ -10,6 +10,7 @@ import SpotlightCard from '../components/SpotlightCard';
 import ProcessSteps from '../components/ProcessSteps';
 import Testimonials from '../components/Testimonials';
 import Guarantee from '../components/Guarantee';
+import WorldGlobe3D from '../components/WorldGlobe3D';
 import { VERIFIED_CREDENTIALS } from '../data/credentials';
 import './Home.css';
 import './Blog.css';
@@ -45,47 +46,47 @@ const portfolioShowcases = [
 const capabilities = [
   {
     icon: Compass,
-    title: 'Strategic Positioning & Market Authority',
+    title: 'Clear Positioning & Messaging',
     badge: 'Discovery & Copy',
     description:
-      'Most B2B platforms rely on generic corporate buzzwords that confuse serious buyers. We establish clear commercial positioning, high-intent value propositions, and unambiguous proof that commands executive trust.',
-    deliverables: ['Executive Positioning Framework', 'Buyer Intent Alignment', 'High-Trust Commercial Copy'],
+      'Most B2B sites bury what they actually sell under vague buzzwords. I rewrite your homepage and service pages so buyers understand your offer in five seconds.',
+    deliverables: ['Above-the-Fold Positioning', 'Buyer Intent Alignment', 'Plain-English Service Copy'],
   },
   {
     icon: Code2,
-    title: 'Custom Next.js Web Infrastructure & Pipeline Architecture',
-    badge: 'Engineering & Revenue',
+    title: 'Custom Next.js Websites You Own',
+    badge: 'Engineering & Speed',
     description:
-      'Custom-engineered from the ground up for B2B and mission-driven organisations. Clean server-rendered Next.js architecture, frictionless demo booking pathways, and 100% intellectual property ownership with zero plugin bloat.',
-    deliverables: ['Custom Next.js Architecture', 'Frictionless Inbound Capture', '100% Client Code & Asset Ownership'],
+      'Built from scratch for B2B and mission-driven teams. You get fast server-rendered pages, simple demo booking flows, and 100% GitHub code ownership without plugin bloat.',
+    deliverables: ['Custom Next.js Architecture', 'Clean Lead Capture Flows', '100% Client Code Ownership'],
   },
   {
     icon: Search,
-    title: 'Search Authority & Generative AI Discovery',
+    title: 'Google SEO & AI Search Visibility',
     badge: 'SEO & GEO',
     description:
-      'Search positioning engineered for Google, ChatGPT, and Perplexity. We structure your digital footprint so search engines and AI systems can parse your services and proof clearly.',
+      'Built so Google, ChatGPT, and Perplexity can read and cite your pages accurately. I fix crawl errors, add structured schema, and protect rankings during redesigns.',
     deliverables: [
-      'Clean Technical Crawlability for Google & AI Bots',
-      'Structured JSON-LD Entity & Service Schema',
-      'Intent-Mapped Commercial & Pillar Pages',
+      'Clean Crawlability for Google & AI Bots',
+      'Structured JSON-LD Service Schema',
+      'Intent-Mapped Commercial Pages',
     ],
   },
   {
     icon: FileText,
-    title: 'Commercial Demand & Category Authority',
+    title: 'Bottom-of-Funnel Content That Converts',
     badge: 'Content Equity',
     description:
-      'We eliminate low-quality content churn and build structured digital ecosystems focused on buyers actively evaluating solutions.',
-    deliverables: ['Solution Architecture & Intent Mapping', 'Comparison & Decision Guides', 'Clean Internal Linking'],
+      'I skip high-volume filler blogs and focus on comparison pages, migration guides, and proof-backed articles for buyers actively comparing options.',
+    deliverables: ['Solution & Comparison Pages', 'Buyer Decision Guides', 'Clean Internal Linking'],
   },
   {
     icon: BarChart3,
-    title: 'Conversion Architecture & Pipeline Telemetry',
+    title: 'Conversion & Analytics Setup',
     badge: 'Analytics & CRO',
     description:
-      'We focus on turning existing traffic into qualified inquiries through clear UX engineering and privacy-compliant analytics.',
-    deliverables: ['Frictionless Inbound Flow Engineering', 'Qualified Lead Routing', 'GA4 Conversion Event Setup'],
+      'I turn existing traffic into qualified inquiries with cleaner page layouts and privacy-compliant conversion tracking.',
+    deliverables: ['2-Step Lead Capture Forms', 'Qualified Lead Routing', 'GA4 Conversion Event Setup'],
   },
 ];
 
@@ -118,27 +119,27 @@ const comparisonData = [
 ];
 
 const niches = [
-  { label: 'B2B SaaS & Tech', to: '/saas-websites' },
-  { label: 'Industrial & manufacturing', to: '/blog/rfq-generation-content-strategies-b2b-manufacturers' },
-  { label: 'Professional services', to: '/services' },
-  { label: 'Wafa Educational & Charitable Trust (Client Case Study)', to: '/case-studies#wafa-case-study' },
+  { icon: Cpu, label: 'B2B SaaS & Tech', to: '/saas-websites' },
+  { icon: Factory, label: 'Industrial & manufacturing', to: '/blog/rfq-generation-content-strategies-b2b-manufacturers' },
+  { icon: Briefcase, label: 'Professional services', to: '/services' },
+  { icon: HeartHandshake, label: 'Wafa Educational & Charitable Trust (Client Case Study)', to: '/case-studies#wafa-case-study' },
 ];
 
 const processSteps = [
   {
-    title: '1. Strategic Diagnostic Audit',
+    title: '1. Diagnostic & Roadmap',
     description:
-      'We perform an in-depth evaluation of your current search footprint, technical bottlenecks, and buyer conversion friction: delivering a prioritized roadmap for maximum commercial impact.',
+      'I audit your search visibility, technical crawl bottlenecks, and page conversion leaks, then hand you a clear priority list.',
   },
   {
-    title: '2. Dedicated Architecture & Sprint Build',
+    title: '2. Build & Migrate',
     description:
-      'Your platform is custom-engineered using Next.js and clean search standards, backed by milestone deliverables and 100% source code ownership.',
+      'I rebuild your pages in Next.js with clean URLs, redirects, and schema, with milestone sign-offs and full GitHub code ownership.',
   },
   {
-    title: '3. Pipeline Velocity & Ongoing Optimization',
+    title: '3. Track & Refine',
     description:
-      'Post-launch, analytics and indexation monitoring help refine buyer engagement, search visibility, and inbound pipeline quality.',
+      'After launch, I monitor Search Console indexing and conversion events so your team sees exactly which pages drive inquiries.',
   },
 ];
 
@@ -186,7 +187,7 @@ export default function Home() {
             <span className="text-gold">Looks Busy But Converts Nothing</span>
           </>
         }
-        subtitle="I build custom Next.js web platforms for B2B and mission-driven organisations that turn organic and direct traffic into qualified inquiries—with 100% GitHub source code ownership and zero retainer lock-in."
+        subtitle="I build custom Next.js websites for B2B and mission-driven teams to turn organic and direct traffic into qualified inquiries, with 100% GitHub code ownership and zero retainer lock-in."
         primaryCTA={{ to: '/free-audit', label: 'Claim Free Pipeline Audit' }}
         secondaryCTA={{ to: '/case-studies', label: 'Inspect Live Builds' }}
       />
@@ -239,8 +240,8 @@ export default function Home() {
 
       {/* Production Tech Stack */}
       <TechStackBar
-        title="Conversion-Engineered Architecture: How We Stop Inquiry Leakage"
-        subtitle="We deploy Next.js edge infrastructure, verified GA4 conversion telemetry, and deterministic Google indexing so every organic visitor has a clear path to contact."
+        title="Conversion-Focused Architecture: How I Stop Inquiry Leakage"
+        subtitle="I deploy Next.js edge pages, consent-gated GA4 tracking, and clean Google indexing so every visitor has a clear path to contact you."
       />
 
       {/* Founder Section */}
@@ -343,6 +344,8 @@ export default function Home() {
         </div>
       </section>
 
+      <WorldGlobe3D />
+
       {/* The Architectural Breakdown / Comparison Table */}
       <section style={{ padding: 'var(--space-5xl) 0', backgroundColor: 'var(--color-black)' }}>
         <div className="container">
@@ -398,32 +401,22 @@ export default function Home() {
             {portfolioShowcases.map((cs) => {
               return (
                 <div key={cs.id} className="case-showcase-card" style={{ maxWidth: '780px', margin: '0 auto', width: '100%' }}>
-                  <div className="case-showcase-card__image-wrap" style={{ minHeight: '260px', position: 'relative', overflow: 'hidden' }}>
-                    <img
-                      src="/showcase/hero-section-with-mousemove.webp"
-                      alt="Wafa Educational And Charitable Trust platform architecture"
-                      style={{
-                        width: '100%',
-                        height: '100%',
-                        minHeight: '260px',
-                        objectFit: 'cover',
-                        objectPosition: 'top center',
-                        filter: 'brightness(0.7) contrast(1.15)',
-                      }}
-                    />
-                    <div
-                      style={{
-                        position: 'absolute',
-                        inset: 0,
-                        background: 'linear-gradient(180deg, rgba(14, 18, 24, 0.45) 0%, rgba(14, 18, 24, 0.96) 100%)',
-                        display: 'flex',
-                        flexDirection: 'column',
-                        alignItems: 'center',
-                        justifyContent: 'flex-end',
-                        padding: '1.75rem',
-                        textAlign: 'center',
-                      }}
-                    >
+                  <div
+                    className="case-showcase-card__image-wrap"
+                    style={{
+                      minHeight: '260px',
+                      position: 'relative',
+                      overflow: 'hidden',
+                      background: 'linear-gradient(135deg, #f8fafc 0%, #eef2ff 55%, #f1f5f9 100%)',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      padding: '2rem',
+                      textAlign: 'center',
+                    }}
+                  >
+                    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
                       <img
                         src="/wafa-trust-logo.jpeg"
                         alt="Wafa Educational And Charitable Trust logo"
@@ -491,20 +484,27 @@ export default function Home() {
           <p className="section-label">Who This Architecture Serves</p>
           <h2 className="section-title">Built for B2B &amp; Mission-Driven Teams Scaling Inbound Pipeline</h2>
           <p style={{ maxWidth: '680px', margin: '0 auto var(--space-2xl)', textAlign: 'center', color: 'var(--color-text-muted)', fontSize: '1rem', lineHeight: '1.7' }}>
-            I partner directly with founders, revenue leaders, and technical teams selling high-consideration products and services—delivering custom Next.js platforms without agency templates or retainer lock-in.
+            I work directly with founders, revenue leaders, and technical teams who want a fast custom Next.js site without agency templates or monthly retainers.
           </p>
           <div className="niche-strip__grid">
-            {niches.map((niche, i) =>
-              niche.to ? (
+            {niches.map((niche, i) => {
+              const Icon = niche.icon;
+              const content = (
+                <span style={{ display: 'inline-flex', flexDirection: 'column', alignItems: 'center', gap: '0.65rem' }}>
+                  <Icon size={22} strokeWidth={1.8} style={{ color: 'var(--color-gold)' }} aria-hidden="true" />
+                  <span>{niche.label}</span>
+                </span>
+              );
+              return niche.to ? (
                 <Link key={i} href={niche.to} className="niche-strip__item">
-                  {niche.label}
+                  {content}
                 </Link>
               ) : (
                 <div key={i} className="niche-strip__item" style={{ cursor: 'default' }}>
-                  {niche.label}
+                  {content}
                 </div>
-              )
-            )}
+              );
+            })}
           </div>
         </div>
       </section>

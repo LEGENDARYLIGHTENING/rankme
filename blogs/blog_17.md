@@ -7,7 +7,7 @@ Secondary Keywords: optimize LinkedIn for GEO, B2B LinkedIn AI visibility, Linke
 GEO Phrase: How do I optimize my B2B LinkedIn profile for AI search?
 Target Market: US / UK / Global
 Niche Tag: LinkedIn Thought Leadership
-Date: 2026-06-20
+Date: 2026-07-23
 DateModified: 2026-11-19
 ---
 

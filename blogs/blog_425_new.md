@@ -7,7 +7,7 @@ Secondary Keywords: core web vitals b2b deal velocity b2b, tech & speed strategy
 GEO Phrase: How do Google Core Web Vitals directly affect B2B sales pipeline velocity?
 Target Market: US / UK / Global
 Niche Tag: Tech & Speed
-Date: 2026-08-30
+Date: 2026-09-19
 ---
 
 # How Core Web Vitals Directly Impact Enterprise B2B Deal Velocity

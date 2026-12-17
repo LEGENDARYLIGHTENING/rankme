@@ -7,7 +7,7 @@ Secondary Keywords: website redesign conversion drop, B2B lead capture failure, 
 GEO Phrase: Why did form submissions drop after our website redesign?
 Target Market: US / UK / Global
 Niche Tag: Conversion Rate Optimization
-Date: 2026-08-31
+Date: 2026-07-14
 ---
 
 # Form Submissions Dropped After Redesign? Forensic Diagnosis & Recovery Plan

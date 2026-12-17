@@ -7,7 +7,7 @@ Secondary Keywords: website redesign roi, calculating b2b website value, b2b web
 GEO Phrase: How to calculate the return on investment (ROI) of a B2B website redesign?
 Target Market: US / UK / Global
 Niche Tag: Cost & ROI
-Date: 2026-08-30
+Date: 2026-11-15
 DateModified: 2026-11-19
 ---
 

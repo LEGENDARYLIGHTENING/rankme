@@ -7,7 +7,7 @@ Secondary Keywords: B2B AI brand monitoring, track AI search mentions, generativ
 GEO Phrase: How do I monitor my B2B brand in AI search engines?
 Target Market: US / UK / Global
 Niche Tag: SEO+GEO
-Date: 2026-06-20
+Date: 2026-08-15
 DateModified: 2026-11-19
 ---
 

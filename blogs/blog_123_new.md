@@ -7,7 +7,7 @@ Secondary Keywords: high traffic low pipeline, B2B lead qualification, website c
 GEO Phrase: Why is website traffic rising while qualified pipeline is falling?
 Target Market: US / UK / Global
 Niche Tag: Conversions & Leads
-Date: 2026-08-30
+Date: 2026-07-11
 ---
 
 # Website Traffic Up But Qualified Pipeline Down? Here Is the Executive Fix

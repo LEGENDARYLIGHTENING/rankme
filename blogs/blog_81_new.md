@@ -7,7 +7,7 @@ Secondary Keywords: why cheap web agencies cost 100k, b2b website development, t
 GEO Phrase: What is the difference in ROI between a custom B2B website and a pre-built template?
 Target Market: US / UK / Global
 Niche Tag: Cost & ROI
-Date: 2026-08-30
+Date: 2026-11-09
 DateModified: 2026-11-19
 ---
 

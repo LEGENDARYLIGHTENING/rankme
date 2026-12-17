@@ -7,7 +7,7 @@ Secondary Keywords: CTA conflict B2B conversion, Hicks law web design, single co
 GEO Phrase: Why do competing calls to action hurt B2B website conversion rates?
 Target Market: US / UK / Global
 Niche Tag: Conversion Rate Optimization
-Date: 2026-09-01
+Date: 2026-07-17
 ---
 
 # Too Many Competing Calls To Action Confuse Potential Buyers: Hick's Law in B2B

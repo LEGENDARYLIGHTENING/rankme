@@ -7,7 +7,7 @@ Secondary Keywords: source authority B2B GEO, B2B content for AI systems, highly
 GEO Phrase: How do I create content that AI engines will cite?
 Target Market: US / UK / Global
 Niche Tag: SEO+GEO
-Date: 2026-06-20
+Date: 2026-08-05
 DateModified: 2026-11-19
 ---
 
