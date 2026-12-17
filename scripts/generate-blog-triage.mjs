@@ -327,10 +327,21 @@ for (const [key, list] of pkMap.entries()) {
   }
 }
 
-// Ensure all curated pillars are included
+// Ensure all curated pillars are included, EXCEPT slugs that 301-redirect in legacyRedirects.json
 for (const slug of CURATED_PILLARS) {
   if (blogs.some(b => b.slug === slug)) {
     keepSet.add(slug);
+  }
+}
+
+const legacyRedirectsPath = path.join(dataDir, 'legacyRedirects.json');
+if (fs.existsSync(legacyRedirectsPath)) {
+  const legacyRedirects = JSON.parse(fs.readFileSync(legacyRedirectsPath, 'utf8'));
+  for (const r of legacyRedirects) {
+    if (r.source && r.source.startsWith('/blog/')) {
+      const redirectedSlug = r.source.replace(/^\/blog\//, '').replace(/\/$/, '');
+      keepSet.delete(redirectedSlug);
+    }
   }
 }
 
