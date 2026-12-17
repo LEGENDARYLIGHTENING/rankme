@@ -58,7 +58,6 @@ export const metadata = {
 
 const testimonialReviews = APPROVED_TESTIMONIALS.map((t) => ({
   '@type': 'Review',
-  itemReviewed: { '@id': 'https://rankursite.com/#service' },
   author: { '@type': 'Organization', name: t.company || t.name },
   reviewBody: t.quote,
 }));
