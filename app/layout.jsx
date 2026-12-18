@@ -97,6 +97,7 @@ const masterSchema = {
       },
       sameAs: [
         'https://www.linkedin.com/company/rankursite/',
+        'https://www.instagram.com/rankursiteofficial/',
         'https://www.youtube.com/@RankursiteOfficial',
         'https://www.facebook.com/profile.php?id=61597552055363',
         'https://x.com/Rankursiteoffic',
@@ -146,6 +147,7 @@ const masterSchema = {
       ],
       sameAs: [
         'https://www.linkedin.com/company/rankursite/',
+        'https://www.instagram.com/rankursiteofficial/',
         'https://www.youtube.com/@RankursiteOfficial',
         'https://www.facebook.com/profile.php?id=61597552055363',
         'https://x.com/Rankursiteoffic',
