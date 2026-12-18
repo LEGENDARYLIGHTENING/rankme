@@ -3,7 +3,10 @@
 > Founder-led B2B web engineering and search studio led by Moksh Parjapati.
 
 ## Services
-- Custom Next.js websites, technical SEO, and generative engine optimization: https://rankursite.com/services
+- Overview of B2B web engineering, technical SEO, and GEO: https://rankursite.com/services
+- Next.js development agency for B2B SaaS: https://rankursite.com/services/nextjs-development
+- Webflow & WordPress to Next.js migration without SEO loss: https://rankursite.com/services/webflow-wordpress-to-nextjs-migration
+- Generative Engine Optimization (GEO) for ChatGPT & Perplexity: https://rankursite.com/services/generative-engine-optimization
 
 ## Case Study
 - Wafa Educational & Charitable Trust: https://rankursite.com/case-studies

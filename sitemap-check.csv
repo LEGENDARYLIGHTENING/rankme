@@ -1,6 +1,9 @@
 url,status,redirect_target,canonical,robots_meta,in_sitemap
 "https://rankursite.com",200,"","https://rankursite.com","index, follow","y"
 "https://rankursite.com/services",200,"","https://rankursite.com/services","index, follow","y"
+"https://rankursite.com/services/nextjs-development",200,"","https://rankursite.com/services/nextjs-development","index, follow","y"
+"https://rankursite.com/services/webflow-wordpress-to-nextjs-migration",200,"","https://rankursite.com/services/webflow-wordpress-to-nextjs-migration","index, follow","y"
+"https://rankursite.com/services/generative-engine-optimization",200,"","https://rankursite.com/services/generative-engine-optimization","index, follow","y"
 "https://rankursite.com/case-studies",200,"","https://rankursite.com/case-studies","index, follow","y"
 "https://rankursite.com/about",200,"","https://rankursite.com/about","index, follow","y"
 "https://rankursite.com/locations",200,"","https://rankursite.com/locations","index, follow","y"

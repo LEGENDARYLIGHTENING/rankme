@@ -25,3 +25,21 @@ export function buildBreadcrumbSchema(items) {
     })),
   };
 }
+
+/**
+ * Builds a schema.org FAQPage payload from [{ question, answer }] items.
+ */
+export function buildFaqSchema(faqs) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: faq.answer,
+      },
+    })),
+  };
+}

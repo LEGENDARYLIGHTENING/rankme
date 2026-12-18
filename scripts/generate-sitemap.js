@@ -23,6 +23,9 @@ const INDEXABLE_COUNTRY_SLUGS = new Set([
 const CORE_ROUTE_LASTMOD = {
   '/': '2026-12-07',
   '/services': '2026-12-07',
+  '/services/nextjs-development': '2026-12-18',
+  '/services/webflow-wordpress-to-nextjs-migration': '2026-12-18',
+  '/services/generative-engine-optimization': '2026-12-18',
   '/case-studies': '2026-12-07',
   '/about': '2026-12-07',
   '/locations': '2026-11-10',
