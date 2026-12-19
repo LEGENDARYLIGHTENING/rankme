@@ -26,7 +26,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://api.web3forms.com; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self' https://api.web3forms.com;"
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://api.web3forms.com; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self' https://api.web3forms.com;"
         }
       ]
     }
@@ -430,6 +430,31 @@
     {
       "source": "/:city(tampa|tampa-us|toledo|toledo-us|tucson|tucson-us|tulsa|tulsa-us|united-states|us|virginia-beach|virginia-beach-us|washington|washington-us|wichita|wichita-us|winston-salem|winston-salem-us)/:rest+",
       "destination": "/usa",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/realistic-total-cost-of-ownership-for-new-b2b-website",
+      "destination": "/blog/how-much-custom-b2b-website-costs-2026",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/full-service-website-package-cost-including-strategy-launch",
+      "destination": "/blog/how-much-custom-b2b-website-costs-2026",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/is-high-monthly-agency-retainer-actually-worth-the-investment",
+      "destination": "/blog/custom-build-vs-agency-retainer-cost-roi",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/pipeline-velocity-improvement-after-redesign-remains-unknown",
+      "destination": "/blog/website-traffic-up-qualified-pipeline-down",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/performance-based-website-pricing-models-that-share-risk",
+      "destination": "/blog/how-much-custom-b2b-website-costs-2026",
       "statusCode": 301
     }
   ]

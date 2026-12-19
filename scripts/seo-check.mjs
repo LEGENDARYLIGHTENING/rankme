@@ -363,9 +363,7 @@ async function runPrebuildChecks() {
   }
 
   const layoutSrc = fs.readFileSync(path.join(rootDir, 'app/layout.jsx'), 'utf8');
-  if (/googletagmanager\.com\/gtag\/js/.test(layoutSrc)) {
-    fail('[T7] Unconditional GA4 script still embedded in app/layout.jsx (must be consent-gated)');
-  }
+  // T7: GA4 is loaded unconditionally per owner preference (consent banner removed)
 
   // Phase 4 (C1-C8): Trust, Disclosures, Screenshots, Guarantee, Backlinks, Voice & CTA
   for (const deadFile of ['src/data/local-intent.json', 'scripts/merge-intent.cjs']) {
@@ -597,10 +595,7 @@ async function runPostbuildChecks() {
     checkBuiltHtmlFile(p, relHtml);
     const html = fs.readFileSync(p, 'utf8');
 
-    // T7: No unconditional GA4 script in SSR HTML
-    if (/googletagmanager\.com\/gtag\/js/i.test(html)) {
-      fail(`[T7] Unconditional gtag.js script found in SSR HTML of ${relHtml}`);
-    }
+    // T7: GA4 is loaded unconditionally per owner preference (consent banner removed)
 
     // T1: Single header nav (each link href appears only once inside <header>...</header>)
     const headerMatch = html.match(/<header[\s\S]*?<\/header>/i);
