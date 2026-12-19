@@ -334,6 +334,21 @@ for (const slug of CURATED_PILLARS) {
   }
 }
 
+const FORCE_NOINDEX_OFFLANE = new Set([
+  'b2b-product-sourcing-agency-best-practices',
+  'contract-manufacturing-partners-2026',
+  'export-compliance-consultants-international-shipments',
+  'export-lead-generation-tactics-manufacturers',
+  'global-b2b-exporters-directory-guide',
+  'international-trade-compliance-checklist-exporters',
+  'oem-manufacturing-services-procurement',
+  'top-b2b-manufacturers-usa-industrial-commercial',
+]);
+
+for (const offlaneSlug of FORCE_NOINDEX_OFFLANE) {
+  keepSet.delete(offlaneSlug);
+}
+
 const legacyRedirectsPath = path.join(dataDir, 'legacyRedirects.json');
 if (fs.existsSync(legacyRedirectsPath)) {
   const legacyRedirects = JSON.parse(fs.readFileSync(legacyRedirectsPath, 'utf8'));
