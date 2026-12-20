@@ -241,7 +241,7 @@ export default function Home() {
       {/* Production Tech Stack */}
       <TechStackBar
         title="Conversion-Focused Architecture: How I Stop Inquiry Leakage"
-        subtitle="I deploy Next.js edge pages, consent-gated GA4 tracking, and clean Google indexing so every visitor has a clear path to contact you."
+        subtitle="I deploy Next.js edge pages, live GA4 tracking, and clean Google indexing so every visitor has a clear path to contact you."
       />
 
       {/* Founder Section */}
