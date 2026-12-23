@@ -1,0 +1,60 @@
+---
+SEO Title: Stop Staging Sites From Appearing in Google
+Meta Description: Found your staging subdomain indexed in Google or competing with production? Contain staging environments cleanly without hurting live SEO or backlinks.
+Slug: staging-website-indexed-google
+Primary Keyword: staging website indexed google
+Secondary Keywords: staging subdomain indexed, prevent staging site indexing, staging domain seo contamination
+GEO Phrase: Our staging subdomain got indexed by Google and is competing with our production site. How do we clean it up safely?
+Target Market: US / UK / Global
+Niche Tag: SEO & AI Search
+Date: 2026-11-09
+DateModified: 2026-12-23
+---
+
+# Stop Staging Sites From Appearing in Google
+
+Discovering `staging.yourdomain.com` ranking right below—or even above—your live site is an ugly surprise. It creates duplicate-content confusion, splits brand clicks, and leaves a half-finished test site exposed to customers and Googlebot (or worse, attackers who turn a forgotten staging build into spam).
+
+Fixing a **staging website indexed by Google** takes two steps: **lock staging immediately**, then **de-index it cleanly without touching production.**
+
+---
+
+## Why `robots.txt` Alone Fails on Staging
+
+Adding `Disallow: /` to `staging.yourdomain.com/robots.txt` stops Googlebot from *crawling* the page—it does **not** guarantee Google removes an already-indexed URL (especially if external links point to staging). Worse, Googlebot cannot even read a `<meta name="robots" content="noindex">` tag on a URL that `robots.txt` blocks from crawling.
+
+| Protection Method | Stops Crawling? | Actually Removes From Google? | Safe for Staging? |
+| :--- | :--- | :--- | :--- |
+| **`robots.txt Disallow: /`** | Yes | No (if already indexed/linked) | Weak alone |
+| **HTTP `X-Robots-Tag: noindex`** | No | **Yes** | Good backup |
+| **HTTP Basic Auth / Password Gate** | **Yes** | **Yes** (blocks public + bots) | **Best** |
+
+Check [Google Search Central's guide on blocking indexing](https://developers.google.com/search/docs/crawling-indexing/block-indexing).
+
+---
+
+## Clean 4-Step Remediation Plan
+
+1. **Add password protection (HTTP Basic Auth) or Vercel/Cloudflare Access:** Lock staging behind real login credentials so neither Googlebot, AI crawlers, nor opportunistic scanners can touch it.
+2. **Add `X-Robots-Tag: noindex, nofollow` on staging responses:** Apply it at the environment/header level so it can never accidentally copy into your production domain.
+3. **If staging got external backlinks:** Do **not** blindly leave them dead—ask linking sites to update the URL to production, or selectively `301` high-value URLs to the matching live page on production once staging is retired.
+4. **Verify production canonicals never point to staging:** Run `curl -s` on your live site and confirm `<link rel="canonical">` and `sitemap.xml` reference only your real production domain.
+
+If you are getting ready to launch a new build from staging to production, walk through my [Next.js domain migration checklist](/blog/nextjs-domain-migration-checklist) so staging headers never leak live.
+
+---
+
+## Frequently Asked Questions
+
+### How do I remove an already-indexed staging URL fast?
+Remove `Disallow: /` temporarily while serving `X-Robots-Tag: noindex` (or put staging behind Basic Auth returning `401`), then submit a temporary removal request in Search Console for the staging property.
+
+### Can a compromised staging site hurt my main domain's rankings?
+Yes—if staging lives on a subdomain under your main domain and starts serving thousands of spam URLs, Google's quality and security signals can bleed over. Keep staging locked or take old staging builds offline.
+
+### Should old staging sites stay running after launch?
+Delete unused preview/staging databases once post-launch stabilization finishes, or keep a single password-protected staging environment that resets cleanly from production.
+
+---
+
+Want clean staging-to-production deployment guardrails built into your repo? Check my [Next.js development service](/services/nextjs-development) or request a [free 48-hour technical audit](/free-audit).

@@ -79,6 +79,12 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://rankursite.com/blog/ga4-consent-mode-tracking-issue</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://rankursite.com/blog/ga4-traffic-migration-discrepancy</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -289,6 +295,18 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://rankursite.com/blog/agency-controls-website-access</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/agency-retainer-cancellation-terms</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://rankursite.com/blog/ai-citation-tracking-vs-traffic</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -344,6 +362,12 @@
   </url>
   <url>
     <loc>https://rankursite.com/blog/crawled-currently-not-indexed-fix</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/csp-header-blocking-forms</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -463,6 +487,12 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://rankursite.com/blog/saas-enterprise-security-requirements</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://rankursite.com/blog/saas-homepage-messaging-clarity</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -476,6 +506,12 @@
   </url>
   <url>
     <loc>https://rankursite.com/blog/saas-website-trust-signals</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/seo-agency-proposal-red-flags</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -499,7 +535,25 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://rankursite.com/blog/staging-website-indexed-google</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/switch-web-development-agency</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://rankursite.com/blog/trailing-slash-wordpress-migration-seo</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/vercel-hosting-cost-spike</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -529,7 +583,25 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://rankursite.com/blog/website-development-scope-creep</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/website-source-code-ownership-rights</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://rankursite.com/blog/wix-vs-custom-website-development</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/wordpress-malware-reinfection-cleanup</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>

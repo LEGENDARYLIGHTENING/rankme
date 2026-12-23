@@ -283,7 +283,21 @@ const CURATED_PILLARS = new Set([
   'saas-demo-no-show-reduction',
   'free-trial-vs-demo-conversion',
   'saas-website-trust-signals',
-  'saas-checkout-abandonment-fix'
+  'saas-checkout-abandonment-fix',
+  // Batch 30 — Security, Hosting & Compliance (Dec 2026)
+  'vercel-hosting-cost-spike',
+  'staging-website-indexed-google',
+  'csp-header-blocking-forms',
+  'wordpress-malware-reinfection-cleanup',
+  'ga4-consent-mode-tracking-issue',
+  'saas-enterprise-security-requirements',
+  // Batch 31 — Agency Contracts & Code Ownership (Dec 2026)
+  'website-source-code-ownership-rights',
+  'agency-controls-website-access',
+  'website-development-scope-creep',
+  'agency-retainer-cancellation-terms',
+  'seo-agency-proposal-red-flags',
+  'switch-web-development-agency'
 ]);
 
 // 1. Primary keyword uniqueness and clustering
