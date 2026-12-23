@@ -456,6 +456,161 @@
       "source": "/blog/performance-based-website-pricing-models-that-share-risk",
       "destination": "/blog/how-much-custom-b2b-website-costs-2026",
       "statusCode": 301
+    },
+    {
+      "source": "/blog/ai-search-optimization-manufacturers-exporters",
+      "destination": "/blog/getting-found-google-chatgpt-perplexity-b2b",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/algorithm-update-resilience-b2b-websites",
+      "destination": "/blog/technical-seo-foundations-every-b2b-website-needs",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/b2b-lead-magnet-strategy-high-quality-international-inquiries",
+      "destination": "/blog/full-funnel-organic-lead-generation-system-b2b",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/b2b-website-architecture-international-markets",
+      "destination": "/blog/international-seo-for-b2b-hreflang-market-targeting",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/b2b-website-personalization-enterprise-buyers",
+      "destination": "/blog/high-converting-b2b-hero-section-2026-334",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/backlink-strategy-b2b-companies-competitive-niches",
+      "destination": "/blog/eeat-for-b2b-seo-build-authority-fast",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/case-study-probiota-innovations-website-leads",
+      "destination": "/case-studies",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cold-email-outreach-strategy-international-b2b",
+      "destination": "/blog/organic-lead-generation-strategies-b2b-international-markets",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/commenting-strategies-linkedin-b2b-lead-generation",
+      "destination": "/blog/linkedin-lead-generation-saas-2026",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/community-led-growth-b2b-companies",
+      "destination": "/blog/building-b2b-referral-engine-without-paid-ads",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/competitor-website-teardowns-top-b2b-sites",
+      "destination": "/blog/competitor-gap-analysis-b2b-seo-domination",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/content-clusters-rank-b2b-buyer-journeys",
+      "destination": "/blog/b2b-seo-strategy-rank-high-intent-buyer-keywords",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/designing-b2b-websites-long-sales-cycles",
+      "destination": "/blog/organic-lead-generation-long-b2b-sales-cycles",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/email-newsletter-strategy-b2b-organic-growth",
+      "destination": "/blog/international-b2b-lead-nurturing-organic-channels",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/executive-personal-branding-linkedin-international-b2b",
+      "destination": "/blog/linkedin-lead-generation-saas-2026",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/free-tools-calculators-b2b-lead-magnets",
+      "destination": "/blog/b2b-website-roi-calculator-framework",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/geo-optimization-rank-chatgpt-perplexity-gemini-b2b",
+      "destination": "/blog/getting-found-google-chatgpt-perplexity-b2b",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lead-scoring-organic-b2b-channels",
+      "destination": "/blog/integrating-crm-and-website-b2b-lead-flow",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/linkedin-content-calendar-b2b-authority-building",
+      "destination": "/blog/linkedin-lead-generation-saas-2026",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/linkedin-thought-leadership-strategy-generates-b2b-meetings",
+      "destination": "/blog/optimizing-linkedin-content-ai-scraping-citation",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/manufacturing-supply-chain-partners-resilient",
+      "destination": "/blog/seo-industrial-product-pages-drive-rfqs",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/measuring-organic-lead-quality-vs-quantity-b2b",
+      "destination": "/blog/measuring-b2b-seo-roi-beyond-vanity-metrics",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/mobile-first-b2b-website-design-converts-industrial",
+      "destination": "/blog/fast-loading-b2b-websites-performance-benchmarks",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/multilingual-b2b-website-strategy-middle-east",
+      "destination": "/blog/international-seo-for-b2b-hreflang-market-targeting",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/nutraceutical-distribution-partners-networks",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/pillar-page-strategy-b2b-topical-authority",
+      "destination": "/blog/b2b-seo-strategy-rank-high-intent-buyer-keywords",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/private-label-manufacturing-guide-brands",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/saas-churn-reduction-content-marketing",
+      "destination": "/blog/saas-organic-growth-strategies-2026",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/scaling-b2b-seo-with-ai-tools-without-losing-quality",
+      "destination": "/blog/creating-source-authoritative-content-ai-systems",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/using-ai-in-b2b-website-development-better-ux",
+      "destination": "/blog/how-to-build-high-converting-b2b-website",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/voice-search-optimization-b2b-decision-makers",
+      "destination": "/blog/competitors-cited-in-chatgpt",
+      "statusCode": 301
     }
   ]
 }
