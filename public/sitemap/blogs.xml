@@ -325,6 +325,12 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://rankursite.com/blog/cctld-vs-subfolder-seo</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://rankursite.com/blog/chat-widget-website-performance</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -433,6 +439,18 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://rankursite.com/blog/hreflang-return-tag-errors</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/ip-geolocation-seo-redirects</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://rankursite.com/blog/large-website-seo-migration</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -452,6 +470,12 @@
   </url>
   <url>
     <loc>https://rankursite.com/blog/nextjs-inp-performance-fix</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/nextjs-locale-routing-seo</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -548,6 +572,12 @@
   </url>
   <url>
     <loc>https://rankursite.com/blog/trailing-slash-wordpress-migration-seo</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/us-uk-duplicate-content-seo</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>

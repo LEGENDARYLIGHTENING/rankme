@@ -75,6 +75,7 @@ https://rankursite.com/blog/agency-retainer-cancellation-terms
 https://rankursite.com/blog/ai-citation-tracking-vs-traffic
 https://rankursite.com/blog/ai-search-citation-volatility
 https://rankursite.com/blog/brand-visibility-in-chatgpt
+https://rankursite.com/blog/cctld-vs-subfolder-seo
 https://rankursite.com/blog/chat-widget-website-performance
 https://rankursite.com/blog/chatgpt-buyer-prompt-visibility-audit
 https://rankursite.com/blog/chatgpt-perplexity-visibility-differences
@@ -93,10 +94,13 @@ https://rankursite.com/blog/gsc-redirect-error-fix
 https://rankursite.com/blog/gtm-scripts-page-speed
 https://rankursite.com/blog/headless-wordpress-nextjs-vs-custom
 https://rankursite.com/blog/host-firewall-blocking-ai-crawlers
+https://rankursite.com/blog/hreflang-return-tag-errors
+https://rankursite.com/blog/ip-geolocation-seo-redirects
 https://rankursite.com/blog/large-website-seo-migration
 https://rankursite.com/blog/nextjs-csr-seo-problems
 https://rankursite.com/blog/nextjs-domain-migration-checklist
 https://rankursite.com/blog/nextjs-inp-performance-fix
+https://rankursite.com/blog/nextjs-locale-routing-seo
 https://rankursite.com/blog/nextjs-migration-seo-recovery
 https://rankursite.com/blog/nextjs-ssr-ttfb-spikes
 https://rankursite.com/blog/nextjs-vs-astro-corporate-website
@@ -113,6 +117,7 @@ https://rankursite.com/blog/sitemap-success-pages-not-indexed
 https://rankursite.com/blog/staging-website-indexed-google
 https://rankursite.com/blog/switch-web-development-agency
 https://rankursite.com/blog/trailing-slash-wordpress-migration-seo
+https://rankursite.com/blog/us-uk-duplicate-content-seo
 https://rankursite.com/blog/vercel-hosting-cost-spike
 https://rankursite.com/blog/webflow-code-ownership-limitations
 https://rankursite.com/blog/webflow-limitations-large-websites

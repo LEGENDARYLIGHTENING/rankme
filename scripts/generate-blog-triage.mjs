@@ -297,7 +297,13 @@ const CURATED_PILLARS = new Set([
   'website-development-scope-creep',
   'agency-retainer-cancellation-terms',
   'seo-agency-proposal-red-flags',
-  'switch-web-development-agency'
+  'switch-web-development-agency',
+  // Batch 32 — International & Multi-Region SEO (Dec 2026)
+  'hreflang-return-tag-errors',
+  'cctld-vs-subfolder-seo',
+  'ip-geolocation-seo-redirects',
+  'nextjs-locale-routing-seo',
+  'us-uk-duplicate-content-seo'
 ]);
 
 // 1. Primary keyword uniqueness and clustering
