@@ -225,7 +225,21 @@ const CURATED_PILLARS = new Set([
   'recommended-payment-milestone-structure-for-website-rebuild-contract',
   'extra-cost-to-include-comprehensive-design-system-in-project',
   'content-and-media-migration-cost-during-website-rebuild',
-  'technical-seo-migration-and-redirect-mapping-additional-cost'
+  'technical-seo-migration-and-redirect-mapping-additional-cost',
+  // Batch 21 — Cluster A: Migration Disasters & Pre-Launch Fear (Dec 2026)
+  'nextjs-csr-seo-problems',
+  'nextjs-domain-migration-checklist',
+  'ga4-traffic-migration-discrepancy',
+  'large-website-seo-migration',
+  // Batch 22 — Cluster B: Leaving Webflow/WordPress at Scale (Dec 2026)
+  'webflow-limitations-large-websites',
+  'wordpress-plugin-bloat-performance',
+  'webflow-code-ownership-limitations',
+  // Batch 23 — Cluster C: AI Search Competitor Gaps & Failing Retainers (Dec 2026)
+  'competitors-cited-in-chatgpt',
+  'brand-visibility-in-chatgpt',
+  'seo-agency-senior-junior-handoff',
+  'seo-reporting-actionable-recommendations'
 ]);
 
 // 1. Primary keyword uniqueness and clustering
