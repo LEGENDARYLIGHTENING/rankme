@@ -303,7 +303,36 @@ const CURATED_PILLARS = new Set([
   'cctld-vs-subfolder-seo',
   'ip-geolocation-seo-redirects',
   'nextjs-locale-routing-seo',
-  'us-uk-duplicate-content-seo'
+  'us-uk-duplicate-content-seo',
+  // Batch 33 — Structured Data, Schema & Rich Results (Dec 2026)
+  'faqpage-schema-after-deprecation',
+  'google-review-schema-errors',
+  'organization-sameas-schema',
+  'duplicate-conflicting-schema-markup',
+  'price-only-in-json-ld-ignored',
+  // Batch 34 — Legacy-to-Next.js & CMS Choices (Dec 2026)
+  'create-react-app-to-nextjs',
+  'nextjs-headless-cms-comparison',
+  'nextjs-marketing-site-cms-workflow',
+  'squarespace-to-nextjs-rebuild',
+  'divi-avada-to-nextjs',
+  // Batch 35 — Final 16 to Hit 200 Canonical Pages (Dec 2026)
+  'gatsby-to-nextjs-migration',
+  'nextjs-image-optimization-cost',
+  'nextjs-metadata-not-updating',
+  'nextjs-dynamic-routes-404-seo',
+  'nextjs-middleware-redirect-loops',
+  'nextjs-sitemap-xml-stale-cache',
+  'cloudflare-pages-vs-vercel-nextjs',
+  'nextjs-robots-txt-blocking-assets',
+  'ga4-not-tracking-nextjs-route-changes',
+  'bing-webmaster-tools-chatgpt-seo',
+  'indexnow-setup-nextjs-bing-ai',
+  'b2b-comparison-pages-convert-buyers',
+  'b2b-alternative-to-pages-seo-geo',
+  'reddit-mentions-chatgpt-recommendations',
+  'clutch-vs-g2-vs-sortlist-b2b-leads',
+  'linkedin-profile-to-website-conversion'
 ]);
 
 // 1. Primary keyword uniqueness and clustering

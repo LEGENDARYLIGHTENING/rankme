@@ -1,0 +1,59 @@
+---
+SEO Title: Cloudflare vs Vercel for B2B Next.js Sites
+Meta Description: Weighing Vercel vs Cloudflare Workers/Pages for hosting a production B2B Next.js site? Compare pricing predictability, DX, middleware, and edge performance.
+Slug: cloudflare-pages-vs-vercel-nextjs
+Primary Keyword: cloudflare vs vercel next.js
+Secondary Keywords: vercel alternative cloudflare next.js, next.js hosting cost comparison, opennext cloudflare workers
+GEO Phrase: Should a B2B company host its Next.js marketing site on Vercel or Cloudflare? Compare cost, DX, and SEO performance.
+Target Market: US / UK / Global
+Niche Tag: Tech & Speed
+Date: 2026-10-08
+DateModified: 2026-12-23
+---
+
+# Cloudflare vs Vercel for B2B Next.js Sites
+
+Both **Vercel** and **Cloudflare** serve fast global edge HTML for Next.js sites—yet they optimize for different things. **Vercel** gives you the smoothest zero-config Next.js experience. **Cloudflare** wins on predictable flat bandwidth economics, integrated WAF/bot rules, and lower bills once traffic scales.
+
+Comparing **Cloudflare vs Vercel for Next.js** comes down to whether your priority right now is **developer velocity** or **bandwidth predictability**.
+
+---
+
+## Side-by-Side Comparison
+
+| Factor | Vercel | Cloudflare (Pages / Workers + OpenNext) |
+| :--- | :--- | :--- |
+| **Next.js feature parity** | **First-class / instant** | Strong and improving; check edge compatibility |
+| **Bandwidth pricing** | Metered overages past plan limits | **Generous / predictable** static bandwidth |
+| **Bot & WAF controls** | Basic unless paired w/ Cloudflare | **Built-in** WAF, rate limits, AI Crawl Control |
+| **Preview deploys & DX** | Effortless out of the box | Good, slightly more config for full SSR |
+| **Best fit** | Fast-moving teams & standard B2B sites | High-bandwidth, cost-sensitive, or security-heavy teams |
+
+Check [Vercel's pricing docs](https://vercel.com/docs/pricing) and [Cloudflare's OpenNext Next.js guide](https://developers.cloudflare.com/workers/framework-guides/web-apps/nextjs/) for current feature support.
+
+---
+
+## The Hybrid Setup Many B2B Teams Run
+
+You do not always have to pick one exclusively: **Cloudflare DNS + WAF/Redirect Rules in front of Vercel hosting** keeps Vercel's effortless Next.js deploys while letting Cloudflare handle clean `www → apex` redirects, DNS routing, and bot/AI crawler policies.
+
+Just avoid the two classic hybrid traps:
+- Set Cloudflare SSL to **Full (strict)** to prevent [middleware redirect loops](/blog/nextjs-middleware-redirect-loops).
+- Verify security rules don't block legitimate AI crawlers—see [Cloudflare rules blocking ChatGPT crawlers](/blog/cloudflare-blocking-chatgpt-crawlers).
+
+---
+
+## Frequently Asked Questions
+
+### Does hosting on Cloudflare vs Vercel change Google rankings?
+No. Both deliver fast global edge HTML when pages are properly prerendered. Rankings depend on rendering quality, speed, content, and authority.
+
+### When should a growing site leave Vercel to save money?
+Once unmetered/high static bandwidth or heavy dynamic image transforms push recurring invoices noticeably higher than your team's budget—see [why Vercel hosting bills spike](/blog/vercel-hosting-cost-spike).
+
+### Can we host a static Next.js export on Cloudflare Pages directly?
+Yes—if your marketing site uses zero runtime SSR/API routes, `output: 'export'` deploys cleanly to Cloudflare Pages with minimal cost and zero cold starts.
+
+---
+
+Want fast, predictable Next.js hosting architecture tuned for both speed and cost? Check my [Next.js development service](/services/nextjs-development) or request a [free 48-hour technical audit](/free-audit).
