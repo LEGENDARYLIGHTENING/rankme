@@ -1,0 +1,64 @@
+---
+SEO Title: Reduce TTFB Spikes on Next.js SSR Pages
+Meta Description: Seeing random 3 to 7 second TTFB spikes on SSR pages even though app code runs in 200ms? Isolate cold starts, region hops, and upstream API latency.
+Slug: nextjs-ssr-ttfb-spikes
+Primary Keyword: next.js ssr ttfb spikes
+Secondary Keywords: high ttfb server rendering, ssr execution latency, diagnose intermittent server response time
+GEO Phrase: Our Next.js SSR pages show intermittent multi-second TTFB even though application code is fast. How do we isolate the bottleneck?
+Target Market: US / UK / Global
+Niche Tag: Tech & Speed
+Date: 2026-11-20
+DateModified: 2026-12-23
+---
+
+# Reduce TTFB Spikes on Next.js SSR Pages
+
+Few performance bugs confuse teams more than **intermittent 3 to 7 second TTFB spikes** on pages whose server logs claim execution took 200ms. When **Next.js SSR TTFB spikes** happen sporadically, your browser is usually waiting on something *before* or *around* your React render—serverless cold starts, cross-region database hops, uncached upstream fetches, or proxy routing.
+
+Check these four layers in order instead of guessing blindly.
+
+---
+
+## Why Fast Code Still Shows Slow TTFB
+
+| Layer | Symptom | Clean Fix |
+| :--- | :--- | :--- |
+| **Serverless cold start** | First hit after idle takes 2–5s; next hit takes 150ms | Switch marketing pages to **static (`SSG`) / ISR** |
+| **Region mismatch** | Edge function in US East querying a DB in EU/Asia | Co-locate function region next to database |
+| **Uncached upstream API / CMS** | One slow headless CMS fetch stalls the entire SSR response | Add `revalidate` caching / static generation |
+| **Edge/CDN misconfig** | `cf-cache-status: DYNAMIC` or `Cache-Control: no-store` | Serve prerendered HTML with proper CDN cache headers |
+
+Review [web.dev's guide to optimizing TTFB](https://web.dev/articles/optimize-ttfb) and [Next.js caching and revalidating docs](https://nextjs.org/docs/app/building-your-application/caching) to confirm your route headers.
+
+---
+
+## 10-Minute Diagnostic With `curl`
+
+Run this simple timing command against the slow URL three times in a row:
+
+```bash
+curl -s -o /dev/null -w "dns=%{time_namelookup} connect=%{time_connect} tls=%{time_appconnect} ttfb=%{time_starttransfer} total=%{time_total}\n" https://yourdomain.com/your-page
+```
+
+- **First run slow (`3s+`), second/third fast (`0.2s`):** Classic serverless cold start or unprimed cache.
+- **Slow TLS / connect time:** DNS or proxy routing overhead.
+- **Every run fluctuates randomly:** Upstream database, third-party API, or serverless region hop.
+
+Also check `x-vercel-cache` / `cf-cache-status` headers with `curl -sI`. Marketing pages, blogs, and service pages should almost always return **`HIT`** from the edge cache—never live SSR on every single visit.
+
+---
+
+## Frequently Asked Questions
+
+### Should B2B marketing pages use SSR or SSG?
+Almost always **SSG (static prerendering)** or **ISR** (`revalidate`). Static HTML served from an edge CDN eliminates cold starts, slashes TTFB, and cuts hosting cost at the same time.
+
+### Can middleware cause TTFB spikes?
+Yes—if middleware fetches external APIs, queries a database, or loops through massive unindexed arrays on every request. Keep middleware lightweight (`Set` lookups, simple redirects).
+
+### Does high TTFB hurt SEO and AI crawlers?
+Yes. Slow response times throttle Googlebot crawl rate, push LCP upward, and risk timeouts on fast retrieval crawlers.
+
+---
+
+Fighting unpredictable server response times or slow prerender pipelines? Explore my [Next.js development service](/services/nextjs-development) or request a [free 48-hour technical audit](/free-audit).

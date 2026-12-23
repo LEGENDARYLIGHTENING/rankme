@@ -307,6 +307,12 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://rankursite.com/blog/chat-widget-website-performance</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://rankursite.com/blog/chatgpt-buyer-prompt-visibility-audit</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -320,6 +326,12 @@
   </url>
   <url>
     <loc>https://rankursite.com/blog/cloudflare-blocking-chatgpt-crawlers</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/cls-font-loading-layout-shift</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -361,6 +373,12 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://rankursite.com/blog/free-trial-vs-demo-conversion</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://rankursite.com/blog/google-chose-different-canonical-fix</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -368,6 +386,12 @@
   </url>
   <url>
     <loc>https://rankursite.com/blog/gsc-redirect-error-fix</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/gtm-scripts-page-speed</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -403,13 +427,55 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://rankursite.com/blog/nextjs-inp-performance-fix</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://rankursite.com/blog/nextjs-migration-seo-recovery</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://rankursite.com/blog/nextjs-ssr-ttfb-spikes</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://rankursite.com/blog/nextjs-vs-astro-corporate-website</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/saas-checkout-abandonment-fix</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/saas-demo-no-show-reduction</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/saas-homepage-messaging-clarity</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/saas-pricing-page-confusion</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/saas-website-trust-signals</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -452,6 +518,12 @@
   </url>
   <url>
     <loc>https://rankursite.com/blog/webflow-vs-framer-corporate-website</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/webgl-gsap-mobile-lcp-optimization</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>

@@ -269,7 +269,21 @@ const CURATED_PILLARS = new Set([
   'google-search-console-soft-404-fix',
   'gsc-redirect-error-fix',
   '410-vs-404-seo-cleanup',
-  'sitemap-success-pages-not-indexed'
+  'sitemap-success-pages-not-indexed',
+  // Batch 28 — Core Web Vitals & Speed Debugging (Dec 2026)
+  'nextjs-inp-performance-fix',
+  'cls-font-loading-layout-shift',
+  'nextjs-ssr-ttfb-spikes',
+  'webgl-gsap-mobile-lcp-optimization',
+  'gtm-scripts-page-speed',
+  'chat-widget-website-performance',
+  // Batch 29 — SaaS Conversion & Funnel Fixes (Dec 2026)
+  'saas-homepage-messaging-clarity',
+  'saas-pricing-page-confusion',
+  'saas-demo-no-show-reduction',
+  'free-trial-vs-demo-conversion',
+  'saas-website-trust-signals',
+  'saas-checkout-abandonment-fix'
 ]);
 
 // 1. Primary keyword uniqueness and clustering
