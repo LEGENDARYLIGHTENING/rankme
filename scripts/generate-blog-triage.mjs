@@ -253,7 +253,23 @@ const CURATED_PILLARS = new Set([
   'chatgpt-perplexity-visibility-differences',
   'ai-citation-tracking-vs-traffic',
   'b2b-saas-content-for-ai-search',
-  'chatgpt-buyer-prompt-visibility-audit'
+  'chatgpt-buyer-prompt-visibility-audit',
+  // Batch 26 — Stack Comparisons (Dec 2026)
+  'nextjs-vs-astro-corporate-website',
+  'webflow-vs-framer-corporate-website',
+  'hubspot-cms-vs-wordpress-b2b',
+  'wordpress-vs-webflow-b2b-lead-gen',
+  'framer-vs-wordpress-saas-marketing',
+  'wix-vs-custom-website-development',
+  'headless-wordpress-nextjs-vs-custom',
+  // Batch 27 — GSC Indexing Fixes (Dec 2026)
+  'crawled-currently-not-indexed-fix',
+  'discovered-currently-not-indexed-fix',
+  'google-chose-different-canonical-fix',
+  'google-search-console-soft-404-fix',
+  'gsc-redirect-error-fix',
+  '410-vs-404-seo-cleanup',
+  'sitemap-success-pages-not-indexed'
 ]);
 
 // 1. Primary keyword uniqueness and clustering

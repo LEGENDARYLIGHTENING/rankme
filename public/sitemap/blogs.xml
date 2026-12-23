@@ -55,6 +55,18 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://rankursite.com/blog/hubspot-cms-vs-wordpress-b2b</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/wordpress-vs-webflow-b2b-lead-gen</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://rankursite.com/blog/custom-react-website-saas-startup</loc>
     <lastmod>2026-06-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -265,6 +277,18 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://rankursite.com/blog/google-search-console-soft-404-fix</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/410-vs-404-seo-cleanup</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://rankursite.com/blog/ai-citation-tracking-vs-traffic</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -307,13 +331,49 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://rankursite.com/blog/crawled-currently-not-indexed-fix</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://rankursite.com/blog/csr-sites-invisible-to-ai</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://rankursite.com/blog/discovered-currently-not-indexed-fix</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://rankursite.com/blog/domain-migration-traffic-drop-recovery</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/framer-vs-wordpress-saas-marketing</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/google-chose-different-canonical-fix</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/gsc-redirect-error-fix</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/headless-wordpress-nextjs-vs-custom</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -349,6 +409,12 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://rankursite.com/blog/nextjs-vs-astro-corporate-website</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://rankursite.com/blog/seo-agency-senior-junior-handoff</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -356,6 +422,12 @@
   </url>
   <url>
     <loc>https://rankursite.com/blog/seo-reporting-actionable-recommendations</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/sitemap-success-pages-not-indexed</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -374,6 +446,18 @@
   </url>
   <url>
     <loc>https://rankursite.com/blog/webflow-limitations-large-websites</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/webflow-vs-framer-corporate-website</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rankursite.com/blog/wix-vs-custom-website-development</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
