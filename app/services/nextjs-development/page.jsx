@@ -83,7 +83,7 @@ export default function Page() {
           },
           {
             title: '2-Step Demo & Audit Capture Flows',
-            detail: 'Low-friction conversion forms wired to your email or CRM with consent-gated GA4 conversion tracking.',
+            detail: 'Low-friction conversion forms wired to your email or CRM with GA4 conversion tracking (plus optional consent gating for EU/UK deployments).',
           },
           {
             title: '100% GitHub Repository Transfer',

@@ -27,9 +27,9 @@ const rankurArchitectureSpecs = [
       'Next.js middleware enforces non-WWW canonicalization, trailing-slash normalization, single-hop 301 redirects, and direct HTTP 410 Gone responses for retired URLs without redirect chains.',
   },
   {
-    title: 'Hardened Security Headers & Consent-Gated GA4',
+    title: 'Hardened Security Headers & IP-Anonymized GA4',
     detail:
-      'Strict Content-Security-Policy, HSTS preload, X-Content-Type-Options, and zero unconditional analytics scripts—GA4 loads only after explicit user consent.',
+      'Strict Content-Security-Policy, HSTS preload, X-Content-Type-Options, and IP-anonymized GA4 conversion tracking with zero third-party ad or remarketing pixels.',
   },
   {
     title: 'Structured Entity Graph & AI Crawler Access',

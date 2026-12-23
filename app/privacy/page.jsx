@@ -4,7 +4,7 @@ import Breadcrumbs from '../../src/components/Breadcrumbs';
 export const metadata = constructMetadata({
   title: 'Privacy Policy | Rankur',
   description:
-    'Comprehensive privacy policy detailing how Rankur protects visitor data, handles inquiry submissions via Web3Forms, and maintains consent-gated telemetry.',
+    'Comprehensive privacy policy detailing how Rankur protects visitor data, handles inquiry submissions via Web3Forms, and uses IP-anonymized GA4 analytics.',
   canonical: '/privacy',
   imageAlt: 'Rankur Privacy Policy',
 });
@@ -32,7 +32,7 @@ export default function PrivacyPage() {
           Privacy <span className="text-gold">Policy</span>
         </h1>
         <p style={{ color: 'var(--color-text-muted)', lineHeight: '1.7', marginBottom: 'var(--space-3xl)', fontSize: '0.95rem' }}>
-          Effective Date: January 1, 2026 · Last Updated: November 19, 2026
+          Effective Date: January 1, 2026 · Last Updated: December 20, 2026
         </p>
 
         <section style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-3xl)', color: 'var(--color-text-muted)', lineHeight: '1.8' }}>
@@ -85,16 +85,15 @@ export default function PrivacyPage() {
 
           <div>
             <h2 style={{ fontSize: '1.35rem', color: 'var(--color-white)', marginBottom: 'var(--space-sm)' }}>
-              5. Consent-Gated Analytics (Google Analytics 4)
+              5. Analytics &amp; Measurement (Google Analytics 4)
             </h2>
             <p>
-              We believe in voluntary, transparent measurement. Google Analytics 4 (<code>G-L49CTLKWYS</code>) tracking scripts are <strong>strictly gated</strong> behind our consent verification banner.
+              We use <strong>Google Analytics 4</strong> (<code>G-L49CTLKWYS</code>) solely to understand aggregate traffic, page engagement, and inquiry conversion performance—with zero third-party ad pixels or cross-site remarketing.
             </p>
             <ul style={{ paddingLeft: '1.5rem', marginTop: '0.75rem', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-              <li><strong>Zero Initial Tracking:</strong> By default, prior to your explicit selection, all analytics storage, ad storage, and personalization cookies are denied (<code>analytics_storage: 'denied'</code>).</li>
-              <li><strong>Explicit Opt-In:</strong> Measurement scripts load if and only if you click "Accept Analytics".</li>
-              <li><strong>IP Anonymization:</strong> IP masking is permanently enabled for all analytics sessions. Data collected is aggregated to measure core web vitals, aggregate page engagement, and form completion conversion rates.</li>
-              <li><strong>Consent Storage &amp; Revocation:</strong> Your preference is recorded in your browser&apos;s local storage under the key <code>rankur_cookie_consent_v1</code>. You may clear your browser cookies and site storage at any time to reset your consent state.</li>
+              <li><strong>IP Anonymization:</strong> IP masking is enabled for analytics sessions (<code>anonymize_ip: true</code>).</li>
+              <li><strong>No Ad Tracking:</strong> We do not run Meta Pixel, TikTok Pixel, LinkedIn Insight Tag, or ad remarketing scripts, and we never sell or broker visitor data.</li>
+              <li><strong>Opt-Out Control:</strong> You can disable analytics cookies at any time through your browser settings or Google&apos;s official Analytics Opt-out Browser Add-on.</li>
             </ul>
           </div>
 
