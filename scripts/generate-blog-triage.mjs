@@ -239,7 +239,21 @@ const CURATED_PILLARS = new Set([
   'competitors-cited-in-chatgpt',
   'brand-visibility-in-chatgpt',
   'seo-agency-senior-junior-handoff',
-  'seo-reporting-actionable-recommendations'
+  'seo-reporting-actionable-recommendations',
+  // Batch 24 — Round 2: Platform Migrations & AI Crawler Access (Dec 2026)
+  'trailing-slash-wordpress-migration-seo',
+  'domain-migration-traffic-drop-recovery',
+  'wordpress-to-nextjs-seo-risk',
+  'cloudflare-blocking-chatgpt-crawlers',
+  'host-firewall-blocking-ai-crawlers',
+  'csr-sites-invisible-to-ai',
+  'ai-search-citation-volatility',
+  // Batch 25 — GPT Round 2: Recovery, Multi-Engine GEO & Attribution (Dec 2026)
+  'nextjs-migration-seo-recovery',
+  'chatgpt-perplexity-visibility-differences',
+  'ai-citation-tracking-vs-traffic',
+  'b2b-saas-content-for-ai-search',
+  'chatgpt-buyer-prompt-visibility-audit'
 ]);
 
 // 1. Primary keyword uniqueness and clustering
