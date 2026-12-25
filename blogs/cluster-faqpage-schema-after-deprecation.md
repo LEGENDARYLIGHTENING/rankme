@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-10-24
 DateModified: 2026-12-23
+Image: /blog-images/manufacturing-supply-chain-partners-resilient.webp
+Image Alt: Keep FAQPage Schema After Rich Results Ended?: practical breakdown of faqpage schema after deprecation
 ---
 
 # Keep FAQPage Schema After Rich Results Ended?

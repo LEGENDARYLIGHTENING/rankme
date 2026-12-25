@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-10-22
 DateModified: 2026-12-23
+Image: /blog-images/prompt-31.webp
+Image Alt: Connect Organization Schema via sameAs & @id: practical breakdown of organization sameas schema
 ---
 
 # Connect Organization Schema via `sameAs` & `@id`

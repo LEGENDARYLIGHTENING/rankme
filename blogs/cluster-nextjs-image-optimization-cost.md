@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Tech & Speed
 Date: 2026-10-13
 DateModified: 2026-12-23
+Image: /blog-images/prompt-16.webp
+Image Alt: Cut Next.js Image Optimization Costs Safely — visual guide for B2B teams
 ---
 
 # Cut Next.js Image Optimization Costs Safely

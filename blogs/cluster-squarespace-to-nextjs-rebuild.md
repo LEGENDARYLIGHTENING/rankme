@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-10-16
 DateModified: 2026-12-23
+Image: /blog-images/prompt-50.webp
+Image Alt: When to Rebuild a Growing Squarespace Site: practical breakdown of squarespace to next.js rebuild
 ---
 
 # When to Rebuild a Growing Squarespace Site

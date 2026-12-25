@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-10-15
 DateModified: 2026-12-23
+Image: /blog-images/multilingual-b2b-website-strategy-middle-east.webp
+Image Alt: Replace Divi or Avada Without Losing Content: practical breakdown of divi avada to next.js
 ---
 
 # Replace Divi or Avada Without Losing Content

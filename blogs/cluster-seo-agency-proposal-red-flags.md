@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-10-31
 DateModified: 2026-12-23
+Image: /blog-images/prompt-45.webp
+Image Alt: Spot Red Flags in SEO & Web Dev Proposals: practical breakdown of seo agency proposal red flags
 ---
 
 # Spot Red Flags in SEO & Web Dev Proposals

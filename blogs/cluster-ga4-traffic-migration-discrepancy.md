@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-12-18
 DateModified: 2026-12-23
+Image: /blog-images/prompt-100.webp
+Image Alt: GA4 Traffic Dropped After a Webflow Migration: practical breakdown of ga4 traffic migration discrepancy
 ---
 
 # GA4 Traffic Dropped After a Webflow Migration

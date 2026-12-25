@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Tech & Speed
 Date: 2026-10-26
 DateModified: 2026-12-23
+Image: /blog-images/prompt-20.webp
+Image Alt: Fix Next.js Locale Switching on Deep Links: practical breakdown of next.js locale routing seo
 ---
 
 # Fix Next.js Locale Switching on Deep Links

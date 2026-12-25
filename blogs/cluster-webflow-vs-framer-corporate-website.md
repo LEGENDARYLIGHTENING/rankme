@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-12-05
 DateModified: 2026-12-23
+Image: /blog-images/prompt-67.webp
+Image Alt: Webflow vs Framer for a Large Corporate Site: practical breakdown of webflow vs framer corporate website
 ---
 
 # Webflow vs Framer for a Large Corporate Site

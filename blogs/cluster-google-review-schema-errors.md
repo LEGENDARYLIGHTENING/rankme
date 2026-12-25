@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-10-23
 DateModified: 2026-12-23
+Image: /blog-images/prompt-105.webp
+Image Alt: Fix Review Schema Missing Stars in Google: practical breakdown of google review schema errors
 ---
 
 # Fix Review Schema Missing Stars in Google

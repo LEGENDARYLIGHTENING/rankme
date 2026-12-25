@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-12-22
 DateModified: 2026-12-23
+Image: /blog-images/voice-search-optimization-b2b-decision-makers.webp
+Image Alt: Why AI Search Citations Change Every Week: practical breakdown of ai search citation volatility
 ---
 
 # Why AI Search Citations Change Every Week

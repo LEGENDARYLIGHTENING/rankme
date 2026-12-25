@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-09-30
 DateModified: 2026-12-23
+Image: /blog-images/case-study-b2b-growth-infrastructure-leads.webp
+Image Alt: Clutch vs G2 vs Sortlist for B2B Agencies — visual guide for B2B teams
 ---
 
 # Clutch vs G2 vs Sortlist for B2B Agencies

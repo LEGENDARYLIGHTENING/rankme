@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-12-19
 DateModified: 2026-12-23
+Image: /blog-images/using-ai-in-b2b-website-development-better-ux.webp
+Image Alt: CSR Sites Are Invisible to Most AI Crawlers: practical breakdown of csr sites invisible to ai
 ---
 
 # CSR Sites Are Invisible to Most AI Crawlers

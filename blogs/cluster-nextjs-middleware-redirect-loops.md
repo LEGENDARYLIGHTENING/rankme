@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Tech & Speed
 Date: 2026-10-10
 DateModified: 2026-12-23
+Image: /blog-images/prompt-24.webp
+Image Alt: Debug Next.js Middleware Redirect Loops — visual guide for B2B teams
 ---
 
 # Debug Next.js Middleware Redirect Loops

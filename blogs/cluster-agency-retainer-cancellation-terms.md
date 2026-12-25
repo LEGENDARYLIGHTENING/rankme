@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-11-01
 DateModified: 2026-12-23
+Image: /blog-images/cold-email-outreach-strategy-international-b2b.webp
+Image Alt: Check Agency Retainer Exit Clauses First: practical breakdown of agency retainer cancellation terms
 ---
 
 # Check Agency Retainer Exit Clauses First

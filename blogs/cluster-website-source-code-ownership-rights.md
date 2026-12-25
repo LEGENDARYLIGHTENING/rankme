@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-11-04
 DateModified: 2026-12-23
+Image: /blog-images/prompt-70.webp
+Image Alt: Who Owns Website Code After an Agency Build?: practical breakdown of website source code ownership rights
 ---
 
 # Who Owns Website Code After an Agency Build?

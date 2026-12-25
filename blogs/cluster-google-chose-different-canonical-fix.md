@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-11-27
 DateModified: 2026-12-23
+Image: /blog-images/prompt-103.webp
+Image Alt: Fix Google Choosing the Wrong Canonical URL: practical breakdown of google chose different canonical fix
 ---
 
 # Fix Google Choosing the Wrong Canonical URL

@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-12-12
 DateModified: 2026-12-23
+Image: /blog-images/prompt-66.webp
+Image Alt: When Webflow Stops Scaling for B2B Websites: practical breakdown of webflow limitations large websites
 ---
 
 # When Webflow Stops Scaling for B2B Websites

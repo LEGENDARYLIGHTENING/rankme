@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-10-18
 DateModified: 2026-12-23
+Image: /blog-images/prompt-15.webp
+Image Alt: Contentful vs Sanity vs Payload for Next.js: practical breakdown of next.js headless cms comparison
 ---
 
 # Contentful vs Sanity vs Payload for Next.js

@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-10-20
 DateModified: 2026-12-23
+Image: /blog-images/prompt-32.webp
+Image Alt: Why ChatGPT Ignores Prices Only in JSON-LD: practical breakdown of price only in json-ld ignored
 ---
 
 # Why ChatGPT Ignores Prices Only in JSON-LD

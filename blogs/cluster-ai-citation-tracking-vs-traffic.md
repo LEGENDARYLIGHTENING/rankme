@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-12-14
 DateModified: 2026-12-23
+Image: /blog-images/ai-search-optimization-manufacturers-exporters.webp
+Image Alt: AI Citations Are Not the Same as Site Traffic: practical breakdown of ai citation tracking vs traffic
 ---
 
 # AI Citations Are Not the Same as Site Traffic

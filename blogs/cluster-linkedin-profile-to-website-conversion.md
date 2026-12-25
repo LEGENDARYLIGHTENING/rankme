@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Founder-Led Marketing
 Date: 2026-09-29
 DateModified: 2026-12-23
+Image: /blog-images/prompt-117.webp
+Image Alt: Turn LinkedIn Profile Clicks Into Audit Leads: practical breakdown of linkedin profile to website conversion
 ---
 
 # Turn LinkedIn Profile Clicks Into Audit Leads

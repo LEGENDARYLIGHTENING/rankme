@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-12-15
 DateModified: 2026-12-23
+Image: /blog-images/executive-personal-branding-linkedin-international-b2b.webp
+Image Alt: Why AI Search Doesnt Recognize Your Brand: practical breakdown of brand visibility in chatgpt
 ---
 
 # Why AI Search Doesn't Recognize Your Brand

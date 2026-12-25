@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-11-03
 DateModified: 2026-12-23
+Image: /blog-images/content-clusters-rank-b2b-buyer-journeys.webp
+Image Alt: When an Agency Controls Your Website Access: practical breakdown of agency controls website access
 ---
 
 # When an Agency Controls Your Website Access

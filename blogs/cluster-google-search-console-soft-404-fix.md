@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-11-26
 DateModified: 2026-12-23
+Image: /blog-images/prompt-108.webp
+Image Alt: Diagnose Hundreds of Soft 404 Errors in GSC: practical breakdown of google search console soft 404 fix
 ---
 
 # Diagnose Hundreds of Soft 404 Errors in GSC

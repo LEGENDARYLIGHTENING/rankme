@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Tech & Speed
 Date: 2026-11-19
 DateModified: 2026-12-23
+Image: /blog-images/prompt-68.webp
+Image Alt: Stop WebGL & GSAP Hurting Mobile LCP: practical breakdown of webgl mobile lcp optimization
 ---
 
 # Stop WebGL & GSAP Hurting Mobile LCP

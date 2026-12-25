@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-10-14
 DateModified: 2026-12-23
+Image: /blog-images/prompt-102.webp
+Image Alt: Move a Legacy Gatsby Site to Next.js: practical breakdown of gatsby to next.js migration
 ---
 
 # Move a Legacy Gatsby Site to Next.js

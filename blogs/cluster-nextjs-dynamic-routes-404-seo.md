@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Tech & Speed
 Date: 2026-10-11
 DateModified: 2026-12-23
+Image: /blog-images/prompt-13.webp
+Image Alt: Fix Dynamic Routes Returning 404 or Soft 404: practical breakdown of next.js dynamic routes 404
 ---
 
 # Fix Dynamic Routes Returning 404 or Soft 404

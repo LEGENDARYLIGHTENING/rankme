@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Tech & Speed
 Date: 2026-10-19
 DateModified: 2026-12-23
+Image: /blog-images/designing-b2b-websites-long-sales-cycles.webp
+Image Alt: Move a Production CRA App to Next.js: practical breakdown of create react app to next.js
 ---
 
 # Move a Production CRA App to Next.js

@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-11-02
 DateModified: 2026-12-23
+Image: /blog-images/prompt-7.webp
+Image Alt: Avoid Scope Creep in Website Contracts: practical breakdown of website development scope creep
 ---
 
 # Avoid Scope Creep in Website Contracts

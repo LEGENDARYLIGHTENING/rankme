@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Tech & Speed
 Date: 2026-11-21
 DateModified: 2026-12-23
+Image: /blog-images/linkedin-content-calendar-b2b-authority-building.webp
+Image Alt: Fix CLS From Web Fonts and Late Elements: practical breakdown of cls font loading layout shift
 ---
 
 # Fix CLS From Web Fonts and Late Elements

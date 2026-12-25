@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-11-09
 DateModified: 2026-12-23
+Image: /blog-images/prompt-55.webp
+Image Alt: Stop Staging Sites From Appearing in Google: practical breakdown of staging website indexed google
 ---
 
 # Stop Staging Sites From Appearing in Google

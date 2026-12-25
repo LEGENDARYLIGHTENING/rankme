@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-10-04
 DateModified: 2026-12-23
+Image: /blog-images/prompt-114.webp
+Image Alt: Set Up IndexNow on Next.js for Fast Discovery: practical breakdown of indexnow setup next.js
 ---
 
 # Set Up IndexNow on Next.js for Fast Discovery

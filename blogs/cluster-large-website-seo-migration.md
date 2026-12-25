@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-12-22
 DateModified: 2026-12-23
+Image: /blog-images/prompt-116.webp
+Image Alt: How to Migrate 1,000 URLs Without Losing SEO: practical breakdown of large website seo migration
 ---
 
 # How to Migrate 1,000 URLs Without Losing SEO

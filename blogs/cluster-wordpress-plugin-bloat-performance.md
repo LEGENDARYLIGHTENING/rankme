@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Tech & Speed
 Date: 2026-12-16
 DateModified: 2026-12-23
+Image: /blog-images/prompt-73.webp
+Image Alt: 47 WordPress Plugins and Still Poor LCP?: practical breakdown of wordpress plugin bloat performance
 ---
 
 # 47 WordPress Plugins and Still Poor LCP?

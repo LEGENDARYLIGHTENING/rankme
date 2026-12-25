@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Tech & Speed
 Date: 2026-10-12
 DateModified: 2026-12-23
+Image: /blog-images/prompt-23.webp
+Image Alt: Fix Next.js Metadata & OG Images Not Updating: practical breakdown of next.js metadata not updating
 ---
 
 # Fix Next.js Metadata & OG Images Not Updating

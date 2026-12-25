@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-11-23
 DateModified: 2026-12-23
+Image: /blog-images/prompt-49.webp
+Image Alt: Sitemap Says Success but Pages Stay Discovered: practical breakdown of sitemap success pages not indexed
 ---
 
 # Sitemap Says Success but Pages Stay Discovered

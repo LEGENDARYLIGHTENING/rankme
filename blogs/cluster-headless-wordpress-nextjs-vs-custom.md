@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-11-30
 DateModified: 2026-12-23
+Image: /blog-images/prompt-110.webp
+Image Alt: Headless WordPress + Next.js vs Full Custom: practical breakdown of headless wordpress next.js vs custom
 ---
 
 # Headless WordPress + Next.js vs Full Custom

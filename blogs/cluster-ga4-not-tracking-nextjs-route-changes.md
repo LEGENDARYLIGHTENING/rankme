@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Tech & Speed
 Date: 2026-10-06
 DateModified: 2026-12-23
+Image: /blog-images/pillar-page-strategy-b2b-topical-authority.webp
+Image Alt: Fix GA4 Missing Route Changes in Next.js: practical breakdown of ga4 next.js route changes
 ---
 
 # Fix GA4 Missing Route Changes in Next.js

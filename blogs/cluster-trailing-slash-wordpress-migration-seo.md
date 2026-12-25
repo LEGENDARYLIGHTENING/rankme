@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-12-08
 DateModified: 2026-12-23
+Image: /blog-images/prompt-59.webp
+Image Alt: Trailing Slash Fixes: WordPress to Webflow: practical breakdown of trailing slash wordpress webflow migration
 ---
 
 # Trailing Slash Fixes: WordPress to Webflow

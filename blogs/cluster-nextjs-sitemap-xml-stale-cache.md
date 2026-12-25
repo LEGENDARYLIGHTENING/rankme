@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Tech & Speed
 Date: 2026-10-09
 DateModified: 2026-12-23
+Image: /blog-images/prompt-27.webp
+Image Alt: Fix Stale sitemap.xml After Next.js Deploys: practical breakdown of next.js sitemap stale cache
 ---
 
 # Fix Stale `sitemap.xml` After Next.js Deploys

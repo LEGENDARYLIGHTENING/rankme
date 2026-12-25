@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-11-28
 DateModified: 2026-12-23
+Image: /blog-images/email-newsletter-strategy-b2b-organic-growth.webp
+Image Alt: Fix Discovered Currently Not Indexed at Scale: practical breakdown of discovered currently not indexed fix
 ---
 
 # Fix Discovered Currently Not Indexed at Scale

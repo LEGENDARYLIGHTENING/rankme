@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Tech & Speed
 Date: 2026-11-20
 DateModified: 2026-12-23
+Image: /blog-images/prompt-28.webp
+Image Alt: Reduce TTFB Spikes on Next.js SSR Pages: practical breakdown of next.js ssr ttfb spikes
 ---
 
 # Reduce TTFB Spikes on Next.js SSR Pages

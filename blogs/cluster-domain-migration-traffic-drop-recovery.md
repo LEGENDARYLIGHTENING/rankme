@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-12-09
 DateModified: 2026-12-23
+Image: /blog-images/lead-scoring-organic-b2b-channels.webp
+Image Alt: 90% Traffic Drop After a Domain Move: Fix Guide: practical breakdown of domain migration traffic drop 90%
 ---
 
 # 90% Traffic Drop After a Domain Move: Fix Guide

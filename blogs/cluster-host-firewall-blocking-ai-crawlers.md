@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-12-21
 DateModified: 2026-12-23
+Image: /blog-images/prompt-111.webp
+Image Alt: Host Firewall Made Site Invisible to AI?: practical breakdown of host firewall blocking ai crawlers
 ---
 
 # Host Firewall Made Site Invisible to AI?

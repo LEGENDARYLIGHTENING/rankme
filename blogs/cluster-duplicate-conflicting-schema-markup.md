@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-10-21
 DateModified: 2026-12-23
+Image: /blog-images/linkedin-thought-leadership-strategy-generates-b2b-meetings.webp
+Image Alt: Fix Conflicting Schema Blocks Across Plugins: practical breakdown of duplicate conflicting schema markup
 ---
 
 # Fix Conflicting Schema Blocks Across Plugins

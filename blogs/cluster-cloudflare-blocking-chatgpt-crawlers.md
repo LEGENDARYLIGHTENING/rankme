@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-12-17
 DateModified: 2026-12-23
+Image: /blog-images/algorithm-update-resilience-b2b-websites.webp
+Image Alt: Cloudflare Rules Blocking ChatGPT Crawlers: practical breakdown of cloudflare blocking chatgpt crawlers
 ---
 
 # Cloudflare Rules Blocking ChatGPT Crawlers

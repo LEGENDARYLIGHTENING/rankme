@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Tech & Speed
 Date: 2026-11-22
 DateModified: 2026-12-23
+Image: /blog-images/prompt-18.webp
+Image Alt: Fix INP Lag Over 200ms in Next.js: practical breakdown of next.js inp performance fix
 ---
 
 # Fix INP Lag Over 200ms in Next.js

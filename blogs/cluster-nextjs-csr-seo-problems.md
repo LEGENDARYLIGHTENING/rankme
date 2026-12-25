@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Tech & Speed
 Date: 2026-12-10
 DateModified: 2026-12-23
+Image: /blog-images/prompt-118.webp
+Image Alt: Why Google Cant See Your Next.js Content: practical breakdown of next.js csr seo problems
 ---
 
 # Why Google Can't See Your Next.js Content

@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-12-14
 DateModified: 2026-12-23
+Image: /blog-images/prompt-12.webp
+Image Alt: Before You Point Your Domain to Next.js: practical breakdown of next.js domain migration checklist
 ---
 
 # Before You Point Your Domain to Next.js

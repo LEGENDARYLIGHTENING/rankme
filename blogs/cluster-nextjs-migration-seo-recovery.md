@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-12-07
 DateModified: 2026-12-23
+Image: /blog-images/prompt-25.webp
+Image Alt: How to Recover SEO After a Failed Next.js Move: practical breakdown of next.js migration seo recovery
 ---
 
 # How to Recover SEO After a Failed Next.js Move

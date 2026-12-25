@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-10-28
 DateModified: 2026-12-23
+Image: /blog-images/b2b-lead-magnet-strategy-high-quality-international-inquiries.webp
+Image Alt: ccTLD vs Subfolder for Global B2B SEO: practical breakdown of cctld vs subfolder seo
 ---
 
 # ccTLD vs Subfolder for Global B2B SEO

@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-12-21
 DateModified: 2026-12-23
+Image: /blog-images/prompt-10.webp
+Image Alt: Brand Search Hides Your ChatGPT Visibility Gap: practical breakdown of chatgpt buyer prompt visibility audit
 ---
 
 # Brand Search Hides Your ChatGPT Visibility Gap

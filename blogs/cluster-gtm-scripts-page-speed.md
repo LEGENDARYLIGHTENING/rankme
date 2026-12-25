@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Tech & Speed
 Date: 2026-11-18
 DateModified: 2026-12-23
+Image: /blog-images/prompt-11.webp
+Image Alt: Reduce GTM Scripts Without Losing Attribution: practical breakdown of gtm scripts page speed
 ---
 
 # Reduce GTM Scripts Without Losing Attribution

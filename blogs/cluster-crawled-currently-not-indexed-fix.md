@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-11-29
 DateModified: 2026-12-23
+Image: /blog-images/b2b-website-architecture-international-markets.webp
+Image Alt: Fix Crawled Currently Not Indexed Pages: practical breakdown of crawled currently not indexed fix
 ---
 
 # Fix Crawled Currently Not Indexed Pages

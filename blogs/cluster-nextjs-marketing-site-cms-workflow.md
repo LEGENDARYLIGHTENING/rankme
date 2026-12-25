@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: SaaS & Tech Startups
 Date: 2026-10-17
 DateModified: 2026-12-23
+Image: /blog-images/prompt-22.webp
+Image Alt: Fix Slow Content Edits on Next.js Sites: practical breakdown of next.js marketing site too slow
 ---
 
 # Fix Slow Content Edits on Next.js Sites

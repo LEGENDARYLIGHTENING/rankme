@@ -9,6 +9,8 @@ Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-12-13
 DateModified: 2026-12-23
+Image: /blog-images/prompt-74.webp
+Image Alt: Moving a Ranking WordPress Site to Next.js: practical breakdown of wordpress to next.js seo risk
 ---
 
 # Moving a Ranking WordPress Site to Next.js

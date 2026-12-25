@@ -151,7 +151,7 @@ const blogIndex = files.map((filename) => {
     const knownKeys = [
       'seo title', 'seotitle', 'meta description', 'slug', 'primary keyword',
       'secondary keywords', 'geo phrase', 'target market', 'niche tag', 'date',
-      'datemodified', 'date modified'
+      'datemodified', 'date modified', 'image', 'image alt', 'imagealt'
     ];
     while (i < lines.length) {
       const line = lines[i].trim();
@@ -176,6 +176,8 @@ const blogIndex = files.map((filename) => {
           if (lowerKey === 'date') data['Date'] = value;
           if (lowerKey === 'datemodified' || lowerKey === 'date modified') data['Date Modified'] = value;
           if (lowerKey === 'datemodified' || lowerKey === 'date modified') data['Date Modified'] = value;
+          if (lowerKey === 'image') data['Image'] = value;
+          if (lowerKey === 'image alt' || lowerKey === 'imagealt') data['Image Alt'] = value;
           i++;
           continue;
         }
@@ -209,6 +211,8 @@ const blogIndex = files.map((filename) => {
           if (lowerKey === 'niche tag') data['Niche Tag'] = value;
           if (lowerKey === 'date') data['Date'] = value;
           if (lowerKey === 'datemodified' || lowerKey === 'date modified') data['Date Modified'] = value;
+          if (lowerKey === 'image') data['Image'] = value;
+          if (lowerKey === 'image alt' || lowerKey === 'imagealt') data['Image Alt'] = value;
         }
       });
       contentLines = lines.slice(closingIndex + 1);
@@ -260,11 +264,14 @@ const blogIndex = files.map((filename) => {
 
   const cleanBlogTitle = (title || '').replace(/\s*\|\s*Rankur\s*$/i, '').trim();
   let blogImage = taxInfo.image;
-  let blogAlt = `${cleanBlogTitle} architectural guide`;
+  let blogAlt = (data['Image Alt'] || '').trim() || `${cleanBlogTitle} architectural guide`;
 
   const slug = data.Slug || data.slug || filename.replace('.md', '');
+  const explicitImage = (data['Image'] || '').trim();
   const semanticImageCandidate = `/blog-images/${slug}.webp`;
-  if (fs.existsSync(path.join(rootDir, 'public', semanticImageCandidate))) {
+  if (explicitImage && fs.existsSync(path.join(rootDir, 'public', explicitImage))) {
+    blogImage = explicitImage;
+  } else if (fs.existsSync(path.join(rootDir, 'public', semanticImageCandidate))) {
     blogImage = semanticImageCandidate;
   } else {
     let num = PILLAR_NUM_MAP[filename] || null;
