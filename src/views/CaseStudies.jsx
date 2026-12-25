@@ -276,6 +276,99 @@ export default function CaseStudies() {
         </div>
       </section>
 
+      {/* December 2026 consolidation — measured engineering facts only */}
+      <section id="consolidation-ledger" style={{ padding: 'var(--space-5xl) 0', borderTop: '1px solid var(--color-border)' }}>
+        <div className="container" style={{ maxWidth: '960px' }}>
+          <p className="section-label">Engineering Ledger &middot; December 2026</p>
+          <h2 className="section-title" style={{ textAlign: 'left', margin: '0 0 var(--space-md) 0' }}>
+            A Content Consolidation, Run on This Domain
+          </h2>
+          <p style={{ color: 'var(--color-text-muted)', fontSize: '1.02rem', lineHeight: '1.75', marginBottom: 'var(--space-xl)' }}>
+            The figures below are engineering outcomes measured directly from this
+            repository and its build output. They are not traffic or ranking claims &mdash;
+            a consolidation of this size takes weeks to settle in Search Console, and
+            publishing a performance number before that window closes would be guesswork.
+            What follows is what was actually done and what can be checked today.
+          </p>
+
+          <div style={{ display: 'grid', gap: 'var(--space-md)', marginBottom: 'var(--space-2xl)' }}>
+            {[
+              {
+                t: 'Near-duplicate articles consolidated',
+                d: 'Twenty-nine articles competing for queries already covered by a stronger page were merged into their canonical destination and 301-redirected, reducing the indexed set from 177 to 148. Every redirect was mirrored into both the framework config and the platform config, which an automated check now enforces.',
+              },
+              {
+                t: 'Duplicate-content audit across every pair',
+                d: 'All 10,878 article pairs were compared using 8-word shingles with code blocks and table rows excluded. 10,875 pairs returned under 5% overlap. The remaining outliers were identified by name rather than averaged away.',
+              },
+              {
+                t: 'Internal link graph closed',
+                d: 'Fifty-four indexed articles had no inbound body link from any other article. Each received a contextual in-prose link from a topically adjacent page, with no "related reading" blocks and a cap on how many links any single page could emit. Orphan count is zero.',
+              },
+              {
+                t: 'Thin content eliminated at the source',
+                d: 'Every indexed article now exceeds 800 words, with a median of roughly 1,280. The expansions added topic-specific code, decision tables, and verification steps rather than shared boilerplate &mdash; a cross-article scan confirms no paragraph appears in more than two posts.',
+              },
+              {
+                t: 'Redirect chains collapsed to single hops',
+                d: 'Two composed redirect paths were emitting two hops where one rule fired after another. Both now resolve to their final destination in a single 301, with a loop guard that holds if further rules are added later.',
+              },
+              {
+                t: 'Reconciliation enforced in CI',
+                d: 'The build asserts that the number of URLs in the sitemap exactly equals the number of built indexable pages, and fails if they diverge. An exemption that had been masking a gap for category archives was removed rather than widened.',
+              },
+            ].map((item, i) => (
+              <div
+                key={i}
+                style={{
+                  backgroundColor: 'var(--color-card-bg)',
+                  border: '1px solid var(--color-border)',
+                  borderRadius: '10px',
+                  padding: 'var(--space-xl)',
+                }}
+              >
+                <strong style={{ color: 'var(--color-white)', display: 'block', marginBottom: '0.3rem' }}>{item.t}</strong>
+                <span style={{ color: 'var(--color-text-muted)', fontSize: '0.93rem', lineHeight: '1.7' }}>{item.d}</span>
+              </div>
+            ))}
+          </div>
+
+          <h3 style={{ fontSize: '1.1rem', color: 'var(--color-white)', marginBottom: 'var(--space-sm)' }}>
+            Verify any of it yourself
+          </h3>
+          <p style={{ color: 'var(--color-text-muted)', fontSize: '0.95rem', lineHeight: '1.75', marginBottom: 'var(--space-md)' }}>
+            These checks run against this domain from any terminal. A retired article should
+            answer <code>410</code> rather than a soft <code>404</code>; a consolidated one
+            should reach its destination in exactly one hop; and the canonical host should
+            normalise without a chain.
+          </p>
+          <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 var(--space-xl) 0', display: 'grid', gap: '0.6rem' }}>
+            {[
+              'Fetch any sitemap URL and confirm it returns 200 with a self-referencing canonical.',
+              'Request a consolidated slug and count the redirect hops to its destination.',
+              'Request the www hostname and confirm it normalises to the apex in one step.',
+              'Disable JavaScript and confirm titles, canonicals, and JSON-LD are present in the first byte of HTML.',
+            ].map((line, i) => (
+              <li key={i} style={{ color: 'var(--color-text-secondary)', fontSize: '0.95rem', display: 'flex', gap: '0.5rem', lineHeight: '1.7' }}>
+                <span style={{ color: 'var(--color-gold)', fontWeight: 700 }}>&rarr;</span>
+                <span>{line}</span>
+              </li>
+            ))}
+          </ul>
+          <p style={{ color: 'var(--color-text-muted)', fontSize: '0.95rem', lineHeight: '1.75' }}>
+            The same sequence is what a{' '}
+            <Link href="/services/webflow-wordpress-to-nextjs-migration" style={{ color: 'var(--color-gold)' }}>
+              platform migration
+            </Link>{' '}
+            runs through, and the same checks form the technical half of a{' '}
+            <Link href="/free-audit" style={{ color: 'var(--color-gold)' }}>
+              free audit
+            </Link>
+            .
+          </p>
+        </div>
+      </section>
+
       <CTABlock />
     </>
   );

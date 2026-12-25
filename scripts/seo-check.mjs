@@ -670,6 +670,35 @@ async function runPostbuildChecks() {
     }
   }
 
+  // Money-page depth (advisory). The blog word-count warning only inspects
+  // src/data/blogs-index.json, so it cannot see the service/conversion pages —
+  // which is how they ended up thinner than every supporting article.
+  const MONEY_PAGES = [
+    'free-audit.html',
+    'case-studies.html',
+    'services.html',
+    'services/nextjs-development.html',
+    'services/webflow-wordpress-to-nextjs-migration.html',
+    'services/generative-engine-optimization.html',
+  ];
+  const MONEY_MIN_WORDS = 800;
+  for (const rel of MONEY_PAGES) {
+    const full = path.join(nextAppDir, rel);
+    if (!fs.existsSync(full)) continue;
+    const visible = fs
+      .readFileSync(full, 'utf8')
+      .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+      .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/&[a-z#0-9]+;/gi, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+    const words = visible ? visible.split(' ').length : 0;
+    if (words < MONEY_MIN_WORDS) {
+      warn(`[thin-money-page] /${rel.replace(/\.html$/, '')} renders ${words} visible words (< ${MONEY_MIN_WORDS}). These pages convert — they should not be thinner than the articles pointing at them.`);
+    }
+  }
+
   // S4: _not-found.html must have noindex
   const nfPath = path.join(nextAppDir, '_not-found.html');
   if (!fs.existsSync(nfPath) || !/noindex/i.test(fs.readFileSync(nfPath, 'utf8'))) {

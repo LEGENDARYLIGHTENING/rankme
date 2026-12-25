@@ -17,6 +17,14 @@ export default function ServiceLandingPage({
   proofHeading,
   proofText,
   proofPoints,
+  // Optional, page-specific depth. Each service supplies its own content so the
+  // three service pages never share boilerplate.
+  processHeading,
+  processIntro,
+  processSteps,
+  boundaryHeading,
+  boundaryIntro,
+  boundaryPoints,
   faqs,
 }) {
   return (
@@ -128,6 +136,69 @@ export default function ServiceLandingPage({
           </div>
         </div>
       </section>
+
+      {processSteps && processSteps.length > 0 && (
+        <section style={{ padding: 'var(--space-5xl) 0', borderBottom: '1px solid var(--color-border)' }}>
+          <div className="container" style={{ maxWidth: '960px' }}>
+            <p className="section-label">How The Work Runs</p>
+            <h2 className="section-title" style={{ textAlign: 'left', margin: '0 0 var(--space-md) 0' }}>
+              {processHeading}
+            </h2>
+            {processIntro && (
+              <p style={{ color: 'var(--color-text-muted)', fontSize: '1.02rem', lineHeight: '1.75', marginBottom: 'var(--space-2xl)' }}>
+                {processIntro}
+              </p>
+            )}
+            <ol style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: 'var(--space-lg)', counterReset: 'step' }}>
+              {processSteps.map((stepItem, idx) => (
+                <li
+                  key={idx}
+                  style={{
+                    backgroundColor: 'var(--color-card-bg)',
+                    border: '1px solid var(--color-border)',
+                    borderRadius: '10px',
+                    padding: 'var(--space-xl)',
+                  }}
+                >
+                  <div style={{ display: 'flex', gap: '0.85rem', alignItems: 'baseline', marginBottom: '0.4rem' }}>
+                    <span style={{ color: 'var(--color-gold)', fontWeight: 700, fontSize: '0.9rem', flexShrink: 0 }}>
+                      {String(idx + 1).padStart(2, '0')}
+                    </span>
+                    <h3 style={{ fontSize: '1.05rem', color: 'var(--color-white)', margin: 0 }}>{stepItem.title}</h3>
+                  </div>
+                  <p style={{ color: 'var(--color-text-muted)', fontSize: '0.93rem', lineHeight: '1.7', margin: '0 0 0 2.1rem' }}>
+                    {stepItem.detail}
+                  </p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+      )}
+
+      {boundaryPoints && boundaryPoints.length > 0 && (
+        <section style={{ padding: 'var(--space-5xl) 0', backgroundColor: 'var(--color-dark-surface)', borderBottom: '1px solid var(--color-border)' }}>
+          <div className="container" style={{ maxWidth: '960px' }}>
+            <p className="section-label">Scope Boundary</p>
+            <h2 className="section-title" style={{ textAlign: 'left', margin: '0 0 var(--space-md) 0' }}>
+              {boundaryHeading}
+            </h2>
+            {boundaryIntro && (
+              <p style={{ color: 'var(--color-text-muted)', fontSize: '1.02rem', lineHeight: '1.75', marginBottom: 'var(--space-xl)' }}>
+                {boundaryIntro}
+              </p>
+            )}
+            <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: '0.7rem' }}>
+              {boundaryPoints.map((pt, idx) => (
+                <li key={idx} style={{ color: 'var(--color-text-muted)', fontSize: '0.95rem', lineHeight: '1.7', display: 'flex', gap: '0.6rem' }}>
+                  <span style={{ color: 'var(--color-gold)', fontWeight: 700, flexShrink: 0 }}>&mdash;</span>
+                  <span>{pt}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       {faqs && faqs.length > 0 && (
         <section style={{ padding: 'var(--space-5xl) 0', backgroundColor: 'var(--color-dark-surface)', borderBottom: '1px solid var(--color-border)' }}>

@@ -96,6 +96,49 @@ export default function Page() {
           'Wafa Educational & Charitable Trust (wafatrustindia.org): Rebuilt from WordPress to Next.js 16 + React 19 on Vercel Edge, reaching Lighthouse 97 desktop (1.17s LCP, 0 CLS, 13ms TBT).',
           'Rankur (rankursite.com): Runs automated prebuild and postbuild SEO gates verifying 100% 200 OK sitemap parity, single-H1 structure, and structured JSON-LD.',
         ]}
+        processHeading="How a Build Runs, Week by Week"
+        processIntro="A custom build fails in predictable ways: scope drifts, the handover is incomplete, or the team inherits something only the agency understands. The sequence below is arranged to close each of those before it becomes expensive."
+        processSteps={[
+          {
+            title: 'Fix the scope in writing before any design work',
+            detail:
+              'Template count, page count, revision rounds with response windows, named integrations, browser support, and an explicit out-of-scope list. The exclusions do most of the work — content writing, photography, ongoing SEO, and third-party licence fees are the usual assumption gaps that turn into arguments later.',
+          },
+          {
+            title: 'Set up ownership on day one, not at handover',
+            detail:
+              'The repository, hosting project, analytics property, and Search Console are created in your accounts, and I am added as a collaborator. This is the inverse of the usual arrangement, and it is the difference between owning the site and being a guest on it.',
+          },
+          {
+            title: 'Build the content model before the pages',
+            detail:
+              'Deciding how a service page, case study, or post is structured — and who can edit which part — before any template exists. Retrofitting an editing workflow onto finished pages is the most common reason marketing stays blocked after a rebuild.',
+          },
+          {
+            title: 'Server-render everything a crawler needs',
+            detail:
+              'Titles, descriptions, canonicals, and structured data are emitted in the initial HTML. Interactive pieces are scoped to the component that needs them rather than making the whole page a client component, which keeps the JavaScript a visitor downloads proportional to what they actually use.',
+          },
+          {
+            title: 'Gate performance and SEO in the build',
+            detail:
+              'Core Web Vitals budgets and SEO invariants run as automated checks, so a future library update or marketing tag cannot silently reintroduce a regression. A check that fails the build is worth more than a report nobody reads.',
+          },
+          {
+            title: 'Hand over so a stranger can run it',
+            detail:
+              'Repository access with full commit history, an environment-variable example file with every key documented, and a README a developer who has never seen the project can follow to deploy. The test is simple: clone on a clean machine, install, build, deploy — without contacting me.',
+          },
+        ]}
+        boundaryHeading="When Custom Is the Wrong Choice"
+        boundaryIntro="Custom development is the right answer less often than agencies admit. These are the cases where a builder platform is genuinely the better spend."
+        boundaryPoints={[
+          'The site is a small brochure that will not change much. A builder gets it live sooner and cheaper, and the engineering cost will not return.',
+          'Nobody on the team writes code and there is no budget for ongoing maintenance. Custom shifts cost from a subscription to engineering time — if that time does not exist, the platform is doing you a favour.',
+          'You need it live in under two weeks. A considered build does not compress to that without the corners showing.',
+          'Organic search is not an acquisition channel for you. Much of the technical advantage here is wasted if nobody needs to find you that way.',
+          'Design iteration speed matters more than performance ceilings — a design-led tool will serve you better until you hit its limits.',
+        ]}
         faqs={faqs}
       />
     </>

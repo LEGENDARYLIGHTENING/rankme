@@ -96,6 +96,49 @@ export default function Page() {
           'Connected Organization, Person, ProfessionalService, and BreadcrumbList JSON-LD @graph with verified sameAs entity links.',
           'Cloudflare AI Crawl Control configured with Search for Agents enabled and explicit allowlists for OpenAI, Perplexity, Anthropic, and Google crawlers.',
         ]}
+        processHeading="How Visibility in AI Answers Is Actually Built"
+        processIntro="Being cited by an answer engine is not a ranking you buy with volume. It depends on whether the engine can reach your page, parse a clear claim from it, and corroborate that claim somewhere it already trusts. Each of those is a separate piece of work."
+        processSteps={[
+          {
+            title: 'Confirm the crawlers can reach you at all',
+            detail:
+              'GPTBot, PerplexityBot, ClaudeBot and others are checked at both robots.txt and firewall level. A WAF or bot-protection rule blocking them is invisible in every standard SEO audit, produces no error anywhere, and is one of the most common reasons a technically sound site is absent from AI answers entirely.',
+          },
+          {
+            title: 'Move the facts into visible text',
+            detail:
+              'Pricing, scope, turnaround, and qualifying detail must exist as readable prose, not only inside JSON-LD. Structured data is a hint for search engines that already trust you; retrieval systems read the rendered page. A figure that lives only in a script tag is invisible to the surface you are trying to appear on.',
+          },
+          {
+            title: 'Write claims that can be quoted without context',
+            detail:
+              'Retrieval extracts sentences, not pages. A price three table-columns from its label, or a claim whose subject sits two paragraphs earlier, gets mis-attributed or skipped. Each important fact is written so the entity, the number, and the unit sit in one sentence.',
+          },
+          {
+            title: 'Make the entity consistent everywhere',
+            detail:
+              'The name, URL, and profile links in your schema graph, llms.txt, and third-party listings must agree exactly. Contradictory profiles across sources weaken the association, which shows up as an engine recommending competitors it is more certain about.',
+          },
+          {
+            title: 'Find where the engines currently look',
+            detail:
+              'For your category prompts, the cited sources are usually a mix of directories, roundups, and community threads rather than vendor sites. Knowing which specific sources are being drawn from tells you where presence is worth earning — and that work happens off your own domain.',
+          },
+          {
+            title: 'Measure citation, not clicks',
+            detail:
+              'A fixed prompt set is run on a schedule, recording whether you were named, which URLs were cited, and what the sources said. This matters because AI citations generate very few clicks by design — judging the work by traffic will tell you it failed even when visibility is improving.',
+          },
+        ]}
+        boundaryHeading="What This Work Cannot Do"
+        boundaryIntro="This area attracts more promises than it can support. Being direct about the limits is the only honest way to sell it."
+        boundaryPoints={[
+          'It will not send you meaningful traffic. Citations in AI answers produce impressions and brand exposure, and very few clicks — if your plan depends on organic clicks, this is the wrong line item.',
+          'It cannot manufacture authority you do not have. If no independent source mentions you, there is nothing for an engine to corroborate, and on-page work alone will not close that.',
+          'There is no ranking to guarantee. Retrieval varies by phrasing, engine, and session, and shifts without notice.',
+          'It is not a substitute for search fundamentals. A page that cannot be crawled, rendered, or indexed is not a candidate for citation either.',
+          'If your buyers are not asking AI tools about your category yet, this is a position to hold for later rather than a channel to invest in now.',
+        ]}
         faqs={faqs}
       />
     </>
