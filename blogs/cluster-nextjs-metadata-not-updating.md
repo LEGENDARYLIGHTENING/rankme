@@ -39,7 +39,6 @@ Run `curl -s https://yourdomain.com/your-page | grep -iE "<title>|og:title|og:im
 
 Check [Next.js `metadataBase` documentation](https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase) for inheritance details. For broader site-wide checks, read [Next.js CSR SEO problems](/blog/nextjs-csr-seo-problems).
 
----
 
 ---
 
@@ -76,25 +75,18 @@ export async function generateMetadata({ params }) {
 
 Always verify production HTML via `curl -s https://yourdomain.com/your-page | grep -i "<title\\|og:title\\|canonical"` before blaming social networks or Google.
 
----
 
 ---
 
-## Real-World Rollout Plan for Fix Next.js Metadata & OG Images Not Updating
+## Clearing Stale Social Card Previews After Updating OG Images
 
-Solving **next.js metadata not updating** reliably means testing the exact production path your visitors and search crawlers actually hit—not just running a single Lighthouse check on localhost. Use this sequence to ship a durable fix:
+When `curl -s` confirms your live HTML already contains the updated `<meta property="og:image">` and `<meta property="og:title">` tags—yet Slack, LinkedIn, or X still displays the *old* thumbnail—the issue is social-network cache, not Next.js:
 
-1. **Measure the baseline under mobile conditions:** Capture real production timing (`curl` TTFB, Chrome DevTools Performance trace, and PageSpeed Insights mobile report) before changing code so you know exactly what improved.
-2. **Fix the heaviest bottleneck first:** Remove blocking third-party tags, oversized `'use client'` wrappers, uncached dynamic fetches, or broken cache headers before spending time on tiny micro-optimizations.
-3. **Verify zero functional regressions:** Test every form submission, navigation menu, analytics ping, and metadata tag on both desktop and mobile immediately after deploying to production.
-4. **Add a lightweight pre-deploy check:** Keep automated verification on headers, redirects, canonical tags, and bundle size so a future library update or marketing pixel cannot silently reintroduce the same issue.
+- **LinkedIn:** Paste the URL into **LinkedIn Post Inspector** to force an immediate cache refresh.
+- **Facebook / Meta:** Run the URL through **Meta Sharing Debugger → Scrape Again**.
+- **X / Twitter & Slack:** Append a harmless query string when testing (or rename the updated image filename, e.g., `hero-v2.webp`) so external scrapers fetch fresh bytes immediately.
 
-### Mistakes That Undo This Fix
-
-- Testing only on a fast laptop with warm browser cache and Wi-Fi instead of throttled mobile.
-- Adding a new chat widget, heatmap, or ad pixel through GTM right after trimming bundle size without checking its blocking cost.
-- Caching dynamic user-specific routes publicly or forgetting to revalidate updated sitemap/metadata outputs after publishing.
-- Fixing symptoms in the browser UI while leaving broken server headers or `404`/`500` edge responses in place.
+Changing the image filename when doing a major thumbnail overhaul guarantees every network picks up the new visual right away.
 
 ---
 

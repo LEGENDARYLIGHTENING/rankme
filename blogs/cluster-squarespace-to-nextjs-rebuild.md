@@ -44,7 +44,6 @@ If you outgrow Squarespace and decide to rebuild, protect what already works:
 
 If you are comparing another visual builder instead, check [Wix vs custom website development](/blog/wix-vs-custom-website-development).
 
----
 
 ---
 
@@ -66,25 +65,16 @@ Squarespace is clean for simple brochure sites, but growing B2B brands outgrow i
 3. Verify mobile speed, form delivery, canonical tags, and rendered HTML on staging.
 4. Update DNS records cleanly and inspect the homepage plus top 5 revenue pages in Search Console right after launch.
 
----
 
 ---
 
-## Real-World Decision & Execution Plan for When to Rebuild a Growing Squarespace Site
+## Exporting Squarespace Content Without Losing Image Links
 
-When B2B founders and marketing teams evaluate **squarespace to next.js rebuild**, the biggest risk is making a rushed decision based on surface polish or sales decks instead of concrete operational fit. Walk through this four-step framework before committing budget:
+Squarespace exports blog content as XML referencing images hosted on `images.squarespace-cdn.com`. Leaving those external URLs inside your new Next.js site creates risk whenever the old Squarespace subscription closes.
 
-1. **Audit what is actually holding growth back today:** Separate platform limitations (speed, editing friction, plugin maintenance, ownership gaps) from messaging or traffic problems so you solve the real bottleneck first.
-2. **Map total cost of ownership—not just month one:** Compare upfront build cost, ongoing hosting/licensing fees, engineering time spent fixing plugins or templates, and the cost of switching later if you outgrow the tool.
-3. **Demand verifiable ownership and clean handoff terms:** Keep your domain, DNS, code repository, CMS data, and analytics accounts under company-owned credentials from day one.
-4. **Verify results with a crisp post-launch baseline:** Track real business metrics—qualified `/free-audit` or contact submissions, organic clicks in Search Console, and mobile Core Web Vitals—rather than vanity traffic totals.
-
-### Mistakes That Create Expensive Rework
-
-- Switching platforms or agencies without exporting a complete URL inventory and `301` redirect map first.
-- Leaving pricing, product scope, or key comparison details vague or buried inside downloadable PDFs.
-- Signing long lock-in retainers without clear 30-day exit clauses and repository handover deliverables.
-- Measuring success by design previews instead of real production speed, crawl health, and lead flow.
+- Download every referenced asset locally into `public/blog-images/` and rewrite image paths to local relative URLs before canceling your Squarespace plan.
+- Preserve exact published dates (`Date`) and metadata titles from your highest-performing GSC URLs.
+- Keep the old Squarespace site live (or verify all exports locally) until DNS cutover, redirect spot-checks, and form tests all pass cleanly on production.
 
 ---
 

@@ -40,7 +40,6 @@ Run `npm run build` locally and verify the exact route list printed by Next.js, 
 - Every canonical URL in `sitemap.xml` returns `HTTP 200`
 - A deliberately fake slug (`/blog/does-not-exist-xyz`) returns a **real `HTTP 404`** (never `200 OK`).
 
----
 
 ---
 
@@ -73,25 +72,16 @@ export default async function BlogPostPage({ params }) {
 
 Test three random non-existent slugs with `curl -sI` after every deployment. If any unknown path returns `200`, check your middleware/rewrites and verify `notFound()` executes on the server before streaming begins.
 
----
 
 ---
 
-## Real-World Rollout Plan for Fix Dynamic Routes Returning 404 or Soft 404
+## Preventing Middleware & Catch-All Conflicts on 404s
 
-Solving **next.js dynamic routes 404** reliably means testing the exact production path your visitors and search crawlers actually hit—not just running a single Lighthouse check on localhost. Use this sequence to ship a durable fix:
+Even when your page component calls `notFound()`, a broad rewrite rule or catch-all folder (`app/[...slug]/page.jsx`) can intercept bad URLs and turn them into accidental redirects or `200 OK` blank shells.
 
-1. **Measure the baseline under mobile conditions:** Capture real production timing (`curl` TTFB, Chrome DevTools Performance trace, and PageSpeed Insights mobile report) before changing code so you know exactly what improved.
-2. **Fix the heaviest bottleneck first:** Remove blocking third-party tags, oversized `'use client'` wrappers, uncached dynamic fetches, or broken cache headers before spending time on tiny micro-optimizations.
-3. **Verify zero functional regressions:** Test every form submission, navigation menu, analytics ping, and metadata tag on both desktop and mobile immediately after deploying to production.
-4. **Add a lightweight pre-deploy check:** Keep automated verification on headers, redirects, canonical tags, and bundle size so a future library update or marketing pixel cannot silently reintroduce the same issue.
-
-### Mistakes That Undo This Fix
-
-- Testing only on a fast laptop with warm browser cache and Wi-Fi instead of throttled mobile.
-- Adding a new chat widget, heatmap, or ad pixel through GTM right after trimming bundle size without checking its blocking cost.
-- Caching dynamic user-specific routes publicly or forgetting to revalidate updated sitemap/metadata outputs after publishing.
-- Fixing symptoms in the browser UI while leaving broken server headers or `404`/`500` edge responses in place.
+- Prefer explicit segments (`app/blog/[slug]/page.jsx`, `app/[region]/page.jsx`) with `export const dynamicParams = false;` wherever the valid slug list is known at build time.
+- Check `middleware.js` / `proxy.js` so unknown paths pass through to Next.js's `not-found.jsx` cleanly without extra `307` bounces.
+- Test one valid slug (`200`), one merged slug (`301`), one deleted slug (`410`), and one gibberish slug (`404`) after every routing change.
 
 ---
 

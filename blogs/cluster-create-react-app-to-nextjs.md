@@ -43,7 +43,6 @@ Check [Next.js's official migrating from CRA guide](https://nextjs.org/docs/app/
 3. **Replace `react-helmet` with `generateMetadata`:** Output unique `<title>`, meta descriptions, canonicals, and `og:image` tags directly in `<head>`.
 4. **Verify raw HTML before switching DNS:** Run `curl -s` on key pages and test my [Next.js domain migration checklist](/blog/nextjs-domain-migration-checklist) so CSR bugs never slip into production.
 
----
 
 ---
 
@@ -64,25 +63,18 @@ Create React App (CRA) ships an almost empty `<div id="root"></div>` and relies 
 2. **Move `react-helmet` tags into `metadata` / `generateMetadata`** so every crawler gets clean `<title>`, canonical, and Open Graph tags on first byte.
 3. **Verify raw HTML** with `curl -s https://staging-url/page | head -n 60` before flipping production DNS.
 
----
 
 ---
 
-## Real-World Rollout Plan for Move a Production CRA App to Next.js
+## Handling CRA Environment Variables & Routing During the Switch
 
-Solving **create react app to next.js** reliably means testing the exact production path your visitors and search crawlers actually hit—not just running a single Lighthouse check on localhost. Use this sequence to ship a durable fix:
+Two mechanical gotchas trip up almost every Create React App migration:
 
-1. **Measure the baseline under mobile conditions:** Capture real production timing (`curl` TTFB, Chrome DevTools Performance trace, and PageSpeed Insights mobile report) before changing code so you know exactly what improved.
-2. **Fix the heaviest bottleneck first:** Remove blocking third-party tags, oversized `'use client'` wrappers, uncached dynamic fetches, or broken cache headers before spending time on tiny micro-optimizations.
-3. **Verify zero functional regressions:** Test every form submission, navigation menu, analytics ping, and metadata tag on both desktop and mobile immediately after deploying to production.
-4. **Add a lightweight pre-deploy check:** Keep automated verification on headers, redirects, canonical tags, and bundle size so a future library update or marketing pixel cannot silently reintroduce the same issue.
+- **Env prefix rename:** CRA reads `REACT_APP_*`; Next.js exposes only `NEXT_PUBLIC_*` to the browser. Anything without that prefix stays strictly server-side—a helpful security improvement if secrets ever slipped into CRA builds.
+- **Router replacement:** Replace `react-router-dom` `<Switch>`/`<Routes>` definitions with App Router folders (`app/about/page.jsx`, `app/blog/[slug]/page.jsx`) and swap `<Link to="...">` for Next.js `<Link href="...">`.
+- **Static assets:** Move everything inside CRA's `public/` directory over cleanly and test `curl -sI` on your logo, favicon, and OG image URLs so social previews resolve immediately after DNS switch.
 
-### Mistakes That Undo This Fix
-
-- Testing only on a fast laptop with warm browser cache and Wi-Fi instead of throttled mobile.
-- Adding a new chat widget, heatmap, or ad pixel through GTM right after trimming bundle size without checking its blocking cost.
-- Caching dynamic user-specific routes publicly or forgetting to revalidate updated sitemap/metadata outputs after publishing.
-- Fixing symptoms in the browser UI while leaving broken server headers or `404`/`500` edge responses in place.
+Keep complex authenticated widgets wrapped in `'use client'` during phase one so marketing SEO ships fast without rewriting your entire app state overnight.
 
 ---
 

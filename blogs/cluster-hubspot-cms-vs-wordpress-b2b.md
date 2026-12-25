@@ -51,7 +51,6 @@ Choose **Next.js + HubSpot CRM** (keeping HubSpot for what it does best: CRM, fo
 - Predictable site performance without paying Content Hub tier upgrades every time traffic or page count grows.
 - Freedom to switch CRM vendors later without rebuilding your entire marketing website from scratch.
 
----
 
 ---
 
@@ -66,25 +65,16 @@ Choose **Next.js + HubSpot CRM** (keeping HubSpot for what it does best: CRM, fo
 
 If your revenue team already lives inside HubSpot and wants tight smart-content personalization with minimal engineering support, HubSpot CMS simplifies workflows. If you want lower recurring licensing, full ownership, and broader engineering talent availability, a clean WordPress or custom Next.js frontend paired with HubSpot's embedded forms/API usually offers stronger long-term flexibility.\
 
----
 
 ---
 
-## Real-World Decision & Execution Plan for HubSpot CMS vs WordPress for B2B Companies
+## Connecting HubSpot Lead Capture Without Paying for HubSpot CMS
 
-When B2B founders and marketing teams evaluate **hubspot cms vs wordpress b2b**, the biggest risk is making a rushed decision based on surface polish or sales decks instead of concrete operational fit. Walk through this four-step framework before committing budget:
+Many B2B companies assume they need HubSpot Content Hub just to keep CRM attribution clean. In practice, pairing a fast Next.js or lightweight WordPress frontend with HubSpot's Forms API gives you the best of both worlds:
 
-1. **Audit what is actually holding growth back today:** Separate platform limitations (speed, editing friction, plugin maintenance, ownership gaps) from messaging or traffic problems so you solve the real bottleneck first.
-2. **Map total cost of ownership—not just month one:** Compare upfront build cost, ongoing hosting/licensing fees, engineering time spent fixing plugins or templates, and the cost of switching later if you outgrow the tool.
-3. **Demand verifiable ownership and clean handoff terms:** Keep your domain, DNS, code repository, CMS data, and analytics accounts under company-owned credentials from day one.
-4. **Verify results with a crisp post-launch baseline:** Track real business metrics—qualified `/free-audit` or contact submissions, organic clicks in Search Console, and mobile Core Web Vitals—rather than vanity traffic totals.
-
-### Mistakes That Create Expensive Rework
-
-- Switching platforms or agencies without exporting a complete URL inventory and `301` redirect map first.
-- Leaving pricing, product scope, or key comparison details vague or buried inside downloadable PDFs.
-- Signing long lock-in retainers without clear 30-day exit clauses and repository handover deliverables.
-- Measuring success by design previews instead of real production speed, crawl health, and lead flow.
+- Submit validated leads straight from your native React form handler to HubSpot's server API (avoiding heavy HubSpot embed iframes that drag down mobile LCP).
+- Pass UTM parameters (`utm_source`, `utm_medium`, `utm_campaign`) and landing-page URL inside hidden form fields so sales still sees full attribution inside the CRM.
+- Avoid seat/tier lock-in while keeping 100% ownership of your site code, speed, and technical SEO architecture.
 
 ---
 

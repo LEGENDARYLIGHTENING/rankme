@@ -42,7 +42,6 @@ Check the official docs for [Payload](https://payloadcms.com/docs), [Sanity](htt
 - **Pick Payload** if you want full code and database ownership inside one Next.js repository with zero third-party CMS seat taxes.
 - **Skip a CMS altogether (Git + Markdown)** if your team is small, developer-led, and publishes a few guides a month—just watch out for [slow Next.js marketing edits](/blog/nextjs-marketing-site-cms-workflow). And if editors insist on keeping wp-admin while upgrading the frontend, compare [headless WordPress plus Next.js against a full custom build](/blog/headless-wordpress-nextjs-vs-custom).
 
----
 
 ---
 
@@ -61,25 +60,19 @@ Check the official docs for [Payload](https://payloadcms.com/docs), [Sanity](htt
 2. **Do you need full database & code ownership?** Self-hosted Payload avoids vendor lock-in and surprise seat pricing.
 3. **Is your site under 500 pages?** Avoid over-engineering enterprise CMS permissions before you have an actual multi-department editorial bottleneck.
 
----
 
 ---
 
-## Real-World Decision & Execution Plan for Contentful vs Sanity vs Payload for Next.js
+## How to Test a Headless CMS Before Committing a Full Migration
 
-When B2B founders and marketing teams evaluate **next.js headless cms comparison**, the biggest risk is making a rushed decision based on surface polish or sales decks instead of concrete operational fit. Walk through this four-step framework before committing budget:
+Never pick a CMS purely from a marketing demo video. Run a 2-hour prototype covering the exact four tasks your team repeats every week:
 
-1. **Audit what is actually holding growth back today:** Separate platform limitations (speed, editing friction, plugin maintenance, ownership gaps) from messaging or traffic problems so you solve the real bottleneck first.
-2. **Map total cost of ownership—not just month one:** Compare upfront build cost, ongoing hosting/licensing fees, engineering time spent fixing plugins or templates, and the cost of switching later if you outgrow the tool.
-3. **Demand verifiable ownership and clean handoff terms:** Keep your domain, DNS, code repository, CMS data, and analytics accounts under company-owned credentials from day one.
-4. **Verify results with a crisp post-launch baseline:** Track real business metrics—qualified `/free-audit` or contact submissions, organic clicks in Search Console, and mobile Core Web Vitals—rather than vanity traffic totals.
+1. Create a new blog post with a hero image, `Image Alt`, comparison table, and inline code snippet.
+2. Edit an existing headline and verify how fast the change reflects on staging preview.
+3. Change a published post's slug and check whether a `301` redirect rule is generated cleanly.
+4. Export all entries as JSON/Markdown to confirm your content stays portable if you ever leave the vendor.
 
-### Mistakes That Create Expensive Rework
-
-- Switching platforms or agencies without exporting a complete URL inventory and `301` redirect map first.
-- Leaving pricing, product scope, or key comparison details vague or buried inside downloadable PDFs.
-- Signing long lock-in retainers without clear 30-day exit clauses and repository handover deliverables.
-- Measuring success by design previews instead of real production speed, crawl health, and lead flow.
+If a platform makes any of those four routine tasks painful, test the next option before migrating 100+ articles.
 
 ---
 

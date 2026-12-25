@@ -51,7 +51,6 @@ Move off Wix to a clean custom Next.js site when:
 
 When you do migrate, preserve every indexed Wix URL with single-hop `301` redirects and run my [Next.js domain migration checklist](/blog/nextjs-domain-migration-checklist).
 
----
 
 ---
 
@@ -68,25 +67,18 @@ Wix makes total sense for launching an early brochure site cheaply. Established 
 
 If your website generates minimal organic demand and only serves as a digital business card, stay on Wix and focus on sales. If organic search, fast mobile performance, and full ownership directly drive pipeline, moving to a clean custom build pays off long-term.\
 
----
 
 ---
 
-## Real-World Decision & Execution Plan for Wix vs Custom Website for Established Firms
+## What to Keep When Upgrading From Wix to Custom Next.js
 
-When B2B founders and marketing teams evaluate **wix vs custom website development**, the biggest risk is making a rushed decision based on surface polish or sales decks instead of concrete operational fit. Walk through this four-step framework before committing budget:
+If your Wix site already earned local rankings, reviews, or backlinks, treat the upgrade like a careful migration—not a wipe-and-restart:
 
-1. **Audit what is actually holding growth back today:** Separate platform limitations (speed, editing friction, plugin maintenance, ownership gaps) from messaging or traffic problems so you solve the real bottleneck first.
-2. **Map total cost of ownership—not just month one:** Compare upfront build cost, ongoing hosting/licensing fees, engineering time spent fixing plugins or templates, and the cost of switching later if you outgrow the tool.
-3. **Demand verifiable ownership and clean handoff terms:** Keep your domain, DNS, code repository, CMS data, and analytics accounts under company-owned credentials from day one.
-4. **Verify results with a crisp post-launch baseline:** Track real business metrics—qualified `/free-audit` or contact submissions, organic clicks in Search Console, and mobile Core Web Vitals—rather than vanity traffic totals.
+- Export your top linked pages from Search Console and keep identical URL paths wherever possible.
+- Port proven headlines, FAQs, service descriptions, and real client testimonials directly before rewriting anything purely for aesthetics.
+- Set single-hop `301` redirects for every changed Wix slug (especially old `/post/...` or `/service-page/...` paths) and verify zero `404` errors right after switching DNS.
 
-### Mistakes That Create Expensive Rework
-
-- Switching platforms or agencies without exporting a complete URL inventory and `301` redirect map first.
-- Leaving pricing, product scope, or key comparison details vague or buried inside downloadable PDFs.
-- Signing long lock-in retainers without clear 30-day exit clauses and repository handover deliverables.
-- Measuring success by design previews instead of real production speed, crawl health, and lead flow.
+That protects hard-earned search history while immediately unlocking faster mobile performance and full ownership.
 
 ---
 

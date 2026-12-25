@@ -51,7 +51,6 @@ Skip WordPress entirely when:
 
 If you are weighing SEO risk before moving off standard WordPress, read [WordPress to Next.js SEO risk](/blog/nextjs-domain-migration-checklist) and [47 WordPress plugins and still poor LCP](/blog/wordpress-plugin-bloat-performance).
 
----
 
 ---
 
@@ -68,25 +67,18 @@ Keeping WordPress strictly as a backend editor while rendering the frontend in N
 
 Choose headless WordPress only when your editorial team has heavy existing WP workflows you cannot replace yet. For most growing B2B sites, a clean custom Next.js build with Markdown or a modern headless CMS is simpler to maintain.\
 
----
 
 ---
 
-## Real-World Decision & Execution Plan for Headless WordPress + Next.js vs Full Custom
+## Hidden Maintenance Costs of Running Two Stacks
 
-When B2B founders and marketing teams evaluate **headless wordpress next.js vs custom**, the biggest risk is making a rushed decision based on surface polish or sales decks instead of concrete operational fit. Walk through this four-step framework before committing budget:
+Before approving a headless WordPress + Next.js architecture, price out the ongoing operational overhead—not just the initial build:
 
-1. **Audit what is actually holding growth back today:** Separate platform limitations (speed, editing friction, plugin maintenance, ownership gaps) from messaging or traffic problems so you solve the real bottleneck first.
-2. **Map total cost of ownership—not just month one:** Compare upfront build cost, ongoing hosting/licensing fees, engineering time spent fixing plugins or templates, and the cost of switching later if you outgrow the tool.
-3. **Demand verifiable ownership and clean handoff terms:** Keep your domain, DNS, code repository, CMS data, and analytics accounts under company-owned credentials from day one.
-4. **Verify results with a crisp post-launch baseline:** Track real business metrics—qualified `/free-audit` or contact submissions, organic clicks in Search Console, and mobile Core Web Vitals—rather than vanity traffic totals.
+- **Two hosting environments:** Paying for WordPress PHP/MySQL hosting *plus* Next.js edge hosting.
+- **Plugin bridge fragility:** Keeping WPGraphQL, ACF, preview tokens, and webhook plugins synchronized across WordPress core updates.
+- **Editorial friction:** Editors still expect Gutenberg live previews, which require extra preview-route plumbing in Next.js.
 
-### Mistakes That Create Expensive Rework
-
-- Switching platforms or agencies without exporting a complete URL inventory and `301` redirect map first.
-- Leaving pricing, product scope, or key comparison details vague or buried inside downloadable PDFs.
-- Signing long lock-in retainers without clear 30-day exit clauses and repository handover deliverables.
-- Measuring success by design previews instead of real production speed, crawl health, and lead flow.
+If your site only publishes blogs, case studies, and service pages, a single Git-backed Next.js repo (Markdown + clean CI checks) or Sanity/Payload removes an entire database and patching queue from your team's calendar.
 
 ---
 

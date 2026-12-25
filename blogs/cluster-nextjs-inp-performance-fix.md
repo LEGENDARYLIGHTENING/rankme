@@ -41,7 +41,6 @@ Check [web.dev's INP optimization guide](https://web.dev/articles/optimize-inp) 
 4. **Profile interactive components (menus, tabs, forms):** Fix components that re-render dozens of hidden list items whenever one boolean toggles.
 5. **Isolate third-party scripts:** Tag managers and support widgets amplify input delay—see [reducing GTM script bloat](/blog/gtm-scripts-page-speed) and [chat widget performance fixes](/blog/chat-widget-website-performance).
 
----
 
 ---
 
@@ -62,25 +61,18 @@ Interaction to Next Paint (INP) measures how quickly your page visibly responds 
 2. Record an interaction in **Chrome DevTools → Performance** (CPU 4× slowdown) clicking your mobile menu and main CTA.
 3. Break up any main-thread task blocking input response and re-verify before shipping.
 
----
 
 ---
 
-## Real-World Rollout Plan for Fix INP Lag Over 200ms in Next.js
+## Quick Bundle Check Inside Your Next.js Repo
 
-Solving **next.js inp performance fix** reliably means testing the exact production path your visitors and search crawlers actually hit—not just running a single Lighthouse check on localhost. Use this sequence to ship a durable fix:
+Before rewriting components blindly, inspect which packages actually weigh down your client bundle:
 
-1. **Measure the baseline under mobile conditions:** Capture real production timing (`curl` TTFB, Chrome DevTools Performance trace, and PageSpeed Insights mobile report) before changing code so you know exactly what improved.
-2. **Fix the heaviest bottleneck first:** Remove blocking third-party tags, oversized `'use client'` wrappers, uncached dynamic fetches, or broken cache headers before spending time on tiny micro-optimizations.
-3. **Verify zero functional regressions:** Test every form submission, navigation menu, analytics ping, and metadata tag on both desktop and mobile immediately after deploying to production.
-4. **Add a lightweight pre-deploy check:** Keep automated verification on headers, redirects, canonical tags, and bundle size so a future library update or marketing pixel cannot silently reintroduce the same issue.
+- Flag large libraries imported inside `'use client'` files (date pickers, full icon packs, animation suites, markdown parsers).
+- Import specific icons/helpers instead of barrel imports where supported, and keep markdown rendering strictly inside **Server Components** so browsers never download parser JS for static blog posts.
+- Wrap rare interactive features (modals, calculators, heavy charts) with `next/dynamic` so they download only when needed.
 
-### Mistakes That Undo This Fix
-
-- Testing only on a fast laptop with warm browser cache and Wi-Fi instead of throttled mobile.
-- Adding a new chat widget, heatmap, or ad pixel through GTM right after trimming bundle size without checking its blocking cost.
-- Caching dynamic user-specific routes publicly or forgetting to revalidate updated sitemap/metadata outputs after publishing.
-- Fixing symptoms in the browser UI while leaving broken server headers or `404`/`500` edge responses in place.
+Re-test mobile INP in Chrome DevTools Performance trace after removing just the top one or two heavy client imports—real responsiveness gains usually show up immediately.
 
 ---
 

@@ -44,7 +44,6 @@ Check [MDN's Content-Security-Policy reference](https://developer.mozilla.org/en
 
 If GA4 stopped recording right after a redesign or header update, also check [GA4 migration discrepancy checks](/blog/ga4-traffic-migration-discrepancy).
 
----
 
 ---
 
@@ -70,25 +69,20 @@ const csp = [
 3. Add *only* that domain to the matching directive in `next.config.mjs` and `vercel.json` (keep both headers in sync!).
 4. Redeploy and re-test every form submission and embed in an incognito window.
 
----
 
 ---
 
-## Real-World Rollout Plan for Fix CSP Headers That Break Forms & Embeds
+## Keeping `next.config.mjs` and `vercel.json` CSP Headers Aligned
 
-Solving **csp header blocking forms** reliably means testing the exact production path your visitors and search crawlers actually hit—not just running a single Lighthouse check on localhost. Use this sequence to ship a durable fix:
+A subtle production bug happens when developers relax CSP rules inside `next.config.mjs` locally, test forms successfully, deploy—and forget that `vercel.json` overrides the exact same `Content-Security-Policy` header at the edge.
 
-1. **Measure the baseline under mobile conditions:** Capture real production timing (`curl` TTFB, Chrome DevTools Performance trace, and PageSpeed Insights mobile report) before changing code so you know exactly what improved.
-2. **Fix the heaviest bottleneck first:** Remove blocking third-party tags, oversized `'use client'` wrappers, uncached dynamic fetches, or broken cache headers before spending time on tiny micro-optimizations.
-3. **Verify zero functional regressions:** Test every form submission, navigation menu, analytics ping, and metadata tag on both desktop and mobile immediately after deploying to production.
-4. **Add a lightweight pre-deploy check:** Keep automated verification on headers, redirects, canonical tags, and bundle size so a future library update or marketing pixel cannot silently reintroduce the same issue.
+Test the *live* response header directly after every CSP edit:
 
-### Mistakes That Undo This Fix
+```bash
+curl -sI https://yourdomain.com/contact | grep -i content-security-policy
+```
 
-- Testing only on a fast laptop with warm browser cache and Wi-Fi instead of throttled mobile.
-- Adding a new chat widget, heatmap, or ad pixel through GTM right after trimming bundle size without checking its blocking cost.
-- Caching dynamic user-specific routes publicly or forgetting to revalidate updated sitemap/metadata outputs after publishing.
-- Fixing symptoms in the browser UI while leaving broken server headers or `404`/`500` edge responses in place.
+Confirm the exact hostnames required for analytics, form endpoints, reCAPTCHA/Turnstile (if used), and embedded video/calendar iframes appear once in both config files. When tightening policies later, use `Content-Security-Policy-Report-Only` first for a few days so you catch any broken third-party widget in console logs without interrupting live customer submissions.
 
 ---
 

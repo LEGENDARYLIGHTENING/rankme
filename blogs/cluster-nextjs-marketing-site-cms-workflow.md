@@ -39,7 +39,6 @@ When a **Next.js marketing site feels too slow to edit**, you do not need to thr
 
 Compare options in my [Contentful vs Sanity vs Payload comparison](/blog/nextjs-headless-cms-comparison). Keep automated prebuild/preview checks intact so marketing changes can never accidentally strip a canonical tag, H1, or redirect.
 
----
 
 ---
 
@@ -60,25 +59,18 @@ Marketing teams often resist moving off Webflow or WordPress because they worry 
 3. **Provide preview environments:** Let writers review real rendered pages (including OG previews and mobile layout) before hitting Publish.
 4. **Automate cache revalidation:** Trigger webhook revalidation so approved updates go live in seconds rather than waiting on full site rebuilds.
 
----
 
 ---
 
-## Real-World Rollout Plan for Fix Slow Content Edits on Next.js Sites
+## Keeping Markdown-in-Git Fast for Non-Technical Contributors
 
-Solving **next.js marketing site too slow** reliably means testing the exact production path your visitors and search crawlers actually hit—not just running a single Lighthouse check on localhost. Use this sequence to ship a durable fix:
+If your team runs Markdown inside Git, a tiny prebuild validation script prevents broken frontmatter, missing images, or typos from ever reaching production:
 
-1. **Measure the baseline under mobile conditions:** Capture real production timing (`curl` TTFB, Chrome DevTools Performance trace, and PageSpeed Insights mobile report) before changing code so you know exactly what improved.
-2. **Fix the heaviest bottleneck first:** Remove blocking third-party tags, oversized `'use client'` wrappers, uncached dynamic fetches, or broken cache headers before spending time on tiny micro-optimizations.
-3. **Verify zero functional regressions:** Test every form submission, navigation menu, analytics ping, and metadata tag on both desktop and mobile immediately after deploying to production.
-4. **Add a lightweight pre-deploy check:** Keep automated verification on headers, redirects, canonical tags, and bundle size so a future library update or marketing pixel cannot silently reintroduce the same issue.
+- Enforce required keys (`SEO Title`, `Meta Description`, `Slug`, `Date`, `Image`, `Image Alt`).
+- Fail the build on duplicate slugs, duplicate primary keywords, broken internal `/blog/...` links, or banned placeholder phrases.
+- Auto-generate `blogs-index.json`, triage lists, and `sitemap.xml` directly from the markdown source—never hand-edit generated files.
 
-### Mistakes That Undo This Fix
-
-- Testing only on a fast laptop with warm browser cache and Wi-Fi instead of throttled mobile.
-- Adding a new chat widget, heatmap, or ad pixel through GTM right after trimming bundle size without checking its blocking cost.
-- Caching dynamic user-specific routes publicly or forgetting to revalidate updated sitemap/metadata outputs after publishing.
-- Fixing symptoms in the browser UI while leaving broken server headers or `404`/`500` edge responses in place.
+With those guardrails active, writers or founders can publish directly via pull request (or simple web editor) knowing automated checks catch SEO regressions before deploy.
 
 ---
 

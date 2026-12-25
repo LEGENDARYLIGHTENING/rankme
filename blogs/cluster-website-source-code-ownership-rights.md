@@ -42,7 +42,6 @@ Review your Statement of Work or ask qualified counsel to confirm:
 
 If an agency already controls your accounts and is dragging out a handover, read [when an agency controls your website access](/blog/agency-controls-website-access).
 
----
 
 ---
 
@@ -62,25 +61,18 @@ Whether you hire a solo freelancer or a large agency, full ownership should be a
 
 Standard fair practice for custom builds: work happens inside your repository or transfers cleanly upon final milestone payment—with zero "monthly ownership fee" and zero hidden release charges. Confirm these terms in writing *before* paying the deposit.
 
----
 
 ---
 
-## Real-World Decision & Execution Plan for Who Owns Website Code After an Agency Build?
+## What Should Be Inside Your Final Code Handover Zip / Repo
 
-When B2B founders and marketing teams evaluate **website source code ownership rights**, the biggest risk is making a rushed decision based on surface polish or sales decks instead of concrete operational fit. Walk through this four-step framework before committing budget:
+When a developer or agency claims "you own everything," verify you actually received a **runnable** project—not just compiled static assets you can never edit again:
 
-1. **Audit what is actually holding growth back today:** Separate platform limitations (speed, editing friction, plugin maintenance, ownership gaps) from messaging or traffic problems so you solve the real bottleneck first.
-2. **Map total cost of ownership—not just month one:** Compare upfront build cost, ongoing hosting/licensing fees, engineering time spent fixing plugins or templates, and the cost of switching later if you outgrow the tool.
-3. **Demand verifiable ownership and clean handoff terms:** Keep your domain, DNS, code repository, CMS data, and analytics accounts under company-owned credentials from day one.
-4. **Verify results with a crisp post-launch baseline:** Track real business metrics—qualified `/free-audit` or contact submissions, organic clicks in Search Console, and mobile Core Web Vitals—rather than vanity traffic totals.
+- Full source repository with Git commit history and `package.json` / lockfile.
+- `.env.example` listing every required environment variable name (with clear setup instructions, secrets transferred securely via password manager—never in chat or Git).
+- Redirect configuration (`legacyRedirects.json` / `vercel.json`), database schema migrations, and local build commands verified cleanly (`npm install && npm run build`).
 
-### Mistakes That Create Expensive Rework
-
-- Switching platforms or agencies without exporting a complete URL inventory and `301` redirect map first.
-- Leaving pricing, product scope, or key comparison details vague or buried inside downloadable PDFs.
-- Signing long lock-in retainers without clear 30-day exit clauses and repository handover deliverables.
-- Measuring success by design previews instead of real production speed, crawl health, and lead flow.
+If you can clone the repo onto a fresh laptop and build it without calling the previous agency, you genuinely own your website.
 
 ---
 

@@ -45,7 +45,6 @@ Never trust the green badge alone. Inspect the raw XML and test live status code
 
 Pair this check with [how to fix Discovered - currently not indexed](/blog/discovered-currently-not-indexed-fix) and [Google chose different canonical fixes](/blog/google-chose-different-canonical-fix).
 
----
 
 ---
 
@@ -62,25 +61,16 @@ Search Console showing **Success** in green only confirms Google *downloaded and
 
 Focus first on your highest-intent commercial pages: verify HTTP `200 OK`, self-referencing canonical, strong in-prose internal links from indexed hubs, and genuinely distinct content worth indexing.
 
----
 
 ---
 
-## Real-World Rollout Plan for Sitemap Says Success but Pages Stay Discovered
+## Reading the Gap Between `All Known Pages` and `All Submitted Pages`
 
-When teams fix **sitemap success pages not indexed**, the gap between "theory" and actual search recovery usually comes down to sequence and verification. Follow this four-step rollout so changes stick cleanly without introducing new indexing regressions:
+Inside **GSC → Indexing → Pages**, never panic solely at the default **All known pages** chart—it mixes your real sitemap together with years of retired `410`s, `301` redirects, UTM links, and old staging paths.
 
-1. **Snapshot the current baseline before editing:** Export the affected URLs from Google Search Console (clicks, impressions, average position, and current indexing status) and save the raw `curl -sI` headers for each template type.
-2. **Fix the root template or configuration once:** Avoid patching individual pages by hand when a shared layout, header rule, `robots.txt` generator, schema helper, or CDN firewall rule controls the entire URL pattern.
-3. **Validate on staging and immediately post-deploy:** Confirm `HTTP/2 200`, self-referencing `<link rel="canonical">`, clean `<title>` and meta description, and zero unexpected `noindex` headers across every changed route.
-4. **Track crawler pickup over the following weeks:** Re-inspect your highest-value commercial pages once in Search Console, then monitor **Indexing → Pages**, crawl stats, and query impressions weekly to confirm the fix resolved cleanly.
-
-### Mistakes That Undo This Fix
-
-- Shipping a fix inside client-side JavaScript (`useEffect`) instead of server-rendered HTML or edge headers.
-- Leaving old `301` chains, staging URLs, or `noindex` pages inside `sitemap.xml` after cleanup.
-- Changing URL slugs during an indexing fix without adding matching single-hop `301` redirects.
-- Checking only your local machine instead of verifying the live production domain with `curl` and an incognito browser.
+- Switch the top dropdown to **All submitted pages** to inspect *only* the canonical URLs currently inside `sitemap.xml`.
+- Check the **Last update** timestamp in the top right corner—freshly pushed batches often take several days to appear in that chart.
+- Fix only real blockers on submitted canonical pages (`noindex`, accidental `404`, duplicate canonical, or zero inbound links); leave deliberate historical `410`s and `301`s alone.
 
 ---
 

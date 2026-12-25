@@ -59,7 +59,6 @@ If you stay on Next.js, keep SEO content inside Server Components so you never h
 
 No. Googlebot evaluates rendered HTML, Core Web Vitals, crawlability, and content quality—not framework brand names. A bloated Astro site with huge uncompressed images and five analytics tags will load slower than a clean static Next.js build.
 
----
 
 ---
 
@@ -74,25 +73,18 @@ No. Googlebot evaluates rendered HTML, Core Web Vitals, crawlability, and conten
 
 Pick **Astro** if your corporate site is 95% editorial pages, docs, and landing pages with tiny interactive islands. Pick **Next.js** if you plan to ship embedded calculators, authenticated SaaS dashboards, or dynamic multi-feature flows inside the same codebase and team skill set.\
 
----
 
 ---
 
-## Real-World Decision & Execution Plan for Next.js vs Astro for a Corporate Website
+## Concrete Hybrid Signals That Push You to Next.js Over Astro
 
-When B2B founders and marketing teams evaluate **next.js vs astro corporate website**, the biggest risk is making a rushed decision based on surface polish or sales decks instead of concrete operational fit. Walk through this four-step framework before committing budget:
+Choose **Astro** cleanly for pure editorial/brochure sites—don't overcomplicate a 20-page company website. Move to **Next.js** the moment two or more of these become true:
 
-1. **Audit what is actually holding growth back today:** Separate platform limitations (speed, editing friction, plugin maintenance, ownership gaps) from messaging or traffic problems so you solve the real bottleneck first.
-2. **Map total cost of ownership—not just month one:** Compare upfront build cost, ongoing hosting/licensing fees, engineering time spent fixing plugins or templates, and the cost of switching later if you outgrow the tool.
-3. **Demand verifiable ownership and clean handoff terms:** Keep your domain, DNS, code repository, CMS data, and analytics accounts under company-owned credentials from day one.
-4. **Verify results with a crisp post-launch baseline:** Track real business metrics—qualified `/free-audit` or contact submissions, organic clicks in Search Console, and mobile Core Web Vitals—rather than vanity traffic totals.
+- You ship an authenticated SaaS app or customer portal alongside the marketing site and want shared auth/UI components.
+- Your team already maintains React/Next.js apps internally and wants one hiring profile and CI pipeline.
+- You rely on dynamic server routes, API webhooks, or live interactive diagnostic tools right on the same domain.
 
-### Mistakes That Create Expensive Rework
-
-- Switching platforms or agencies without exporting a complete URL inventory and `301` redirect map first.
-- Leaving pricing, product scope, or key comparison details vague or buried inside downloadable PDFs.
-- Signing long lock-in retainers without clear 30-day exit clauses and repository handover deliverables.
-- Measuring success by design previews instead of real production speed, crawl health, and lead flow.
+Both stacks deliver excellent Core Web Vitals when built cleanly—pick the one that minimizes long-term maintenance for *your* team.
 
 ---
 

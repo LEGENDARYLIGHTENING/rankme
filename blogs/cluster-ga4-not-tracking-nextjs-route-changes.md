@@ -41,7 +41,6 @@ Check [Google Analytics 4 SPA measurement docs](https://support.google.com/analy
 
 If you want explicit control over query parameters, route titles, or custom conversion events, create a tiny client component reading `usePathname()` and `useSearchParams()` (wrapped in `<Suspense>`), firing `window.gtag('config', ID, { page_path })`—and disable duplicate automatic history tracking in GA4 Admin.
 
----
 
 ---
 
@@ -75,25 +74,18 @@ export function RoutePageviewTracker() {
 - **Check CSP headers:** Ensure `https://*.google-analytics.com`, `https://*.analytics.google.com`, and `https://www.googletagmanager.com` are allowed in `connect-src`.
 - **Keep conversion events explicit:** Fire custom events like `audit_form_submit` directly in the form's success callback rather than relying purely on fragile URL rules.
 
----
 
 ---
 
-## Real-World Rollout Plan for Fix GA4 Missing Route Changes in Next.js
+## Debugging Double-Counted vs Missing Next.js Pageviews
 
-Solving **ga4 next.js route changes** reliably means testing the exact production path your visitors and search crawlers actually hit—not just running a single Lighthouse check on localhost. Use this sequence to ship a durable fix:
+When testing GA4 on Next.js App Router, always open **Admin → Data display → DebugView** alongside your local/staging browser with the GA Debugger extension enabled:
 
-1. **Measure the baseline under mobile conditions:** Capture real production timing (`curl` TTFB, Chrome DevTools Performance trace, and PageSpeed Insights mobile report) before changing code so you know exactly what improved.
-2. **Fix the heaviest bottleneck first:** Remove blocking third-party tags, oversized `'use client'` wrappers, uncached dynamic fetches, or broken cache headers before spending time on tiny micro-optimizations.
-3. **Verify zero functional regressions:** Test every form submission, navigation menu, analytics ping, and metadata tag on both desktop and mobile immediately after deploying to production.
-4. **Add a lightweight pre-deploy check:** Keep automated verification on headers, redirects, canonical tags, and bundle size so a future library update or marketing pixel cannot silently reintroduce the same issue.
+- **Click 3 internal `<Link>` elements** without doing a hard browser refresh.
+- **Count `page_view` events fired per click:** If `0` fire, enable Enhanced Measurement's history-change listener (or mount a `usePathname()` tracker). If `2` fire, you turned *both* on—disable one immediately.
+- **Check `page_location` and `page_title`:** Verify each soft transition reports the *new* route's URL and title rather than repeating the landing page's title.
 
-### Mistakes That Undo This Fix
-
-- Testing only on a fast laptop with warm browser cache and Wi-Fi instead of throttled mobile.
-- Adding a new chat widget, heatmap, or ad pixel through GTM right after trimming bundle size without checking its blocking cost.
-- Caching dynamic user-specific routes publicly or forgetting to revalidate updated sitemap/metadata outputs after publishing.
-- Fixing symptoms in the browser UI while leaving broken server headers or `404`/`500` edge responses in place.
+Also inspect **Admin → Events → Custom events** once a quarter to confirm no blank-condition custom rule (like `page_location contains ""`) is inflating conversions or engagement rate on every page view.
 
 ---
 

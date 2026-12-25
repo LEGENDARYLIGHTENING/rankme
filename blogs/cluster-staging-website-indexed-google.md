@@ -44,7 +44,6 @@ Check [Google Search Central's guide on blocking indexing](https://developers.go
 
 If you are getting ready to launch a new build from staging to production, walk through my [Next.js domain migration checklist](/blog/nextjs-domain-migration-checklist) so staging headers never leak live.
 
----
 
 ---
 
@@ -62,25 +61,18 @@ When a staging or dev subdomain slips into Google's index, it competes directly 
 
 Do **not** block staging *only* with `robots.txt` `Disallow: /` after it is already indexed—if Googlebot cannot crawl the page, it cannot see the `noindex` header needed to drop those URLs cleanly. Add password protection or remove the `Disallow` long enough for `noindex` to take effect, then lock the environment down permanently.
 
----
 
 ---
 
-## Real-World Rollout Plan for Stop Staging Sites From Appearing in Google
+## Automating Staging Protection in Vercel & Cloudflare
 
-When teams fix **staging website indexed google**, the gap between "theory" and actual search recovery usually comes down to sequence and verification. Follow this four-step rollout so changes stick cleanly without introducing new indexing regressions:
+Instead of relying on someone remembering to add `noindex` tags on every preview branch, enforce staging protection once at the platform layer:
 
-1. **Snapshot the current baseline before editing:** Export the affected URLs from Google Search Console (clicks, impressions, average position, and current indexing status) and save the raw `curl -sI` headers for each template type.
-2. **Fix the root template or configuration once:** Avoid patching individual pages by hand when a shared layout, header rule, `robots.txt` generator, schema helper, or CDN firewall rule controls the entire URL pattern.
-3. **Validate on staging and immediately post-deploy:** Confirm `HTTP/2 200`, self-referencing `<link rel="canonical">`, clean `<title>` and meta description, and zero unexpected `noindex` headers across every changed route.
-4. **Track crawler pickup over the following weeks:** Re-inspect your highest-value commercial pages once in Search Console, then monitor **Indexing → Pages**, crawl stats, and query impressions weekly to confirm the fix resolved cleanly.
+- **Vercel:** Enable **Deployment Protection (Standard Protection / Password)** on Preview environments so every `*.vercel.app` preview requires auth automatically.
+- **Custom staging domain (`staging.yourdomain.com`):** Send `X-Robots-Tag: noindex, nofollow` at the edge *plus* HTTP Basic Auth / Cloudflare Access.
+- **Keep `robots.txt` clean on production:** Tie `Disallow: /` strictly to non-production environment checks so production always stays open to crawlers.
 
-### Mistakes That Undo This Fix
-
-- Shipping a fix inside client-side JavaScript (`useEffect`) instead of server-rendered HTML or edge headers.
-- Leaving old `301` chains, staging URLs, or `noindex` pages inside `sitemap.xml` after cleanup.
-- Changing URL slugs during an indexing fix without adding matching single-hop `301` redirects.
-- Checking only your local machine instead of verifying the live production domain with `curl` and an incognito browser.
+Layering auth + `X-Robots-Tag` ensures staging previews never accidentally cannibalize your main domain in Google or AI search.
 
 ---
 

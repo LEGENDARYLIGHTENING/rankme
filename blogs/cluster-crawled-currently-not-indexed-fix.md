@@ -51,7 +51,6 @@ Clicking **Request Indexing** on 50 weak pages will not override Google's qualit
 
 If your problem is instead pages Google has **not crawled yet**, read [how to fix Discovered - currently not indexed](/blog/discovered-currently-not-indexed-fix).
 
----
 
 ---
 
@@ -68,25 +67,17 @@ When Google already crawled a page successfully—valid `200 OK`, clean canonica
 
 Export affected URLs from Search Console, separate **commercial money pages** from low-value utility URLs, and upgrade/consolidate your top commercial pages first before requesting re-indexing.\
 
----
 
 ---
 
-## Real-World Rollout Plan for Fix Crawled Currently Not Indexed Pages
+## Diagnosing Page-Level Quality Signals Inside Search Console
 
-When teams fix **crawled currently not indexed fix**, the gap between "theory" and actual search recovery usually comes down to sequence and verification. Follow this four-step rollout so changes stick cleanly without introducing new indexing regressions:
+Take five URLs stuck in **Crawled – currently not indexed** and inspect each one inside GSC URL Inspection → *View crawled page*. Check these four details side by side:
 
-1. **Snapshot the current baseline before editing:** Export the affected URLs from Google Search Console (clicks, impressions, average position, and current indexing status) and save the raw `curl -sI` headers for each template type.
-2. **Fix the root template or configuration once:** Avoid patching individual pages by hand when a shared layout, header rule, `robots.txt` generator, schema helper, or CDN firewall rule controls the entire URL pattern.
-3. **Validate on staging and immediately post-deploy:** Confirm `HTTP/2 200`, self-referencing `<link rel="canonical">`, clean `<title>` and meta description, and zero unexpected `noindex` headers across every changed route.
-4. **Track crawler pickup over the following weeks:** Re-inspect your highest-value commercial pages once in Search Console, then monitor **Indexing → Pages**, crawl stats, and query impressions weekly to confirm the fix resolved cleanly.
-
-### Mistakes That Undo This Fix
-
-- Shipping a fix inside client-side JavaScript (`useEffect`) instead of server-rendered HTML or edge headers.
-- Leaving old `301` chains, staging URLs, or `noindex` pages inside `sitemap.xml` after cleanup.
-- Changing URL slugs during an indexing fix without adding matching single-hop `301` redirects.
-- Checking only your local machine instead of verifying the live production domain with `curl` and an incognito browser.
+- **Word overlap with another indexed post:** Two 500-word posts answering the same question frequently split signals so Google keeps only one and sidelines the other. Consolidate them into one stronger survivor with a `301` redirect.
+- **Inbound internal links:** Click *Internal links* in GSC Links report. Pages buried 4 clicks deep with zero contextual body links look low-priority compared to hub-linked guides.
+- **Rendered HTML snippet:** Verify Googlebot saw the actual article body, headings, and FAQ answers—not a blank skeleton or cookie wall.
+- **Distinct commercial or technical utility:** Add something concrete a reader cannot get from a 2-paragraph summary (a working code block, decision matrix, or real verification command).
 
 ---
 

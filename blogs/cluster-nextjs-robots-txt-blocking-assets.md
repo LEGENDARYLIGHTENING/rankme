@@ -52,7 +52,6 @@ Check [Google Search Central's `robots.txt` specification](https://developers.go
 3. Look for any `/_next/static/` asset listed as **`Blocked by robots.txt`**.
 4. Remove the blocking rule, redeploy, and re-run **Test Live URL** to confirm the rendered screenshot looks intact.
 
----
 
 ---
 
@@ -87,31 +86,28 @@ export default function robots() {
 
 After editing `app/robots.js`, deploy to production, fetch `/robots.txt` directly in an incognito tab (checking that no preview-domain `Disallow: /` leaked via environment variables), and re-run Live Test in Search Console on one money page and one blog post. If you recently fixed blocked assets on a staging branch, clear CDN cache so Googlebot immediately receives the updated rules.
 
----
 
 ---
 
-## Real-World Rollout Plan for Fix robots.txt Blocking /_next/static/ Assets
+## Double-Checking Preview vs Production `robots.txt`
 
-When teams fix **robots.txt blocking next.js static**, the gap between "theory" and actual search recovery usually comes down to sequence and verification. Follow this four-step rollout so changes stick cleanly without introducing new indexing regressions:
+One quiet disaster happens when developers hardcode `Disallow: /` in `robots.txt` during staging and accidentally merge it to `main`—deindexing the entire site overnight. Tie your rules explicitly to the deployment environment:
 
-1. **Snapshot the current baseline before editing:** Export the affected URLs from Google Search Console (clicks, impressions, average position, and current indexing status) and save the raw `curl -sI` headers for each template type.
-2. **Fix the root template or configuration once:** Avoid patching individual pages by hand when a shared layout, header rule, `robots.txt` generator, schema helper, or CDN firewall rule controls the entire URL pattern.
-3. **Validate on staging and immediately post-deploy:** Confirm `HTTP/2 200`, self-referencing `<link rel="canonical">`, clean `<title>` and meta description, and zero unexpected `noindex` headers across every changed route.
-4. **Track crawler pickup over the following weeks:** Re-inspect your highest-value commercial pages once in Search Console, then monitor **Indexing → Pages**, crawl stats, and query impressions weekly to confirm the fix resolved cleanly.
+```js
+// app/robots.js
+export default function robots() {
+  const isProd = process.env.VERCEL_ENV === 'production' || process.env.NODE_ENV === 'production';
+  if (!isProd) {
+    return { rules: [{ userAgent: '*', disallow: '/' }] };
+  }
+  return {
+    rules: [{ userAgent: '*', allow: ['/', '/_next/static/', '/_next/image'], disallow: ['/api/'] }],
+    sitemap: 'https://yourdomain.com/sitemap.xml',
+  };
+}
+```
 
-### Mistakes That Undo This Fix
-
-- Shipping a fix inside client-side JavaScript (`useEffect`) instead of server-rendered HTML or edge headers.
-- Leaving old `301` chains, staging URLs, or `noindex` pages inside `sitemap.xml` after cleanup.
-- Changing URL slugs during an indexing fix without adding matching single-hop `301` redirects.
-- Checking only your local machine instead of verifying the live production domain with `curl` and an incognito browser.
-### Deeper Diagnostic Checklist for Fix robots.txt Blocking /_next/static/ Assets
-
-- **Verify raw server HTML first:** Run `curl -sL "https://yourdomain.com/target-url" | head -n 120` and check that your main heading, body copy, canonical tag, and structured data appear without needing client-side JavaScript.
-- **Inspect server and CDN logs:** Filter responses by `Googlebot`, `Bingbot`, `OAI-SearchBot`, `GPTBot`, and `PerplexityBot` to spot `403`, `429`, or `5xx` responses that never show up in browser testing.
-- **Cross-check GSC against Bing:** Confirm the URL resolves cleanly with `200 OK` in both Search Console URL Inspection and Bing Webmaster Tools so Google and ChatGPT Search can retrieve the same canonical page.
-- **Eliminate competing duplicates:** Search your own domain with `site:yourdomain.com robots.txt blocking next.js static` to verify only one intended page targets this topic.
+Add one line to your post-deploy sanity check: `curl -s https://yourdomain.com/robots.txt` to confirm production *never* ships `Disallow: /`.
 
 ---
 

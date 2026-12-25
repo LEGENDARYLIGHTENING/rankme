@@ -50,7 +50,6 @@ Move to **custom Next.js** when your SaaS crosses from fast experiments into dur
 
 Check [Google Search Central's guide to A/B testing safely](https://developers.google.com/search/docs/specialty/ecommerce/avoiding-cloaking) so landing-page tests never trigger duplicate canonical or cloaking issues.
 
----
 
 ---
 
@@ -68,25 +67,18 @@ Check [Google Search Central's guide to A/B testing safely](https://developers.g
 - Choose **Framer** when a small SaaS team wants to launch and iterate sharp marketing pages quickly without maintaining plugins or hiring full-time frontend help.
 - Choose **WordPress** (or better, **Next.js + clean headless CMS**) when content volume, custom integrations, multi-region routing, or strict code ownership become core growth drivers.
 
----
 
 ---
 
-## Real-World Rollout Plan for Framer vs WordPress for SaaS Marketing Teams
+## When SaaS Teams Actually Need to Switch Platforms
 
-Solving **framer vs wordpress saas marketing** reliably means testing the exact production path your visitors and search crawlers actually hit—not just running a single Lighthouse check on localhost. Use this sequence to ship a durable fix:
+Switching CMS platforms costs engineering and QA time, so only migrate when the current tool actively blocks revenue or velocity:
 
-1. **Measure the baseline under mobile conditions:** Capture real production timing (`curl` TTFB, Chrome DevTools Performance trace, and PageSpeed Insights mobile report) before changing code so you know exactly what improved.
-2. **Fix the heaviest bottleneck first:** Remove blocking third-party tags, oversized `'use client'` wrappers, uncached dynamic fetches, or broken cache headers before spending time on tiny micro-optimizations.
-3. **Verify zero functional regressions:** Test every form submission, navigation menu, analytics ping, and metadata tag on both desktop and mobile immediately after deploying to production.
-4. **Add a lightweight pre-deploy check:** Keep automated verification on headers, redirects, canonical tags, and bundle size so a future library update or marketing pixel cannot silently reintroduce the same issue.
+- **Stay on Framer** if your marketing site stays under ~50 pages, editors love tweaking layouts visually, and organic content velocity is light.
+- **Stay on WordPress** if you have hundreds of indexed blog posts, a clean lightweight block theme (zero bloated page builders), and disciplined plugin hygiene.
+- **Move to Next.js** when you want unified code hosting alongside your SaaS app, custom interactive tools/calculators, full Git-based SEO guardrails (`seo-check`), and zero third-party plugin patching.
 
-### Mistakes That Undo This Fix
-
-- Testing only on a fast laptop with warm browser cache and Wi-Fi instead of throttled mobile.
-- Adding a new chat widget, heatmap, or ad pixel through GTM right after trimming bundle size without checking its blocking cost.
-- Caching dynamic user-specific routes publicly or forgetting to revalidate updated sitemap/metadata outputs after publishing.
-- Fixing symptoms in the browser UI while leaving broken server headers or `404`/`500` edge responses in place.
+Whichever move you make, validate staging HTML, canonical tags, redirect parity, and mobile performance before switching DNS.
 
 ---
 

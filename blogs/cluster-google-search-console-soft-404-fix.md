@@ -42,7 +42,6 @@ Export the Soft 404 list from GSC and group URLs by **template pattern** (e.g., 
 3. **If the page *should* exist:** Ensure main copy, specs, and internal links render directly in server-side HTML with zero "0 results" placeholders.
 4. **Hit "Validate Fix" once the template is patched:** Fixing one shared template often resolves hundreds of Soft 404 rows in a single deploy.
 
----
 
 ---
 
@@ -59,25 +58,21 @@ A soft 404 happens when a URL returns **HTTP `200 OK`**, yet Google looks at the
 
 Export your Soft 404 list from Search Console, group URLs by template pattern, and fix the underlying route logic once—never whack-a-mole individual URLs by hand.\
 
----
 
 ---
 
-## Real-World Rollout Plan for Diagnose Hundreds of Soft 404 Errors in GSC
+## Quick `curl` Audit for Suspected Soft 404 Templates
 
-When teams fix **google search console soft 404 fix**, the gap between "theory" and actual search recovery usually comes down to sequence and verification. Follow this four-step rollout so changes stick cleanly without introducing new indexing regressions:
+Before editing code, test a handful of flagged URLs directly from your terminal to see the *real* HTTP status code and initial HTML size:
 
-1. **Snapshot the current baseline before editing:** Export the affected URLs from Google Search Console (clicks, impressions, average position, and current indexing status) and save the raw `curl -sI` headers for each template type.
-2. **Fix the root template or configuration once:** Avoid patching individual pages by hand when a shared layout, header rule, `robots.txt` generator, schema helper, or CDN firewall rule controls the entire URL pattern.
-3. **Validate on staging and immediately post-deploy:** Confirm `HTTP/2 200`, self-referencing `<link rel="canonical">`, clean `<title>` and meta description, and zero unexpected `noindex` headers across every changed route.
-4. **Track crawler pickup over the following weeks:** Re-inspect your highest-value commercial pages once in Search Console, then monitor **Indexing → Pages**, crawl stats, and query impressions weekly to confirm the fix resolved cleanly.
+```bash
+for u in "https://yourdomain.com/flagged-1" "https://yourdomain.com/flagged-2"; do
+  curl -s -o /tmp/page.html -w "%{http_code} bytes=%{size_download} %{url_effective}
+" "$u"
+done
+```
 
-### Mistakes That Undo This Fix
-
-- Shipping a fix inside client-side JavaScript (`useEffect`) instead of server-rendered HTML or edge headers.
-- Leaving old `301` chains, staging URLs, or `noindex` pages inside `sitemap.xml` after cleanup.
-- Changing URL slugs during an indexing fix without adding matching single-hop `301` redirects.
-- Checking only your local machine instead of verifying the live production domain with `curl` and an incognito browser.
+Any supposedly "missing" page returning `200` with tiny byte counts—or displaying "Not found" text inside a React shell—is a textbook soft 404. Fix the server route to call `notFound()` (`404`) or return `410 Gone` for intentionally retired URLs, then re-test the exact same `curl` loop on production before requesting validation in Search Console.
 
 ---
 

@@ -40,7 +40,6 @@ Check [web.dev's guide to third-party JavaScript](https://web.dev/articles/optim
 
 If you also run live support widgets, check [removing chat widgets that slow down your site](/blog/chat-widget-website-performance) and [fixing mobile INP lag](/blog/nextjs-inp-performance-fix).
 
----
 
 ---
 
@@ -61,25 +60,18 @@ Third-party marketing pixels loaded through Google Tag Manager often become the 
 2. Remove every paused or legacy tag inside GTM and publish a clean version with clear release notes.
 3. Re-test mobile PageSpeed Insights (TBT/INP/LCP) and verify key conversion events still fire in GA4 DebugView / Meta Events Manager.
 
----
 
 ---
 
-## Real-World Rollout Plan for Reduce GTM Scripts Without Losing Attribution
+## When to Drop GTM Entirely on Lean Next.js Sites
 
-Solving **gtm scripts page speed** reliably means testing the exact production path your visitors and search crawlers actually hit—not just running a single Lighthouse check on localhost. Use this sequence to ship a durable fix:
+If your B2B site only runs GA4 plus one conversion event (`audit_form_submit` / `contact_form_submit`), loading the full Google Tag Manager container adds an extra network request, parsing cost, and another place where accidental misconfigurations happen.
 
-1. **Measure the baseline under mobile conditions:** Capture real production timing (`curl` TTFB, Chrome DevTools Performance trace, and PageSpeed Insights mobile report) before changing code so you know exactly what improved.
-2. **Fix the heaviest bottleneck first:** Remove blocking third-party tags, oversized `'use client'` wrappers, uncached dynamic fetches, or broken cache headers before spending time on tiny micro-optimizations.
-3. **Verify zero functional regressions:** Test every form submission, navigation menu, analytics ping, and metadata tag on both desktop and mobile immediately after deploying to production.
-4. **Add a lightweight pre-deploy check:** Keep automated verification on headers, redirects, canonical tags, and bundle size so a future library update or marketing pixel cannot silently reintroduce the same issue.
+- Load GA4 directly via `next/script` with `strategy="afterInteractive"` (zero GTM wrapper overhead).
+- Fire conversion events explicitly inside your React form success callbacks via `window.gtag('event', ...)`.
+- Reserve GTM strictly for teams managing multiple active paid-media pixels across marketing managers who ship changes weekly without developer deploys.
 
-### Mistakes That Undo This Fix
-
-- Testing only on a fast laptop with warm browser cache and Wi-Fi instead of throttled mobile.
-- Adding a new chat widget, heatmap, or ad pixel through GTM right after trimming bundle size without checking its blocking cost.
-- Caching dynamic user-specific routes publicly or forgetting to revalidate updated sitemap/metadata outputs after publishing.
-- Fixing symptoms in the browser UI while leaving broken server headers or `404`/`500` edge responses in place.
+Trimming unused tag wrappers often cuts mobile JavaScript execution cleanly while making event tracking *far* easier to version-control in Git.
 
 ---
 

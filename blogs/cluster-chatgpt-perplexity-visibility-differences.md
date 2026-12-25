@@ -55,7 +55,6 @@ No—do not write four separate versions of the same page. Build **one clean fou
 
 Pair this multi-engine baseline with [tracking AI search citation volatility](/blog/monitoring-ai-search-mentions-b2b-brand) so you measure steady progress instead of chasing daily fluctuations.
 
----
 
 ---
 
@@ -71,25 +70,19 @@ Because ChatGPT, Perplexity, and Google AI Overviews retrieve from different ble
 
 Keep a simple spreadsheet of **10 unbranded buyer prompts** (the exact questions prospects ask before hiring or buying). Re-run them quarterly across all three engines, log which competitor URLs get cited, and build sharper, fact-backed pages targeting those exact gaps.\
 
----
 
 ---
 
-## Real-World Rollout Plan for Why ChatGPT & Perplexity Pick Different Brands
+## Building a Repeatable Multi-Engine Citation Tracker
 
-When teams fix **chatgpt perplexity visibility differences**, the gap between "theory" and actual search recovery usually comes down to sequence and verification. Follow this four-step rollout so changes stick cleanly without introducing new indexing regressions:
+Rather than guessing why ChatGPT names your brand while Perplexity ignores it, log 10 unbranded commercial prompts once a month in a plain 4-column sheet:
 
-1. **Snapshot the current baseline before editing:** Export the affected URLs from Google Search Console (clicks, impressions, average position, and current indexing status) and save the raw `curl -sI` headers for each template type.
-2. **Fix the root template or configuration once:** Avoid patching individual pages by hand when a shared layout, header rule, `robots.txt` generator, schema helper, or CDN firewall rule controls the entire URL pattern.
-3. **Validate on staging and immediately post-deploy:** Confirm `HTTP/2 200`, self-referencing `<link rel="canonical">`, clean `<title>` and meta description, and zero unexpected `noindex` headers across every changed route.
-4. **Track crawler pickup over the following weeks:** Re-inspect your highest-value commercial pages once in Search Console, then monitor **Indexing → Pages**, crawl stats, and query impressions weekly to confirm the fix resolved cleanly.
+- **Exact prompt:** The real question a buyer asks before hiring (e.g., *"best agency to migrate Webflow to Next.js without losing SEO"*).
+- **Engine tested:** Run separately in ChatGPT Search, Perplexity, and Google AI Overviews inside clean sessions.
+- **Cited URLs & brands:** Record which competitor page actually got linked—often a comparison table, pricing page, or help doc rather than a homepage.
+- **Actionable gap:** Note whether the missing factor is crawl access (`OAI-SearchBot` / `PerplexityBot` blocks), missing plain-text facts, or absent third-party mentions.
 
-### Mistakes That Undo This Fix
-
-- Shipping a fix inside client-side JavaScript (`useEffect`) instead of server-rendered HTML or edge headers.
-- Leaving old `301` chains, staging URLs, or `noindex` pages inside `sitemap.xml` after cleanup.
-- Changing URL slugs during an indexing fix without adding matching single-hop `301` redirects.
-- Checking only your local machine instead of verifying the live production domain with `curl` and an incognito browser.
+Re-test the same 10 prompts 4 to 6 weeks after publishing updates so you measure real citation movement instead of chasing single-day volatility.
 
 ---
 

@@ -50,7 +50,6 @@ Check [Google's crawl budget management guide](https://developers.google.com/sea
 3. **Check GSC → Settings → Crawl stats:** Look at average response time and HTTP status breakdown (`404`/`301`/`5xx`). High error rates slow discovery across the whole site.
 4. **Publish in clean, steady batches:** Roll out 5 to 15 strong pages at a time instead of dumping 1,000 auto-generated pages overnight.
 
----
 
 ---
 
@@ -67,25 +66,17 @@ Unlike *Crawled – not indexed*, this status means Google knows the URL exists 
 
 Tightening your sitemap and eliminating crawl traps (`410`/redirects/staging) directly focuses Googlebot on your most important revenue pages.\
 
----
 
 ---
 
-## Real-World Rollout Plan for Fix Discovered Currently Not Indexed at Scale
+## Prioritizing Crawl Queue With Clean Internal Hub Links
 
-When teams fix **discovered currently not indexed fix**, the gap between "theory" and actual search recovery usually comes down to sequence and verification. Follow this four-step rollout so changes stick cleanly without introducing new indexing regressions:
+When hundreds of valid URLs sit in **Discovered – currently not indexed**, submitting them one-by-one rarely fixes the root pattern. Instead, create short, natural crawl paths from pages Googlebot *already* visits frequently:
 
-1. **Snapshot the current baseline before editing:** Export the affected URLs from Google Search Console (clicks, impressions, average position, and current indexing status) and save the raw `curl -sI` headers for each template type.
-2. **Fix the root template or configuration once:** Avoid patching individual pages by hand when a shared layout, header rule, `robots.txt` generator, schema helper, or CDN firewall rule controls the entire URL pattern.
-3. **Validate on staging and immediately post-deploy:** Confirm `HTTP/2 200`, self-referencing `<link rel="canonical">`, clean `<title>` and meta description, and zero unexpected `noindex` headers across every changed route.
-4. **Track crawler pickup over the following weeks:** Re-inspect your highest-value commercial pages once in Search Console, then monitor **Indexing → Pages**, crawl stats, and query impressions weekly to confirm the fix resolved cleanly.
-
-### Mistakes That Undo This Fix
-
-- Shipping a fix inside client-side JavaScript (`useEffect`) instead of server-rendered HTML or edge headers.
-- Leaving old `301` chains, staging URLs, or `noindex` pages inside `sitemap.xml` after cleanup.
-- Changing URL slugs during an indexing fix without adding matching single-hop `301` redirects.
-- Checking only your local machine instead of verifying the live production domain with `curl` and an incognito browser.
+1. **Homepage → Category/Service Hubs → Priority Articles:** Every high-intent post should be reachable within 2 to 3 clicks from `/` without requiring pagination digging.
+2. **Remove dead weight from `sitemap.xml`:** Pruned `noindex` posts, `301` redirect sources, and retired `410` slugs dilute focus inside the submitted XML file.
+3. **Eliminate duplicate URL permutations:** Standardize trailing slashes and `www` vs non-`www` hosts so Googlebot never wastes fetch slots crawling duplicate variations.
+4. **Spot-submit only your top 10 revenue pages:** Use GSC URL Inspection manually for your most commercially valuable URLs and let clean internal linking pull the rest through naturally.
 
 ---
 

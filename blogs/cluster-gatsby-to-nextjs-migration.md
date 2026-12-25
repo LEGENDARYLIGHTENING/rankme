@@ -40,7 +40,6 @@ Check [Next.js App Router `generateStaticParams` docs](https://nextjs.org/docs/a
 3. **Restore metadata, canonicals, and schema:** Verify `<title>`, meta descriptions, Open Graph tags, and JSON-LD appear in raw HTML (`curl -s`).
 4. **Verify before switching DNS:** Run my [Next.js domain migration checklist](/blog/nextjs-domain-migration-checklist) and confirm `200 OK` parity across every route.
 
----
 
 ---
 
@@ -64,25 +63,18 @@ Check [Next.js App Router `generateStaticParams` docs](https://nextjs.org/docs/a
 
 Teams leaving Gatsby usually notice faster CI builds and fewer brittle plugin upgrades right away once GraphQL sourcing and stale third-party plugins are removed.
 
----
 
 ---
 
-## Real-World Decision & Execution Plan for Move a Legacy Gatsby Site to Next.js
+## Handling Legacy Gatsby Image & Markdown Plugins Cleanly
 
-When B2B founders and marketing teams evaluate **gatsby to next.js migration**, the biggest risk is making a rushed decision based on surface polish or sales decks instead of concrete operational fit. Walk through this four-step framework before committing budget:
+The biggest time sink in a Gatsby-to-Next.js rewrite is trying to reproduce old `gatsby-remark-*` plugins one-for-one. Replace the whole chain with a lean, explicit pipeline:
 
-1. **Audit what is actually holding growth back today:** Separate platform limitations (speed, editing friction, plugin maintenance, ownership gaps) from messaging or traffic problems so you solve the real bottleneck first.
-2. **Map total cost of ownership—not just month one:** Compare upfront build cost, ongoing hosting/licensing fees, engineering time spent fixing plugins or templates, and the cost of switching later if you outgrow the tool.
-3. **Demand verifiable ownership and clean handoff terms:** Keep your domain, DNS, code repository, CMS data, and analytics accounts under company-owned credentials from day one.
-4. **Verify results with a crisp post-launch baseline:** Track real business metrics—qualified `/free-audit` or contact submissions, organic clicks in Search Console, and mobile Core Web Vitals—rather than vanity traffic totals.
+- **Frontmatter & Markdown:** Parse directly with `gray-matter` + `react-markdown` (or MDX) at build time—zero GraphQL schema rebuilds whenever you add a new field like `Image Alt` or `DateModified`.
+- **Images:** Move `src/images/` assets straight into `public/blog-images/` as sized WebP files and render standard `width`/`height` attributes so CLS stays at zero.
+- **Redirects:** Port `createRedirect` calls into both `src/data/legacyRedirects.json` and `vercel.json` with single-hop `301` status codes.
 
-### Mistakes That Create Expensive Rework
-
-- Switching platforms or agencies without exporting a complete URL inventory and `301` redirect map first.
-- Leaving pricing, product scope, or key comparison details vague or buried inside downloadable PDFs.
-- Signing long lock-in retainers without clear 30-day exit clauses and repository handover deliverables.
-- Measuring success by design previews instead of real production speed, crawl health, and lead flow.
+Keep an automated prebuild check that fails if any slug loses its redirect, canonical tag, or hero image during future content edits.
 
 ---
 

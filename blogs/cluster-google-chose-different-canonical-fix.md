@@ -48,7 +48,6 @@ Work through these four fast checks:
 3. Check whether trailing slashes match across sitemap, canonicals, and internal links—see [trailing slash migration fixes](/blog/trailing-slash-wordpress-migration-seo).
 4. Compare body copy across flagged pages; if two blog posts cover the exact same topic with minor word swaps, consolidate them with a single-hop `301` instead of fighting Google.
 
----
 
 ---
 
@@ -65,25 +64,18 @@ When Google overrides your declared canonical tag, it is telling you another URL
 
 After aligning redirects, canonicals, sitemap URLs, and internal links to one single URL format, re-inspect the page in Search Console to confirm the live test matches your intended canonical.
 
----
 
 ---
 
-## Real-World Rollout Plan for Fix Google Choosing the Wrong Canonical URL
+## Using URL Inspection to Pinpoint the Exact Override Signal
 
-When teams fix **google chose different canonical fix**, the gap between "theory" and actual search recovery usually comes down to sequence and verification. Follow this four-step rollout so changes stick cleanly without introducing new indexing regressions:
+Open **GSC → URL Inspection** on the affected URL and compare two lines side by side: **User-declared canonical** vs **Google-selected canonical**.
 
-1. **Snapshot the current baseline before editing:** Export the affected URLs from Google Search Console (clicks, impressions, average position, and current indexing status) and save the raw `curl -sI` headers for each template type.
-2. **Fix the root template or configuration once:** Avoid patching individual pages by hand when a shared layout, header rule, `robots.txt` generator, schema helper, or CDN firewall rule controls the entire URL pattern.
-3. **Validate on staging and immediately post-deploy:** Confirm `HTTP/2 200`, self-referencing `<link rel="canonical">`, clean `<title>` and meta description, and zero unexpected `noindex` headers across every changed route.
-4. **Track crawler pickup over the following weeks:** Re-inspect your highest-value commercial pages once in Search Console, then monitor **Indexing → Pages**, crawl stats, and query impressions weekly to confirm the fix resolved cleanly.
+- **If Google picked `http://` or `www.`:** Your host-level redirect rule isn't forcing one canonical protocol/subdomain cleanly.
+- **If Google picked a *different* blog post or homepage:** Your two pages look too similar (overlapping title, H1, or body prose), or your internal links overwhelmingly point to the other URL.
+- **If Google-selected canonical is blank (`N/A`):** The page is newly discovered or not yet evaluated in the live index—verify `200 OK`, internal links, and wait for the next crawl.
 
-### Mistakes That Undo This Fix
-
-- Shipping a fix inside client-side JavaScript (`useEffect`) instead of server-rendered HTML or edge headers.
-- Leaving old `301` chains, staging URLs, or `noindex` pages inside `sitemap.xml` after cleanup.
-- Changing URL slugs during an indexing fix without adding matching single-hop `301` redirects.
-- Checking only your local machine instead of verifying the live production domain with `curl` and an incognito browser.
+Whenever you adjust canonicals or merge duplicates, also verify the *old* URL is removed from `sitemap.xml` so Google doesn't receive conflicting instructions.
 
 ---
 

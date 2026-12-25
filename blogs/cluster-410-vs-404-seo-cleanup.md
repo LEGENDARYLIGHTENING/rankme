@@ -51,7 +51,6 @@ The goal is **not** forcing every legacy report row to zero overnight. The goal 
 
 If you purged a massive batch of pages and new posts feel stuck afterwards, also read [how to fix Discovered - currently not indexed](/blog/discovered-currently-not-indexed-fix) and [Crawled - currently not indexed](/blog/crawled-currently-not-indexed-fix).
 
----
 
 ---
 
@@ -67,25 +66,30 @@ If you purged a massive batch of pages and new posts feel stuck afterwards, also
 
 Do **not** bulk-redirect hundreds of deleted doorway or unrelated spam URLs to your homepage—Google treats mass irrelevant redirects to `/` as **soft 404s**. Use **`301`** strictly when a genuine 1-to-1 replacement exists, and use **`410 Gone`** cleanly for everything you truly retired. Remember that Search Console keeps historical 410 URLs visible inside *Not indexed → Not found* while Google drains them over time.\
 
----
 
 ---
 
-## Real-World Decision & Execution Plan for Should You Use 410 or 404 for Deleted URLs?
+## Returning True HTTP 410 in Next.js Middleware
 
-When B2B founders and marketing teams evaluate **410 vs 404 seo cleanup**, the biggest risk is making a rushed decision based on surface polish or sales decks instead of concrete operational fit. Walk through this four-step framework before committing budget:
+When retiring hundreds of old doorway slugs, returning a real `410 Gone` header lets Googlebot drop dead inventory faster than letting URLs bounce through redirects or render custom `200 OK` error pages:
 
-1. **Audit what is actually holding growth back today:** Separate platform limitations (speed, editing friction, plugin maintenance, ownership gaps) from messaging or traffic problems so you solve the real bottleneck first.
-2. **Map total cost of ownership—not just month one:** Compare upfront build cost, ongoing hosting/licensing fees, engineering time spent fixing plugins or templates, and the cost of switching later if you outgrow the tool.
-3. **Demand verifiable ownership and clean handoff terms:** Keep your domain, DNS, code repository, CMS data, and analytics accounts under company-owned credentials from day one.
-4. **Verify results with a crisp post-launch baseline:** Track real business metrics—qualified `/free-audit` or contact submissions, organic clicks in Search Console, and mobile Core Web Vitals—rather than vanity traffic totals.
+```js
+// middleware.js excerpt
+import { NextResponse } from 'next/server';
+import goneSlugs from './src/data/goneSlugs.json';
 
-### Mistakes That Create Expensive Rework
+const goneSet = new Set(goneSlugs);
 
-- Switching platforms or agencies without exporting a complete URL inventory and `301` redirect map first.
-- Leaving pricing, product scope, or key comparison details vague or buried inside downloadable PDFs.
-- Signing long lock-in retainers without clear 30-day exit clauses and repository handover deliverables.
-- Measuring success by design previews instead of real production speed, crawl health, and lead flow.
+export function middleware(request) {
+  const slug = request.nextUrl.pathname.replace(/^\/blog\//, '');
+  if (request.nextUrl.pathname.startsWith('/blog/') && goneSet.has(slug)) {
+    return new NextResponse('Gone', { status: 410, headers: { 'X-Robots-Tag': 'noindex' } });
+  }
+  return NextResponse.next();
+}
+```
+
+Spot-check three deleted slugs with `curl -sI` right after deploying to confirm `HTTP/2 410` (never `301` to homepage, never `200`). Leave retired URLs out of `sitemap.xml` and remove every internal body link pointing to them so crawl equity flows solely toward live canonical pages.
 
 ---
 

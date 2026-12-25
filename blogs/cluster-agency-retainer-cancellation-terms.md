@@ -39,7 +39,6 @@ For technical website rebuilds, migrations, Search Console cleanups, and initial
 
 Combine this contract review with [SEO agency senior-to-junior handoff checks](/blog/seo-agency-proposal-red-flags) and [proposal red flags to spot early](/blog/seo-agency-proposal-red-flags).
 
----
 
 ---
 
@@ -64,25 +63,17 @@ Before committing to a monthly web or SEO retainer, read the termination and own
 
 Clean ownership clauses protect both sides and keep transitions straightforward if business priorities change.
 
----
 
 ---
 
-## Real-World Decision & Execution Plan for Check Agency Retainer Exit Clauses First
+## Exact Handover Email Template When Exiting a Retainer
 
-When B2B founders and marketing teams evaluate **agency retainer cancellation terms**, the biggest risk is making a rushed decision based on surface polish or sales decks instead of concrete operational fit. Walk through this four-step framework before committing budget:
+When your notice window opens, send one calm, specific email listing every deliverable so nothing gets delayed past the final billing cycle:
 
-1. **Audit what is actually holding growth back today:** Separate platform limitations (speed, editing friction, plugin maintenance, ownership gaps) from messaging or traffic problems so you solve the real bottleneck first.
-2. **Map total cost of ownership—not just month one:** Compare upfront build cost, ongoing hosting/licensing fees, engineering time spent fixing plugins or templates, and the cost of switching later if you outgrow the tool.
-3. **Demand verifiable ownership and clean handoff terms:** Keep your domain, DNS, code repository, CMS data, and analytics accounts under company-owned credentials from day one.
-4. **Verify results with a crisp post-launch baseline:** Track real business metrics—qualified `/free-audit` or contact submissions, organic clicks in Search Console, and mobile Core Web Vitals—rather than vanity traffic totals.
+- **Subject:** Notice of cancellation & asset handover checklist — [Company Name]
+- **Requested within 7 business days:** Final Git branch pushed to our company GitHub org, environment variable names documented (no plaintext secrets over email), CMS export (JSON/CSV), active redirect list, and removal of temporary agency collaborator seats once confirmed.
 
-### Mistakes That Create Expensive Rework
-
-- Switching platforms or agencies without exporting a complete URL inventory and `301` redirect map first.
-- Leaving pricing, product scope, or key comparison details vague or buried inside downloadable PDFs.
-- Signing long lock-in retainers without clear 30-day exit clauses and repository handover deliverables.
-- Measuring success by design previews instead of real production speed, crawl health, and lead flow.
+Before sending that notice, log into your registrar, Cloudflare, Vercel/hosting, Search Console, and GA4 using *company-owned* credentials to confirm Owner permissions are already active. That single check eliminates the vast majority of painful agency exit disputes and protects your live domain from accidental downtime.
 
 ---
 

@@ -48,7 +48,6 @@ curl -s -o /dev/null -w "dns=%{time_namelookup} connect=%{time_connect} tls=%{ti
 
 Also check `x-vercel-cache` / `cf-cache-status` headers with `curl -sI`. Marketing pages, blogs, and service pages should almost always return **`HIT`** from the edge cache—never live SSR on every single visit.
 
----
 
 ---
 
@@ -72,25 +71,16 @@ curl -o /dev/null -s -w "dns:%{time_namelookup} connect:%{time_connect} ttfb:%{t
 
 Static and ISR marketing routes eliminate database latency from TTFB completely—reserve live SSR strictly for authenticated dashboards or personalized views.
 
----
 
 ---
 
-## Real-World Rollout Plan for Reduce TTFB Spikes on Next.js SSR Pages
+## Separating Database Latency From Edge Routing
 
-Solving **next.js ssr ttfb spikes** reliably means testing the exact production path your visitors and search crawlers actually hit—not just running a single Lighthouse check on localhost. Use this sequence to ship a durable fix:
+When diagnosing intermittent multi-second TTFB on Next.js App Router, add lightweight `console.time` / `Server-Timing` markers around only two boundaries: your external fetch/DB query and total route execution.
 
-1. **Measure the baseline under mobile conditions:** Capture real production timing (`curl` TTFB, Chrome DevTools Performance trace, and PageSpeed Insights mobile report) before changing code so you know exactly what improved.
-2. **Fix the heaviest bottleneck first:** Remove blocking third-party tags, oversized `'use client'` wrappers, uncached dynamic fetches, or broken cache headers before spending time on tiny micro-optimizations.
-3. **Verify zero functional regressions:** Test every form submission, navigation menu, analytics ping, and metadata tag on both desktop and mobile immediately after deploying to production.
-4. **Add a lightweight pre-deploy check:** Keep automated verification on headers, redirects, canonical tags, and bundle size so a future library update or marketing pixel cannot silently reintroduce the same issue.
-
-### Mistakes That Undo This Fix
-
-- Testing only on a fast laptop with warm browser cache and Wi-Fi instead of throttled mobile.
-- Adding a new chat widget, heatmap, or ad pixel through GTM right after trimming bundle size without checking its blocking cost.
-- Caching dynamic user-specific routes publicly or forgetting to revalidate updated sitemap/metadata outputs after publishing.
-- Fixing symptoms in the browser UI while leaving broken server headers or `404`/`500` edge responses in place.
+- **If DB query takes 30ms but TTFB takes 3s:** Look at cold starts, mismatched serverless/DB regions (e.g., US function hitting an Asia database), or upstream proxy timeouts.
+- **If DB query itself spikes:** Check missing database indexes, unpaginated full-table reads, or sequential `await` loops that should run via `Promise.all()`.
+- **If only marketing pages spike:** Move them off dynamic SSR completely—static/SSG HTML served from CDN edge eliminates runtime spikes for good.
 
 ---
 

@@ -43,7 +43,6 @@ Just avoid the two classic hybrid traps:
 - Set Cloudflare SSL to **Full (strict)** to prevent [middleware redirect loops](/blog/gsc-redirect-error-fix).
 - Verify security rules don't block legitimate AI crawlers—see [Cloudflare rules blocking ChatGPT crawlers](/blog/cloudflare-blocking-chatgpt-crawlers).
 
----
 
 ---
 
@@ -64,25 +63,18 @@ Choosing between Cloudflare and Vercel usually comes down to how heavily your si
 - **Pick Cloudflare** if your site is predominantly static/content-driven, serves heavy image/PDF bandwidth, or you want WAF, DNS, and edge hosting consolidated in one vendor.
 - **Hybrid pattern:** Many B2B teams host Next.js on Vercel while keeping DNS, WAF rules, and static cache headers managed cleanly in Cloudflare (being careful not to accidentally block `GPTBot` or `Bingbot`).
 
----
 
 ---
 
-## Real-World Rollout Plan for Cloudflare vs Vercel for B2B Next.js Sites
+## Avoiding Surprise Bills on Either Platform
 
-Solving **cloudflare vs vercel next.js** reliably means testing the exact production path your visitors and search crawlers actually hit—not just running a single Lighthouse check on localhost. Use this sequence to ship a durable fix:
+Whichever host you choose for a B2B Next.js marketing site, configure three low-effort guardrails before traffic scales:
 
-1. **Measure the baseline under mobile conditions:** Capture real production timing (`curl` TTFB, Chrome DevTools Performance trace, and PageSpeed Insights mobile report) before changing code so you know exactly what improved.
-2. **Fix the heaviest bottleneck first:** Remove blocking third-party tags, oversized `'use client'` wrappers, uncached dynamic fetches, or broken cache headers before spending time on tiny micro-optimizations.
-3. **Verify zero functional regressions:** Test every form submission, navigation menu, analytics ping, and metadata tag on both desktop and mobile immediately after deploying to production.
-4. **Add a lightweight pre-deploy check:** Keep automated verification on headers, redirects, canonical tags, and bundle size so a future library update or marketing pixel cannot silently reintroduce the same issue.
+1. **Cache static pages aggressively:** Serve marketing routes as static/SSG with proper `Cache-Control` headers so bot crawls hit edge cache instead of burning serverless invocations.
+2. **Block abusive scrapers cleanly at the WAF:** Rate-limit aggressive non-search scrapers while explicitly allowing verified `Googlebot`, `Bingbot`, and `OAI-SearchBot` traffic.
+3. **Set hard billing alerts early:** Turn on email notifications at 50%, 80%, and 100% of your monthly comfort budget so an unexpected crawler storm never surprises you on invoice day.
 
-### Mistakes That Undo This Fix
-
-- Testing only on a fast laptop with warm browser cache and Wi-Fi instead of throttled mobile.
-- Adding a new chat widget, heatmap, or ad pixel through GTM right after trimming bundle size without checking its blocking cost.
-- Caching dynamic user-specific routes publicly or forgetting to revalidate updated sitemap/metadata outputs after publishing.
-- Fixing symptoms in the browser UI while leaving broken server headers or `404`/`500` edge responses in place.
+Teams migrating pure static marketing sites off Vercel often consolidate DNS, WAF, and asset hosting inside Cloudflare; teams relying heavily on ISR, Preview Comments, and server actions typically stay on Vercel with tighter caching rules.
 
 ---
 

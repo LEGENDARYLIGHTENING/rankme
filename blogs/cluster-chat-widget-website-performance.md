@@ -43,7 +43,6 @@ The **click-to-load facade** pattern works cleanly: render a tiny static button 
 
 Check [web.dev's facade pattern guidance](https://web.dev/articles/third-party-facades) for the exact UX pattern, and pair it with [GTM script cleanup](/blog/gtm-scripts-page-speed) for a leaner overall page weight.
 
----
 
 ---
 
@@ -61,25 +60,34 @@ Third-party live-chat scripts often inject hundreds of kilobytes of JavaScript, 
 
 Render a tiny lightweight styled button (`<2 KB`) in the bottom corner on initial load. Only dynamically inject the Intercom, Crisp, or Tawk script when the visitor clicks it—or on non-mobile desktop sessions after the page finishes loading. Re-run mobile PageSpeed Insights before and after to verify the exact drop in Total Blocking Time and JavaScript execution.
 
----
 
 ---
 
-## Real-World Rollout Plan for Remove Chat Widgets That Slow Down Your Site
+## Lightweight Click-to-Load Facade Pattern in React
 
-Solving **chat widget website performance** reliably means testing the exact production path your visitors and search crawlers actually hit—not just running a single Lighthouse check on localhost. Use this sequence to ship a durable fix:
+Instead of injecting a third-party support bundle on initial page load, render a tiny accessible button and dynamically append the widget script only when a visitor actually asks to chat:
 
-1. **Measure the baseline under mobile conditions:** Capture real production timing (`curl` TTFB, Chrome DevTools Performance trace, and PageSpeed Insights mobile report) before changing code so you know exactly what improved.
-2. **Fix the heaviest bottleneck first:** Remove blocking third-party tags, oversized `'use client'` wrappers, uncached dynamic fetches, or broken cache headers before spending time on tiny micro-optimizations.
-3. **Verify zero functional regressions:** Test every form submission, navigation menu, analytics ping, and metadata tag on both desktop and mobile immediately after deploying to production.
-4. **Add a lightweight pre-deploy check:** Keep automated verification on headers, redirects, canonical tags, and bundle size so a future library update or marketing pixel cannot silently reintroduce the same issue.
+```jsx
+'use client';
+import { useState } from 'react';
 
-### Mistakes That Undo This Fix
+export function LazyChatButton() {
+  const [loaded, setLoaded] = useState(false);
 
-- Testing only on a fast laptop with warm browser cache and Wi-Fi instead of throttled mobile.
-- Adding a new chat widget, heatmap, or ad pixel through GTM right after trimming bundle size without checking its blocking cost.
-- Caching dynamic user-specific routes publicly or forgetting to revalidate updated sitemap/metadata outputs after publishing.
-- Fixing symptoms in the browser UI while leaving broken server headers or `404`/`500` edge responses in place.
+  const openChat = () => {
+    if (loaded) return;
+    const s = document.createElement('script');
+    s.src = 'https://widget.example-chat.com/embed.js';
+    s.async = true;
+    document.body.appendChild(s);
+    setLoaded(true);
+  };
+
+  return <button onClick={openChat}>Chat with support</button>;
+}
+```
+
+Test both desktop and mobile after shipping: initial network transfer drops cleanly, main-thread blocking disappears for the majority of readers who never open chat, and prospects who genuinely need live help still launch the full conversation in one tap.
 
 ---
 
