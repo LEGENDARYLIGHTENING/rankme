@@ -78,6 +78,93 @@ Keep an automated prebuild check that fails if any slug loses its redirect, cano
 
 ---
 
+## Replacing Gatsby's GraphQL Data Layer
+
+The migration step teams consistently underestimate is not routing or styling — it is
+that Gatsby's entire data model disappears. Gatsby sources everything into a GraphQL
+layer at build time; Next.js has no equivalent, and no drop-in replacement. Every
+`useStaticQuery` and `graphql` tagged template becomes a direct read.
+
+A typical Gatsby page query:
+
+```js
+// Gatsby: data arrives via GraphQL, injected as props
+export const query = graphql`
+  query($slug: String!) {
+    markdownRemark(fields: { slug: { eq: $slug } }) {
+      html
+      frontmatter { title date }
+    }
+  }
+`;
+export default function Post({ data }) {
+  const { html, frontmatter } = data.markdownRemark;
+  return <article dangerouslySetInnerHTML={{ __html: html }} />;
+}
+```
+
+becomes a plain filesystem read in an async Server Component — no resolver layer, no
+schema, no build-time graph:
+
+```js
+// app/blog/[slug]/page.jsx
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import matter from 'gray-matter';
+import { remark } from 'remark';
+import html from 'remark-html';
+import { notFound } from 'next/navigation';
+
+const POSTS_DIR = path.join(process.cwd(), 'content/posts');
+
+export async function generateStaticParams() {
+  const files = await fs.readdir(POSTS_DIR);
+  return files
+    .filter((f) => f.endsWith('.md'))
+    .map((f) => ({ slug: f.replace(/\.md$/, '') }));
+}
+
+export default async function Post({ params }) {
+  const { slug } = await params;
+  let raw;
+  try {
+    raw = await fs.readFile(path.join(POSTS_DIR, `${slug}.md`), 'utf8');
+  } catch {
+    notFound();
+  }
+  const { content, data } = matter(raw);
+  const processed = await remark().use(html).process(content);
+
+  return (
+    <article>
+      <h1>{data.title}</h1>
+      <div dangerouslySetInnerHTML={{ __html: String(processed) }} />
+    </article>
+  );
+}
+```
+
+### Plugin-to-Next.js equivalents
+
+| Gatsby plugin | Next.js replacement | Notes |
+| :--- | :--- | :--- |
+| `gatsby-plugin-image` / `gatsby-image` | `next/image` | Drop `GatsbyImage`; `fill` + `sizes` replaces fluid/fixed |
+| `gatsby-transformer-remark` | `gray-matter` + `remark` | Or MDX via `@next/mdx` |
+| `gatsby-plugin-sharp` | Built into `next/image` | Remove `sharp` config entirely |
+| `gatsby-plugin-react-helmet` | Metadata API | `export const metadata` / `generateMetadata` |
+| `gatsby-plugin-sitemap` | `app/sitemap.ts` | Native, typed |
+| `gatsby-source-filesystem` | Direct `fs` reads | No sourcing step at all |
+| `gatsby-plugin-manifest` | `app/manifest.ts` | Native |
+
+The sequencing that keeps rankings intact: port the data layer and templates first and
+confirm the rendered HTML matches the old output **before** touching URLs. Changing data
+layer and URL structure in the same deploy makes a ranking drop impossible to attribute
+— and you will not know whether to roll back the content model or the redirect map. Keep
+the URL shape byte-identical, ship, verify in Search Console, and only then optimize
+slugs with [single-hop 301s](/blog/nextjs-domain-migration-checklist).
+
+---
+
 ## Frequently Asked Questions
 
 ### Do we lose static speed when moving from Gatsby to Next.js?

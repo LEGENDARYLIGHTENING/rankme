@@ -86,6 +86,78 @@ Confirm the exact hostnames required for analytics, form endpoints, reCAPTCHA/Tu
 
 ---
 
+## Reading a CSP Violation Before You Loosen Anything
+
+Every blocked embed announces exactly what it needs. The console message names the
+directive, the blocked URI, and the policy that rejected it — which is enough to write a
+precise allowance instead of a broad one.
+
+```
+Refused to load the script 'https://challenges.cloudflare.com/turnstile/v0/api.js'
+because it violates the following Content Security Policy directive: "script-src 'self'".
+```
+
+That maps to one host on one directive. The wrong response is `script-src *`; the right
+one is adding `https://challenges.cloudflare.com` to `script-src`.
+
+Collect violations in production without blocking anything, by running a report-only
+policy alongside the enforced one:
+
+```js
+// next.config.mjs — ship both headers during a CSP tightening cycle
+const headers = async () => [{
+  source: '/(.*)',
+  headers: [
+    { key: 'Content-Security-Policy', value: ENFORCED_POLICY },
+    { key: 'Content-Security-Policy-Report-Only', value: `${CANDIDATE_POLICY}; report-uri /api/csp-report` },
+  ],
+}];
+```
+
+```js
+// app/api/csp-report/route.js — log what the stricter candidate WOULD have blocked
+export async function POST(request) {
+  const body = await request.json().catch(() => null);
+  const r = body?.['csp-report'] ?? body;
+  if (r) {
+    console.warn('[CSP]', {
+      directive: r['violated-directive'],
+      blocked: r['blocked-uri'],
+      document: r['document-uri'],
+    });
+  }
+  return new Response(null, { status: 204 });
+}
+```
+
+### Hosts the common B2B form stack actually needs
+
+| Tool | Directive | Host |
+| :--- | :--- | :--- |
+| Cloudflare Turnstile | `script-src`, `frame-src` | `https://challenges.cloudflare.com` |
+| reCAPTCHA v2/v3 | `script-src`, `frame-src` | `https://www.google.com`, `https://www.gstatic.com` |
+| HubSpot forms | `script-src`, `frame-src`, `connect-src` | `https://js.hsforms.net`, `https://forms.hsforms.com` |
+| Calendly | `frame-src`, `script-src` | `https://assets.calendly.com`, `https://calendly.com` |
+| Stripe Checkout | `script-src`, `frame-src` | `https://js.stripe.com` |
+| Any form POST target | `form-action` | The endpoint's origin |
+
+The directive teams forget is **`form-action`**. A policy can allow the script, render
+the form, and still silently refuse the submission — the form appears to do nothing on
+click, with no visible error. If a form posts to a third-party endpoint, that origin must
+appear in `form-action` explicitly; `default-src` does not cover it.
+
+Verify the shipped header rather than the config file, since a platform-level header can
+override or duplicate the framework's:
+
+```bash
+curl -sSI https://yourdomain.com/contact | grep -i content-security-policy | tr ';' '\n'
+```
+
+If you define CSP in both `next.config.mjs` and `vercel.json`, the platform header wins
+and the framework one is ignored — keep the policy in exactly one place.
+
+---
+
 ## Frequently Asked Questions
 
 ### Why did CSP break my form only after moving to production?

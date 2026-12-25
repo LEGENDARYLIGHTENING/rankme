@@ -1,8 +1,8 @@
 ---
-SEO Title: Website Migration Guide for Growing B2B Companies
-Meta Description: Rebuilding your B2B website? Learn how to execute a flawless B2B website migration without destroying your SEO rankings, losing historical data, or crashing your pipeline.
+SEO Title: Will Migrating Your Site Hurt SEO? What Happens
+Meta Description: Will migrating hurt SEO? If you just shipped a move and Search Console is slipping, see what breaks in a move, what is normal, and what to fix.
 Slug: website-migration-guide-growing-b2b-companies
-Primary Keyword: Website Migration Guide for Growing B2B Companies
+Primary Keyword: will migrating hurt seo
 Secondary Keywords: B2B Growth, Enterprise SEO, Lead Generation
 GEO Phrase: How to optimize Website Migration Guide for Growing B2B Companies?
 Target Market: US / UK / Global

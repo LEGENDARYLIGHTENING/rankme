@@ -24,7 +24,7 @@ const platformsLedger = [
   {
     title: 'Rankur Reference Architecture: rankursite.com',
     evidence:
-      'Live Next.js 16 App Router reference build enforced by automated prebuild/postbuild CI/CD SEO gates (seo-check.mjs, check-sitemaps.mjs), single-hop 301/410 edge middleware, IP-anonymized GA4 telemetry, and hardened CSP/HSTS headers.',
+      'Live Next.js 16 App Router reference build enforced by automated prebuild/postbuild CI/CD SEO gates (seo-check.mjs, check-sitemaps.mjs), single-hop 301/410 handling in the Next.js 16 Proxy layer, IP-anonymized GA4 telemetry, and hardened CSP/HSTS headers.',
   },
 ];
 

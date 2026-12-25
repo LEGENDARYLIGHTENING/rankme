@@ -80,6 +80,95 @@ Your site keeps its signature visual polish on capable desktops while delivering
 
 ---
 
+## Shipping a Static LCP While the Scene Loads Behind It
+
+The fix for a WebGL hero is not a lighter scene — it is making sure the scene is never
+the LCP element. Paint a real image immediately, then swap in the canvas once it is ready
+and the device can afford it.
+
+```jsx
+// components/hero-scene.jsx
+'use client';
+import { useEffect, useState } from 'react';
+import dynamic from 'next/dynamic';
+import Image from 'next/image';
+
+// Never in the initial bundle; never server-rendered
+const Scene = dynamic(() => import('./webgl-scene'), { ssr: false, loading: () => null });
+
+export default function HeroScene() {
+  const [enabled, setEnabled] = useState(false);
+
+  useEffect(() => {
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const saveData = navigator.connection?.saveData === true;
+    const slow = /2g/.test(navigator.connection?.effectiveType || '');
+    const weak = (navigator.hardwareConcurrency || 8) <= 4
+              || (navigator.deviceMemory || 8) <= 4;
+
+    if (reduced || saveData || slow || weak) return;   // poster stays, permanently
+
+    const id = window.requestIdleCallback?.(() => setEnabled(true), { timeout: 3000 })
+            ?? setTimeout(() => setEnabled(true), 1500);
+    return () => window.cancelIdleCallback?.(id);
+  }, []);
+
+  return (
+    <div style={{ position: 'relative', aspectRatio: '16/9' }}>
+      {/* This is the LCP element: a real, prioritized image */}
+      <Image
+        src="/hero-poster.webp"
+        alt="Product interface"
+        fill
+        priority
+        fetchPriority="high"
+        sizes="100vw"
+        style={{ objectFit: 'cover' }}
+      />
+      {enabled && (
+        <div style={{ position: 'absolute', inset: 0 }}>
+          <Scene />
+        </div>
+      )}
+    </div>
+  );
+}
+```
+
+Four gates decide whether the scene ever mounts: reduced-motion preference, Save-Data,
+slow connection, and weak hardware. On a low-end Android the poster simply stays — which
+is the correct outcome, not a degraded one.
+
+| Technique | Effect on mobile LCP | Why |
+| :--- | :--- | :--- |
+| `priority` + `fetchPriority="high"` on poster | Largest improvement | Poster becomes LCP, discovered immediately |
+| `ssr: false` on the scene | Removes hydration stall | WebGL cannot server-render anyway |
+| `requestIdleCallback` gate | Protects TBT/INP | Scene init never competes with first input |
+| Fixed `aspectRatio` wrapper | Eliminates CLS | Space reserved before either layer paints |
+| Hardware/Save-Data gates | Protects worst-case devices | Those users never download the scene |
+
+The `aspectRatio` on the wrapper matters as much as the priority hint. Swapping a canvas
+in over an image with no reserved box produces a layout shift at the exact moment the
+user starts reading — a CLS failure that no amount of LCP tuning offsets.
+
+Verify on throttled mobile, and confirm *which element* Lighthouse picks:
+
+```bash
+npx lighthouse https://yourdomain.com/ --preset=desktop --quiet \
+  --output=json --output-path=./lh.json
+node -e "
+const a = require('./lh.json').audits;
+console.log('LCP', Math.round(a['largest-contentful-paint'].numericValue) + 'ms');
+console.log('element:', a['largest-contentful-paint-element']?.details?.items?.[0]?.items?.[0]?.node?.snippet ?? 'n/a');
+console.log('CLS', a['cumulative-layout-shift'].displayValue);
+"
+```
+
+If the reported LCP element is your `<canvas>`, the swap is happening too early — raise
+the idle timeout or tighten the hardware gate.
+
+---
+
 ## Frequently Asked Questions
 
 ### Do 3D hero animations actually improve B2B conversions?

@@ -111,6 +111,72 @@ Add one line to your post-deploy sanity check: `curl -s https://yourdomain.com/r
 
 ---
 
+## What Actually Breaks When You Block `/_next/`
+
+Blocking `/_next/static/` does not stop Google indexing your pages — it stops Google
+*rendering* them. The HTML still gets fetched; the CSS and JS that turn it into a layout
+do not. What Googlebot then evaluates is an unstyled document.
+
+| Blocked path | Immediate consequence | Where it surfaces |
+| :--- | :--- | :--- |
+| `/_next/static/css/*` | Renders unstyled; mobile-friendliness fails | URL Inspection screenshot shows raw text |
+| `/_next/static/chunks/*` | Client components never hydrate | Interactive content missing from rendered HTML |
+| `/_next/image*` | Every optimized image is unfetchable | Images absent from Google Images entirely |
+| `/_next/data/*` | Client-side route payloads blocked | Soft navigation content invisible |
+| `/_vercel/insights/*` | Harmless — analytics only | Nothing; safe to disallow |
+
+The tell is specific: rankings drift down over weeks while impressions hold, and the
+URL Inspection "Screenshot" tab shows a wall of unstyled text. That is a rendering
+failure, not a content problem, and no amount of on-page work will fix it.
+
+Generate the file from code so the risky paths cannot be hand-typed back in:
+
+```ts
+// app/robots.ts — typed, versioned, reviewable in PRs
+import type { MetadataRoute } from 'next';
+
+const ORIGIN = 'https://yourdomain.com';
+
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: [
+      {
+        userAgent: '*',
+        // Only genuinely private surfaces. Never /_next/static or /_next/image.
+        disallow: ['/api/', '/dashboard/', '/admin/', '/*?*preview=true'],
+        allow: '/',
+      },
+    ],
+    sitemap: `${ORIGIN}/sitemap.xml`,
+    host: ORIGIN,
+  };
+}
+```
+
+Then assert the dangerous patterns are absent, so a future edit fails CI instead of
+quietly degrading rendering:
+
+```js
+// scripts/check-robots.mjs
+const res = await fetch('https://yourdomain.com/robots.txt');
+const txt = await res.text();
+
+const FORBIDDEN = [/Disallow:\s*\/_next\/static/i, /Disallow:\s*\/_next\/image/i,
+                   /Disallow:\s*\/_next\/?\s*$/im, /Disallow:\s*\/\s*$/im];
+
+const hits = FORBIDDEN.filter((re) => re.test(txt));
+if (hits.length) {
+  console.error('robots.txt blocks render-critical assets:', hits.map(String));
+  process.exit(1);
+}
+console.log('robots.txt OK');
+```
+
+That last pattern — a bare `Disallow: /` — is the one that ships by accident when a
+staging config reaches production. It is worth a dedicated assertion.
+
+---
+
 ## Frequently Asked Questions
 
 ### Is blocking `/api/` safe inside `robots.txt`?

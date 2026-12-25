@@ -78,6 +78,76 @@ Teams migrating pure static marketing sites off Vercel often consolidate DNS, WA
 
 ---
 
+## The Compatibility Questions That Decide It
+
+Cost comparisons dominate this decision and rarely determine it. What actually decides it
+is whether your app's rendering model runs on the platform's runtime at all — a question
+you can answer in an afternoon and which no pricing page addresses.
+
+Vercel runs Next.js on its own Node and Edge runtimes with first-party support for every
+rendering mode. Cloudflare runs it through the OpenNext adapter on Workers, which is a
+genuinely capable path but imposes Workers' constraints.
+
+| Capability | Vercel | Cloudflare + OpenNext |
+| :--- | :--- | :--- |
+| App Router SSR / RSC | First-party | Supported via adapter |
+| ISR / `revalidate` | Native | Supported, backed by KV/R2 — configure explicitly |
+| `next/image` optimization | Built in | Cloudflare Images or a loader |
+| Node built-ins (`fs`, native deps) | Available on Node runtime | Workers runtime; `nodejs_compat` required, some gaps |
+| Middleware | Native | Supported |
+| Streaming / Suspense | Native | Supported |
+| Adapter in the upgrade path | None | Adapter must support each Next release |
+
+That last row is the real strategic difference. On Vercel a Next.js major is a dependency
+bump; with an adapter you also wait for the adapter. If you upgrade Next aggressively,
+price that lag in.
+
+Determine compatibility empirically rather than from docs:
+
+```bash
+# Build against the Cloudflare adapter and read what it reports
+npx @opennextjs/cloudflare build
+
+# Then exercise the routes that actually matter locally on the Workers runtime
+npx wrangler dev
+```
+
+```bash
+# Flag dependencies that assume a full Node runtime
+grep -rE "require\(['\"](fs|path|crypto|child_process|net|dns)" node_modules/.package-lock.json 2>/dev/null | head
+node -e "
+const p = require('./package.json');
+const risky = Object.keys({...p.dependencies, ...p.devDependencies})
+  .filter(d => /sharp|canvas|puppeteer|bcrypt|node-gyp|prisma/.test(d));
+console.log(risky.length ? 'Verify on Workers runtime: ' + risky.join(', ') : 'No obvious native deps');
+"
+```
+
+Native modules and anything spawning a process are the usual blockers. If `wrangler dev`
+serves your real routes cleanly, compatibility is settled and you can decide on cost and
+operations.
+
+### Controlling spend on either platform
+
+Both bill on usage, and the surprise is almost always the same mechanism: image
+optimization and function invocations on uncached traffic. The structural fixes apply
+equally:
+
+- **Make marketing pages static.** `export const revalidate = 3600` turns a per-request
+  function invocation into a CDN hit. This single change removes most variable cost on a
+  content site.
+- **Cap image transformations.** Serve pre-sized `.webp` for fixed assets instead of
+  optimizing on demand; reserve dynamic optimization for genuinely dynamic imagery.
+- **Set budget alerts before launch,** not after the first invoice.
+- **Watch bot traffic.** Aggressive crawlers hitting uncached dynamic routes generate real
+  invocations; a cache rule for `/blog/*` often pays for itself immediately.
+
+Check current pricing on each platform's own page before modelling — tiers and included
+quotas change often enough that any figure quoted in an article is unreliable by the time
+you read it.
+
+---
+
 ## Frequently Asked Questions
 
 ### Does hosting on Cloudflare vs Vercel change Google rankings?

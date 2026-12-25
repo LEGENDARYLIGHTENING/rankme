@@ -75,6 +75,97 @@ Even buyers who *complete* checkout will churn fast if access fails to unlock im
 
 ---
 
+## Instrumenting the Funnel Before Changing the Price
+
+Pricing is the first thing teams change and the last thing that is usually wrong. Warm
+buyers who reach a hosted checkout and leave are telling you about friction, not cost —
+but you cannot tell which without step-level data.
+
+Instrument each stage so abandonment has a location:
+
+```js
+// lib/checkout-telemetry.js
+const STEPS = ['pricing_viewed', 'plan_selected', 'checkout_opened',
+               'payment_entered', 'payment_submitted', 'payment_succeeded'];
+
+export function trackStep(step, meta = {}) {
+  if (!STEPS.includes(step)) return;
+  window.gtag?.('event', step, {
+    ...meta,
+    session_step_index: STEPS.indexOf(step),
+  });
+}
+
+// Fire on actual state transitions, not render
+trackStep('checkout_opened', { plan: 'pro', interval: 'monthly' });
+```
+
+Then read the step-to-step drop rather than the aggregate rate. The biggest single drop
+names the problem:
+
+| Largest drop | What it means | What to fix |
+| :--- | :--- | :--- |
+| `pricing_viewed` → `plan_selected` | Plans unclear or not comparable | Clarify differentiation, not price |
+| `plan_selected` → `checkout_opened` | Unexpected step (signup wall, SSO) | Remove the interstitial |
+| `checkout_opened` → `payment_entered` | Sticker shock at total | Show tax/fees earlier, on the pricing page |
+| `payment_entered` → `payment_submitted` | Field friction or validation | Reduce required fields; fix card validation |
+| `payment_submitted` → `payment_succeeded` | Declines or 3DS failure | Check SCA handling and decline codes |
+
+The last row is the one mistaken for pricing resistance most often. A high
+`payment_submitted` with low success is a payments problem — often 3D Secure not being
+handled, which looks identical to abandonment in aggregate analytics.
+
+### Post-payment is part of checkout
+
+A payment that succeeds and then appears not to have worked destroys trust faster than any
+pricing page. Four edge cases produce exactly that, and all four come down to treating
+the redirect as the source of truth instead of the webhook:
+
+```js
+// app/api/stripe/webhook/route.js
+import Stripe from 'stripe';
+
+const stripe = new Stripe(process.env.STRIPE_SECRET_KEY);
+
+export async function POST(request) {
+  const body = await request.text();                 // raw body required
+  const sig = request.headers.get('stripe-signature');
+
+  let event;
+  try {
+    event = stripe.webhooks.constructEvent(body, sig, process.env.STRIPE_WEBHOOK_SECRET);
+  } catch (err) {
+    return new Response(`Invalid signature: ${err.message}`, { status: 400 });
+  }
+
+  // Idempotency: the same event WILL arrive more than once.
+  if (await alreadyProcessed(event.id)) {
+    return new Response(null, { status: 200 });
+  }
+
+  switch (event.type) {
+    case 'checkout.session.completed':
+      await provisionAccount(event.data.object);
+      break;
+    case 'checkout.session.async_payment_failed':
+    case 'invoice.payment_failed':
+      await notifyBillingFailure(event.data.object);
+      break;
+  }
+
+  await markProcessed(event.id);
+  return new Response(null, { status: 200 });        // 200 or Stripe retries
+}
+```
+
+The failure modes this guards against: the user closing the tab before the success
+redirect (webhook still provisions), duplicate event delivery (idempotency check), async
+payment methods that settle later (`async_payment_failed`), and a non-200 response causing
+retry storms. Provisioning on the redirect alone means a closed tab becomes a paid customer
+with no account — and a support ticket that costs more than the sale.
+
+---
+
 ## Frequently Asked Questions
 
 ### Should a B2B SaaS require a credit card for a free trial?

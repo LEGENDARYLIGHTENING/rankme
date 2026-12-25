@@ -74,6 +74,67 @@ Inside **GSC → Indexing → Pages**, never panic solely at the default **All k
 
 ---
 
+## Auditing Every Sitemap URL for Index Eligibility
+
+"Success" in Search Console means the XML parsed. It says nothing about whether the URLs
+inside are eligible for indexing. Four conditions silently disqualify a listed URL, and
+all four are checkable from the command line.
+
+```bash
+# Extract every URL, then assert the four conditions on each
+curl -sS https://yourdomain.com/sitemap.xml \
+  | grep -oE '<loc>[^<]+</loc>' | sed -E 's|</?loc>||g' \
+  | while read -r url; do
+      out=$(curl -sS -o /tmp/p.html -w '%{http_code} %{url_effective}' -L "$url")
+      code=$(echo "$out" | cut -d' ' -f1)
+      final=$(echo "$out" | cut -d' ' -f2)
+      canon=$(grep -oE '<link rel="canonical" href="[^"]+"' /tmp/p.html | sed -E 's|.*href="([^"]+)".*|\1|')
+      robots=$(grep -oiE '<meta[^>]+name="robots"[^>]+content="[^"]+"' /tmp/p.html | grep -oiE 'noindex' || true)
+
+      status="OK"
+      [ "$code" != "200" ] && status="BAD_STATUS($code)"
+      [ "$final" != "$url" ] && status="REDIRECTS_TO($final)"
+      [ -n "$canon" ] && [ "$canon" != "$url" ] && status="CANONICAL_ELSEWHERE($canon)"
+      [ -n "$robots" ] && status="NOINDEX"
+
+      printf '%-6s %s\n' "$status" "$url"
+    done | grep -v '^OK'
+```
+
+Anything this prints is a URL you are asking Google to index while simultaneously telling
+it not to:
+
+| Finding | Contradiction | Fix |
+| :--- | :--- | :--- |
+| `BAD_STATUS(404/410)` | Sitemap lists a dead page | Remove from sitemap generator |
+| `REDIRECTS_TO(...)` | Sitemap lists a non-final URL | List the destination instead |
+| `CANONICAL_ELSEWHERE(...)` | "Index this" + "the real one is over there" | Make canonical self-referencing, or drop the URL |
+| `NOINDEX` | Directly contradictory signals | Remove from sitemap, or remove the noindex |
+
+The canonical mismatch is the one that produces the exact symptom in this article's
+title — Search Console reports the submission as successful, then files the URL under
+"Alternate page with proper canonical tag" and never indexes it. Nothing is broken; you
+simply asked for two different things.
+
+### Reading the two coverage numbers correctly
+
+Search Console shows a count for *All known pages* and a separate one for *All submitted
+pages*. The gap between them is diagnostic:
+
+- **Known ≫ submitted** — Google has discovered far more URLs than you declared. Usually
+  legacy paths, faceted parameters, or orphaned pages. Not inherently bad, but the excess
+  consumes crawl budget that your real pages need.
+- **Submitted > indexed** — the condition above. Run the audit; it is almost always
+  canonical or `noindex` contradictions rather than quality.
+- **Submitted ≈ indexed** — healthy. Compare against your build output to confirm the
+  sitemap is complete rather than merely consistent.
+
+Automate the audit as a post-deploy gate so the contradictions never accumulate. Catching
+one bad canonical the day it ships is a one-line fix; finding two hundred six months
+later is a project.
+
+---
+
 ## Frequently Asked Questions
 
 ### If GSC shows `Discovered pages: 0` or `Success` with zero indexed, is my sitemap broken?

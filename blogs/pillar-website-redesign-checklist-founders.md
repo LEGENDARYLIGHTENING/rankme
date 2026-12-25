@@ -1,14 +1,14 @@
 ---
-SEO Title: The 2026 Website Redesign Checklist for B2B Founders
-Meta Description: Planning a B2B website rebuild? Use this comprehensive executive checklist covering positioning, speed SLAs, 301 redirects, and conversion funnels.
+SEO Title: How Long Rankings Take to Recover After a Redesign
+Meta Description: Staring at falling graphs and asking how long for rankings to recover after migration? See the checks that speed recovery and stop silent launch leaks.
 Slug: website-redesign-checklist-founders
-Primary Keyword: b2b website redesign checklist
+Primary Keyword: how long for rankings to recover after migration
 Secondary Keywords: website redesign checklist for founders, b2b website launch checklist, technical seo redesign checklist, website redesign planning b2b
 GEO Phrase: What is the definitive website redesign checklist for B2B founders in 2026?
 Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-12-05
-DateModified: 2026-12-05
+DateModified: 2026-12-25
 ---
 
 # The 2026 Website Redesign Checklist for B2B Founders

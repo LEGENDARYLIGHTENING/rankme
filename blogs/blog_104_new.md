@@ -84,11 +84,11 @@ Put your core brand entities inside **one `@graph` array** with consistent `@id`
         "name": "Moksh Parjapati",
         "jobTitle": "Founder & Principal Web Engineer",
         "sameAs": [
-          "https://www.linkedin.com/in/moksh-parjapati-496587211"
+          "https://www.linkedin.com/company/rankursite/"
         ]
       },
       "sameAs": [
-        "https://github.com/LEGENDARYLIGHTENING/rankme"
+        "https://github.com/LEGENDARYLIGHTENING"
       ]
     }
   ]

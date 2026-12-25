@@ -74,6 +74,74 @@ Half of all scope creep starts simply because feedback arrives scattered across 
 
 ---
 
+## A Change-Order Mechanism That Does Not Stall the Build
+
+*General information, not legal advice — have a professional review your own agreements.*
+
+Scope creep is rarely caused by bad faith. It is caused by having no defined path for a
+good idea that arrives mid-project. With no mechanism, every request becomes either an
+argument or an unpaid addition — and both damage the relationship.
+
+The fix is a lightweight written path that takes minutes, not a contract renegotiation:
+
+```markdown
+## Change Request CR-004
+**Date:** 2026-12-25
+**Requested by:** [name]
+**Description:** Add a filterable case-study archive with 3 taxonomy facets.
+
+**Impact**
+- Build effort: +3 days
+- Dependencies: requires taxonomy added to the content model (CR-002)
+- Timeline: pushes launch from Jan 14 → Jan 20
+- Cost: [agreed figure]
+
+**Options**
+1. Approve now — launch moves to Jan 20
+2. Defer to post-launch phase 2 — launch date holds
+3. Swap for an in-scope item: drop [X] to keep effort neutral
+
+**Decision:** ______________  **Approved by:** ______________
+```
+
+Option 3 is the one that keeps projects shipping. Most mid-project requests are genuinely
+worth doing; the question is whether they are worth more than something already in scope.
+Offering the swap converts an open-ended "can we also..." into a concrete priority
+decision, which clients are usually glad to make.
+
+### What the original SOW has to pin down
+
+Ambiguity here is what produces disputes later. Each row is a thing to state numerically:
+
+| Item | Specify exactly | Vague version that causes disputes |
+| :--- | :--- | :--- |
+| Page count | "12 unique templates, 40 total pages" | "A marketing website" |
+| Revision rounds | "2 rounds per template, 5 business days to respond" | "Revisions until satisfied" |
+| Content responsibility | "Client supplies copy by [date]" | "Content to be provided" |
+| Integrations | Named systems and endpoints | "CRM integration" |
+| Browser/device support | Named versions | "Modern browsers" |
+| Performance target | "Lighthouse ≥ 90 mobile on 5 named templates" | "Fast loading" |
+| Acceptance criteria | The checklist that triggers final payment | "Client approval" |
+| Out of scope | An explicit list | *(omitted entirely)* |
+
+The last row does the most work. An explicit "not included" list — content writing,
+photography, ongoing SEO, hosting management, third-party licence fees — prevents the
+assumption gap that generates most mid-project friction.
+
+### Habits that keep fixed-price builds on track
+
+- **One feedback channel.** Decisions made in scattered DMs and calls cannot be traced;
+  route everything through one tracker with named owners and dates.
+- **Milestone sign-off before the next phase.** Written approval at design, build, and
+  pre-launch. Re-opening a signed-off phase becomes a change request, which is the point.
+- **A response-time clause both directions.** Client feedback within five business days,
+  agency response within the same. Fairness here is what makes the clause enforceable in
+  practice.
+- **A named post-launch phase from day one.** Having a visible place to put good ideas is
+  what makes deferring them easy rather than adversarial.
+
+---
+
 ## Frequently Asked Questions
 
 ### Is scope creep usually the client's fault or the agency's?

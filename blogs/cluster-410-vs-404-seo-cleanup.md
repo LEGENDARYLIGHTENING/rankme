@@ -74,13 +74,14 @@ Do **not** bulk-redirect hundreds of deleted doorway or unrelated spam URLs to y
 When retiring hundreds of old doorway slugs, returning a real `410 Gone` header lets Googlebot drop dead inventory faster than letting URLs bounce through redirects or render custom `200 OK` error pages:
 
 ```js
-// middleware.js excerpt
+// proxy.js excerpt  (Next.js 16 renamed the `middleware` convention to `proxy`.
+//                     On Next 15 and earlier: middleware.js / export function middleware.)
 import { NextResponse } from 'next/server';
 import goneSlugs from './src/data/goneSlugs.json';
 
 const goneSet = new Set(goneSlugs);
 
-export function middleware(request) {
+export function proxy(request) {
   const slug = request.nextUrl.pathname.replace(/^\/blog\//, '');
   if (request.nextUrl.pathname.startsWith('/blog/') && goneSet.has(slug)) {
     return new NextResponse('Gone', { status: 410, headers: { 'X-Robots-Tag': 'noindex' } });

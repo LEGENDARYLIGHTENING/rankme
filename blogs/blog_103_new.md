@@ -110,7 +110,7 @@ When search engines deploy core quality and speed updates, websites suffering fr
 
 By building a lightweight, custom Next.js frontend deployed on edge content delivery networks, your web pages load in under 500 milliseconds globally, providing a decisive technical advantage that allows you to outrank heavier competitors.
 
-Explore our technical benchmarks on [fast-loading B2B websites and enterprise speed standards](/blog/fast-loading-b2b-websites-performance-benchmarks).
+Speed is one of the easiest gaps to find and close against a slower competitor — our [page-speed benchmarks for B2B sites](/blog/fast-loading-b2b-websites-performance-benchmarks) give you the numbers to compare against.
 
 ---
 

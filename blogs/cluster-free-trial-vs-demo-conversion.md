@@ -74,6 +74,68 @@ Small wording clarity wins often outperform massive visual redesigns when high-i
 
 ---
 
+## Testing CTA Framing Without Rebuilding the Funnel
+
+You do not need a new funnel to learn which motion fits. Run both on the same pricing page
+and let buyers self-select — the split tells you more than a preference survey, and it
+ships in a day.
+
+The implementation that avoids measurement problems is routing both CTAs through tracked
+endpoints rather than client-side guessing:
+
+```jsx
+// Offer both; record which path each buyer chooses and what happens after
+<div className="cta-row">
+  <a href="/signup?intent=trial"
+     onClick={() => window.gtag?.('event', 'cta_click', { cta: 'trial', placement: 'pricing' })}>
+    Start free trial
+  </a>
+  <a href="/contact?intent=demo"
+     onClick={() => window.gtag?.('event', 'cta_click', { cta: 'demo', placement: 'pricing' })}>
+    Book a 20-min demo
+  </a>
+</div>
+```
+
+Then measure to **closed revenue**, not to signup. This is where most trial-versus-demo
+conclusions go wrong: trials win on volume at the top and frequently lose on conversion
+to paid, so a funnel judged at the signup step recommends the wrong motion.
+
+| Metric | Why it matters | Common trap |
+| :--- | :--- | :--- |
+| CTA click rate | Measures framing appeal | Highest is often the lowest-commitment option |
+| Click → activation | Did they reach real value? | Trials look great here and still never convert |
+| Activation → paid | The actual question | Needs weeks of data; do not call it early |
+| Sales hours per close | Cost of the motion | Demos can win on rate and lose on margin |
+| Revenue per 100 visitors | The decider | The only metric that compares motions fairly |
+
+Revenue per 100 visitors is the comparison that settles it, because it folds volume,
+conversion, and sales cost into one number.
+
+### Matching motion to product reality
+
+Two properties of the product decide this more than buyer preference:
+
+- **Time to first value.** If a user can reach a genuine "this works" moment alone in under
+  about fifteen minutes, a trial will outperform. If the product needs data imported,
+  integrations connected, or a team onboarded, a trial mostly produces users who never
+  activate — and a failed trial is a lost deal that a demo would have won.
+- **Configuration surface.** Products with meaningful setup choices benefit from a human
+  making those choices correctly the first time. Self-serve misconfiguration reads to the
+  buyer as "the product doesn't work."
+
+The hybrid that works for most mid-market B2B: offer the trial as the primary CTA, and
+place a demo option *inside* the trial experience at the point where users typically stall
+— not only on the pricing page. A contextual "want help setting this up?" at the moment of
+friction converts far better than a generic demo button, because it arrives when the buyer
+already knows what they need help with.
+
+Give any version at least one full sales cycle before judging it. A motion evaluated on
+two weeks of signups when your sales cycle is ninety days is being judged on the one
+metric that does not matter.
+
+---
+
 ## Frequently Asked Questions
 
 ### Can a B2B SaaS offer an interactive tour instead of a full free trial?

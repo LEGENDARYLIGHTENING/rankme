@@ -84,6 +84,81 @@ Automating that check as `npm run verify:live` turns sitemap maintenance from a 
 
 ---
 
+## Making Sitemap Freshness a Build Gate, Not a Hope
+
+A sitemap goes stale silently. Nothing errors, nothing 500s — the file simply keeps
+serving yesterday's URL set until somebody notices impressions flattening. The durable
+fix is to make the build itself refuse to ship a sitemap that disagrees with the routes
+it just generated.
+
+Generate the sitemap from the same source the router uses, then reconcile the two:
+
+```js
+// scripts/check-sitemap-parity.mjs — run this in your build pipeline
+import fs from 'fs';
+import path from 'path';
+
+const sitemapXml = fs.readFileSync('public/sitemap.xml', 'utf8');
+const inSitemap = new Set(
+  [...sitemapXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])
+);
+
+// Walk the built output and collect every indexable page
+const builtDir = '.next/server/app';
+const built = new Set();
+function walk(dir) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) { walk(full); continue; }
+    if (!entry.name.endsWith('.html')) continue;
+
+    const html = fs.readFileSync(full, 'utf8');
+    // Respect the page's own robots meta — noindex pages must NOT be in the sitemap
+    if (/<meta[^>]+name="robots"[^>]+noindex/i.test(html)) continue;
+
+    const rel = path.relative(builtDir, full).replace(/\\/g, '/');
+    const route = rel === 'index.html' ? '' : '/' + rel.replace(/\.html$/, '');
+    built.add(`https://yourdomain.com${route}`);
+  }
+}
+walk(builtDir);
+
+const missing = [...built].filter((u) => !inSitemap.has(u));
+const stale = [...inSitemap].filter((u) => !built.has(u));
+
+if (missing.length || stale.length) {
+  console.error('Sitemap parity FAILED');
+  missing.forEach((u) => console.error('  built but not in sitemap:', u));
+  stale.forEach((u) => console.error('  in sitemap but not built:', u));
+  process.exit(1);
+}
+console.log(`Sitemap parity OK (${built.size} indexable pages)`);
+```
+
+Wire it into `package.json` so it cannot be skipped:
+
+```json
+{
+  "scripts": {
+    "build": "next build",
+    "postbuild": "node scripts/check-sitemap-parity.mjs"
+  }
+}
+```
+
+Two failure classes this catches that a cache-header fix never will:
+
+| Failure | What the gate sees | Why headers don't help |
+| :--- | :--- | :--- |
+| Page deleted, sitemap still lists it | `in sitemap but not built` | The stale URL is *in* the freshly generated file |
+| New page shipped, generator missed it | `built but not in sitemap` | Revalidation serves a correct-but-incomplete sitemap |
+| `noindex` page leaked into sitemap | `in sitemap but not built` | Conflicting signals; Google drops the URL |
+
+The exit code is the point. A sitemap that is merely *fresh* can still be *wrong*; a
+sitemap that reconciles against built output cannot be wrong without failing the build.
+
+---
+
 ## Frequently Asked Questions
 
 ### Is a static `prebuild` sitemap better than a dynamic SSR sitemap?

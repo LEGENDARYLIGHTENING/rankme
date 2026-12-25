@@ -1,3 +1,5 @@
+// Next.js 16 renamed the `middleware` file convention to `proxy`.
+// Behaviour is identical; see node_modules/next/dist/docs/01-app/03-api-reference/03-file-conventions/proxy.md
 import { NextResponse } from 'next/server';
 import goneSlugs from './src/data/goneSlugs.json';
 import legacyRedirects from './src/data/legacyRedirects.json';
@@ -41,7 +43,7 @@ function resolveFinalPath(inputPath) {
   return current;
 }
 
-export function middleware(request) {
+export function proxy(request) {
   const { pathname, search } = request.nextUrl;
   const hostname = request.headers.get('host') || '';
 

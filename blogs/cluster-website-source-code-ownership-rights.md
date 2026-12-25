@@ -76,6 +76,76 @@ If you can clone the repo onto a fresh laptop and build it without calling the p
 
 ---
 
+## Verifying a Handover Actually Transferred Control
+
+*General information, not legal advice — have a professional review your own agreements.*
+
+"You own the code" is a claim about a contract. Owning the *running site* is a claim about
+accounts, and the two come apart constantly. A handover is complete only when you can
+rebuild and redeploy the site with no help from the agency.
+
+Run the rebuild test on a clean machine before you release final payment:
+
+```bash
+# 1. Clone from the repository YOU own, in an account YOU control
+git clone git@github.com:yourcompany/your-site.git && cd your-site
+
+# 2. Install and build from committed config alone
+npm ci
+cp .env.example .env.local      # must exist and list every required variable
+npm run build
+
+# 3. The real test: deploy it yourself, to infrastructure in your account
+npm run start
+```
+
+If any step needs a file emailed to you, an undocumented variable, or someone else's
+credentials, the handover is incomplete. The failure is usually `.env.example` — the repo
+builds locally for the agency because secrets live on their machine, and nobody notices
+until the relationship ends.
+
+### The accounts that must be in your name
+
+Code ownership is the easy half. Control is held in accounts, and the test for each is
+simple: *can you remove the agency's access without losing the asset?*
+
+| Asset | Must be registered to | Why it matters |
+| :--- | :--- | :--- |
+| Domain registrar | Your company | Whoever holds this holds the site |
+| DNS zone | Your company | Can redirect your traffic anywhere |
+| Git repository / org | Your company | The code itself |
+| Hosting (Vercel/AWS/etc.) | Your company | Billing and deploys |
+| Google Analytics property | Your company, Admin role | History is not portable |
+| Search Console property | Your company, Owner role | Verification and index controls |
+| Google Business Profile | Your company | Painful to recover |
+| CMS / database | Your company | Your content |
+| Email / DNS records | Your company | MX changes break mail |
+| Design source files | Your company | Figma ownership, not just view access |
+
+Agency accounts should be *added* to each of these as collaborators — never the other way
+round. An agency-owned Vercel project with you invited as a member is not ownership; it is
+a dependency.
+
+### What a complete handover contains
+
+- **Repository access** in your own organization, with full commit history — not a zip of
+  the final state. History is where the reasoning lives.
+- **`.env.example`** listing every variable with a description, and the real values
+  delivered through a password manager rather than email.
+- **A README that a new developer can follow** to run and deploy without contacting anyone.
+- **Infrastructure documentation**: where it deploys, which services it depends on, which
+  accounts own them.
+- **Third-party licences** transferred or listed, including any paid plugin, font, or
+  stock asset the site depends on, with renewal dates.
+- **A written confirmation** that no component is licensed to the agency rather than to you.
+
+That last item catches the genuine edge case: an agency's reusable internal framework or a
+font licensed to their studio. Both are legitimate for them to retain — but you need to
+know before launch, because discovering it later means replacing a dependency on a live
+site.
+
+---
+
 ## Frequently Asked Questions
 
 ### Is it normal for an agency to withhold source code until final payment?

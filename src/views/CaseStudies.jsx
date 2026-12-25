@@ -24,7 +24,7 @@ const rankurArchitectureSpecs = [
   {
     title: 'Single-Hop Edge Routing & 410 Hygiene',
     detail:
-      'Next.js middleware enforces non-WWW canonicalization, trailing-slash normalization, single-hop 301 redirects, and direct HTTP 410 Gone responses for retired URLs without redirect chains.',
+      'The Next.js 16 Proxy layer enforces non-WWW canonicalization, trailing-slash normalization, single-hop 301 redirects, and direct HTTP 410 Gone responses for retired URLs without redirect chains.',
   },
   {
     title: 'Hardened Security Headers & IP-Anonymized GA4',
@@ -215,7 +215,7 @@ export default function CaseStudies() {
               marginBottom: 'var(--space-3xl)',
             }}
           >
-            Rather than asking B2B SaaS buyers to trust slide decks, this site itself runs the exact Next.js 16 App Router architecture, edge redirect middleware, security headers, and automated CI/CD SEO build gates I deploy for client engagements. Open Chrome DevTools or run <code>curl -I https://rankursite.com</code> to verify every claim below.
+            Rather than asking B2B SaaS buyers to trust slide decks, this site itself runs the exact Next.js 16 App Router architecture, Proxy-layer redirect handling, security headers, and automated CI/CD SEO build gates I deploy for client engagements. Open Chrome DevTools or run <code>curl -I https://rankursite.com</code> to verify every claim below.
           </p>
 
           <div

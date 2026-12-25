@@ -91,6 +91,90 @@ Test both desktop and mobile after shipping: initial network transfer drops clea
 
 ---
 
+## A Facade That Loads the Widget Only on Intent
+
+The facade pattern replaces a 600KB always-on widget with a button that weighs almost
+nothing, then loads the real thing the first time someone shows intent. Visitors who
+never click — the large majority on a B2B marketing site — pay zero.
+
+```jsx
+// components/chat-facade.jsx
+'use client';
+import { useState, useEffect, useCallback } from 'react';
+
+export default function ChatFacade({ appId }) {
+  const [state, setState] = useState('idle');   // idle | loading | ready
+
+  const load = useCallback(() => {
+    if (state !== 'idle') return;
+    setState('loading');
+
+    const s = document.createElement('script');
+    s.src = `https://widget.example.com/${appId}.js`;
+    s.async = true;
+    s.onload = () => {
+      window.ChatWidget?.init({ appId, openOnLoad: true });
+      setState('ready');
+    };
+    s.onerror = () => setState('idle');        // allow a retry
+    document.body.appendChild(s);
+  }, [appId, state]);
+
+  // Warm it on intent signals, before the actual click
+  useEffect(() => {
+    if (state !== 'idle') return;
+    const onIdle = () => {
+      const btn = document.getElementById('chat-facade-btn');
+      btn?.addEventListener('mouseenter', load, { once: true });
+      btn?.addEventListener('touchstart', load, { once: true, passive: true });
+    };
+    const id = window.requestIdleCallback?.(onIdle) ?? setTimeout(onIdle, 2000);
+    return () => window.cancelIdleCallback?.(id);
+  }, [state, load]);
+
+  if (state === 'ready') return null;           // real widget owns the UI now
+
+  return (
+    <button
+      id="chat-facade-btn"
+      onClick={load}
+      aria-label="Open chat"
+      style={{ position: 'fixed', right: 20, bottom: 20, width: 56, height: 56,
+               borderRadius: '50%', border: 0, cursor: 'pointer' }}
+    >
+      {state === 'loading' ? '…' : '💬'}
+    </button>
+  );
+}
+```
+
+Two details make this work in practice. `mouseenter` and `touchstart` fire before the
+click completes, so the widget is usually already loading by the time the user finishes
+the gesture — the perceived delay is near zero. And `onerror` resetting to `idle` means a
+blocked or failed CDN leaves a working button rather than a dead one.
+
+### What this actually saves
+
+| Metric | Always-on widget | Facade |
+| :--- | :--- | :--- |
+| JS shipped to every visitor | Full vendor bundle | ~1KB inline button |
+| Main-thread blocking on load | Vendor init runs on every page | None until intent |
+| Third-party connections | Opened on every page view | Opened on click only |
+| Effect on INP | Competes with first interactions | None pre-click |
+| Functionality once opened | Identical | Identical |
+
+Measure your own widget before and after rather than trusting a generic figure — vendors
+differ by an order of magnitude. Block the widget's domain in Lighthouse
+(`--blocked-url-patterns="*widget.example.com*"`) to get the counterfactual, then compare
+total blocking time.
+
+If support insists on proactive messages, the compromise that preserves most of the gain
+is loading the real widget on `requestIdleCallback` *after* the page is interactive, on
+the specific templates where chat actually converts — usually pricing and contact, not
+the blog.
+
+---
+
 ## Frequently Asked Questions
 
 ### Do we lose leads by switching a chat bubble to click-to-load?

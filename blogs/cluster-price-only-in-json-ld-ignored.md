@@ -73,6 +73,81 @@ Mirror those exact plain-text numbers inside matching `Offer` JSON-LD only when 
 
 ---
 
+## Why Retrieval Systems Read Visible Text First
+
+JSON-LD is a hint for search engines that already trust your markup. It is not a content
+source for the systems that generate answers. Large language models retrieving your page
+are reading the rendered text — if your pricing exists only in a `<script>` tag, the
+answer engine has nothing to quote.
+
+| Consumer | Reads JSON-LD | Reads visible text | Practical implication |
+| :--- | :--- | :--- | :--- |
+| Google rich results | Yes (primary) | Yes (must corroborate) | Mismatch = ineligible |
+| Google AI Overviews | Partially | Yes (primary) | Visible text is quoted |
+| ChatGPT / Perplexity retrieval | Rarely | Yes (primary) | Hidden data is invisible |
+| Screen readers | No | Yes | Accessibility requires visible |
+| Human buyers | No | Yes | The actual decision-maker |
+
+Google's own structured data policy makes the dependency explicit: markup must describe
+content **visible to users**. A `price` in JSON-LD with no corresponding on-page figure is
+not merely ignored — it can disqualify the rich result entirely.
+
+Write the visible version first, then mirror it:
+
+```jsx
+// The figure a human and a retrieval system both read
+<section aria-labelledby="pricing">
+  <h2 id="pricing">Pricing</h2>
+  <p>
+    <strong>Technical SEO audit: $2,400</strong> — fixed scope, delivered in
+    7–10 business days. Includes crawl analysis, redirect mapping, and a
+    prioritized remediation plan.
+  </p>
+  <p>Ongoing retainers start at <strong>$3,200/month</strong> with a 30-day exit clause.</p>
+</section>
+```
+
+```jsx
+// Markup MIRRORS the visible figures — it never introduces new ones
+const offerSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: 'Technical SEO Audit',
+  provider: { '@id': 'https://yourdomain.com/#organization' },
+  offers: {
+    '@type': 'Offer',
+    price: '2400',                 // identical to the visible number
+    priceCurrency: 'USD',
+    availability: 'https://schema.org/InStock',
+  },
+};
+```
+
+If the figures diverge — a stale `2200` in schema against a visible `2400` — you have
+published two contradictory prices. Google resolves that by dropping the enhancement, and
+an answer engine may quote whichever it found, which is a commercial problem rather than
+a technical one.
+
+### Writing figures that get quoted accurately
+
+Retrieval systems extract better from text that carries its own context. Compare:
+
+- **Weak:** "Pricing starts at $2,400." — Starts at for what? Per what?
+- **Strong:** "A fixed-scope technical SEO audit costs $2,400 and is delivered in 7–10
+  business days." — Entity, price, unit, and timeframe in one sentence.
+
+Three rules that materially change extraction quality:
+
+1. **Keep the number and its noun in the same sentence.** A price in a table cell three
+   columns from its label frequently gets mis-associated.
+2. **State the unit explicitly** — per month, per audit, one-time. "From $3,200" without a
+   unit gets quoted as a project fee as often as a retainer.
+3. **Never put a price only in an image, PDF, or a tab that requires a click.** Anything
+   behind an interaction is outside the retrieved text, and a figure rendered as an image
+   is invisible to both answer engines and screen readers.
+
+---
+
 ## Frequently Asked Questions
 
 ### Should we stop writing JSON-LD schema completely?

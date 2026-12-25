@@ -229,6 +229,15 @@ async function generateSitemap() {
   fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), generateIndexXml(masterSitemaps));
   console.log(`✓ Generated master public/sitemap.xml index pointing to 4 clean authoritative sitemaps`);
 
+  // 6. Emit canonical URL count so page copy cites a generated figure instead of a
+  // hardcoded one. This claim has gone stale three times; deriving it removes the trap.
+  const statsPath = path.resolve(__dirname, '../src/data/sitemap-stats.json');
+  fs.writeFileSync(
+    statsPath,
+    JSON.stringify({ canonicalUrlCount: allValidUrls.length }, null, 2) + '\n'
+  );
+  console.log(`✓ Generated src/data/sitemap-stats.json (canonicalUrlCount: ${allValidUrls.length})`);
+
   // 6. Update public/urls.txt with verified indexable URLs
   fs.writeFileSync(path.join(publicDir, 'urls.txt'), allValidUrls.join('\n') + '\n');
   console.log(`✓ Updated public/urls.txt with ${allValidUrls.length} valid canonical URLs`);

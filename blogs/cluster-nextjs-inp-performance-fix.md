@@ -76,6 +76,97 @@ Re-test mobile INP in Chrome DevTools Performance trace after removing just the 
 
 ---
 
+## Finding the Handler That Blocks the Main Thread
+
+INP measures the worst interaction a real user had, so lab averages hide it. You need the
+field attribution — which element, which phase, how long — and the `web-vitals` library
+reports all three.
+
+```jsx
+// app/vitals.jsx
+'use client';
+import { useEffect } from 'react';
+
+export default function Vitals() {
+  useEffect(() => {
+    import('web-vitals/attribution').then(({ onINP }) => {
+      onINP(
+        ({ value, attribution }) => {
+          if (value < 200) return;  // only report the ones that matter
+          console.warn('[INP]', Math.round(value), 'ms', {
+            target: attribution.interactionTarget,
+            type: attribution.interactionType,
+            input: Math.round(attribution.inputDelay),
+            processing: Math.round(attribution.processingDuration),
+            presentation: Math.round(attribution.presentationDelay),
+          });
+          navigator.sendBeacon?.('/api/vitals', JSON.stringify({ value, attribution }));
+        },
+        { reportAllChanges: false }
+      );
+    });
+  }, []);
+  return null;
+}
+```
+
+The three phases point at three different fixes — this is the part that saves guesswork:
+
+| Dominant phase | Meaning | Fix |
+| :--- | :--- | :--- |
+| **Input delay** | Main thread already busy when the user clicked | Defer third-party scripts; break up hydration |
+| **Processing** | Your event handler itself is slow | Memoize, virtualize lists, move work off-thread |
+| **Presentation** | Render/paint after the handler | Reduce DOM size; avoid layout thrash in the handler |
+
+High input delay is almost always *other people's* JavaScript. High processing time is
+yours.
+
+The structural fix in App Router is shrinking what hydrates at all. A page that renders
+as a Server Component ships no handler to block:
+
+```jsx
+// Before: whole page is a Client Component, everything hydrates
+'use client';
+export default function Page({ data }) { /* ...entire page... */ }
+```
+
+```jsx
+// After: page stays a Server Component; only the interactive island is a client one
+import FilterControls from './filter-controls';   // 'use client' lives HERE, scoped
+
+export default async function Page() {
+  const data = await getData();
+  return (
+    <>
+      <article>{/* static content — zero JS */}</article>
+      <FilterControls initial={data.filters} />
+    </>
+  );
+}
+```
+
+For genuinely heavy handlers, yield to the browser so a long task cannot swallow the next
+interaction:
+
+```js
+async function handleHeavyFilter(items) {
+  const out = [];
+  for (let i = 0; i < items.length; i++) {
+    out.push(expensiveTransform(items[i]));
+    // Give the main thread a breath every 50 items
+    if (i % 50 === 0) await new Promise((r) => setTimeout(r, 0));
+  }
+  return out;
+}
+```
+
+Measure on a throttled mid-range device, not a developer laptop — CPU throttling at 4×
+in DevTools is roughly representative of the phones where INP actually fails. Chasing a
+lab score on desktop while field INP stays red is the most common way teams spend a week
+and move nothing.
+
+---
+
 ## Frequently Asked Questions
 
 ### Why can Lighthouse look okay while Search Console fails INP?

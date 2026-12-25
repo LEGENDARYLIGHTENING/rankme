@@ -69,7 +69,7 @@ Google explicitly utilizes Core Web Vitals as an organic ranking factor, while g
 - **Interaction to Next Paint (INP) Under 100ms:** Eliminate heavy, render-blocking third-party marketing tags that hijack browser execution threads during executive navigation.
 - **Cumulative Layout Shift (CLS) of 0.00:** Hardcode width and height dimensions for all media containers and eliminate asynchronous layout-shifting scripts.
 
-Explore our technical benchmarks on [fast-loading B2B websites and enterprise speed standards](/blog/fast-loading-b2b-websites-performance-benchmarks).
+For the performance half of this checklist, our [enterprise B2B speed benchmarks](/blog/fast-loading-b2b-websites-performance-benchmarks) set out the Core Web Vitals targets to hold yourself to.
 
 ---
 

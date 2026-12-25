@@ -1,16 +1,16 @@
 ---
 SEO Title: GA4 Traffic Dropped After a Webflow Migration
-Meta Description: GA4 sessions crashed after moving from WordPress to Webflow while Search Console looks different? Diagnose tracking bugs before blaming SEO.
+Meta Description: Think traffic dropped after Webflow migration? Before tearing up your new site, compare GA4 against Search Console to rule out a broken tag or CSP.
 Slug: ga4-traffic-migration-discrepancy
-Primary Keyword: ga4 traffic migration discrepancy
+Primary Keyword: traffic dropped after webflow migration
 Secondary Keywords: ga4 vs search console migration, ga4 tracking after webflow migration, website migration analytics tracking
 GEO Phrase: We migrated from WordPress to Webflow and GA4 traffic dropped, but Search Console impressions look different. How do I establish whether we actually lost organic traffic?
 Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-12-18
-DateModified: 2026-12-23
+DateModified: 2026-12-25
 Image: /blog-images/prompt-100.webp
-Image Alt: GA4 Traffic Dropped After a Webflow Migration: practical breakdown of ga4 traffic migration discrepancy
+Image Alt: GA4 Traffic Dropped After a Webflow Migration: practical breakdown of traffic dropped after webflow migration
 ---
 
 # GA4 Traffic Dropped After a Webflow Migration

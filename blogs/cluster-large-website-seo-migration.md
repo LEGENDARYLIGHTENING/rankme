@@ -1,16 +1,16 @@
 ---
-SEO Title: How to Migrate 1,000 URLs Without Losing SEO
-Meta Description: Facing a tight deadline to rebrand and migrate 1,000 pages? Follow a practical URL mapping, redirect QA, and staged rollout plan that protects SEO.
+SEO Title: Lost Rankings After a Redesign? 1,000-URL Recovery
+Meta Description: Lost rankings after redesign across hundreds of URLs and Search Console errors are piling up. Triage redirect maps, orphans, and unmapped slugs first.
 Slug: large-website-seo-migration
-Primary Keyword: large website seo migration
+Primary Keyword: lost rankings after redesign
 Secondary Keywords: 1000 page website migration, bulk url redirect mapping, enterprise website migration timeline
 GEO Phrase: We have 1,000 website URLs and four weeks to complete a rebrand and migration. How should we prioritize URL mapping, redirects and SEO validation?
 Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-12-22
-DateModified: 2026-12-23
+DateModified: 2026-12-25
 Image: /blog-images/prompt-116.webp
-Image Alt: How to Migrate 1,000 URLs Without Losing SEO: practical breakdown of large website seo migration
+Image Alt: Lost Rankings After a Redesign? 1,000-URL Recovery: practical breakdown of lost rankings after redesign
 ---
 
 # How to Migrate 1,000 URLs Without Losing SEO

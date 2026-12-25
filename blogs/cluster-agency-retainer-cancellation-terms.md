@@ -77,6 +77,66 @@ Before sending that notice, log into your registrar, Cloudflare, Vercel/hosting,
 
 ---
 
+## The Exit Path, Written Down Before You Need It
+
+*General information, not legal advice — have a professional review your own agreements.*
+
+Every retainer discussion focuses on what the agency will deliver. The clause that
+determines your actual risk is what happens when you stop — and it is almost always
+skimmed.
+
+| Clause | Reasonable | Watch for |
+| :--- | :--- | :--- |
+| Notice period | 30 days, either side | 90 days, or client-only notice |
+| Initial term | Month-to-month, or 3 months | 12-month lock with no exit |
+| Auto-renewal | Renews monthly after term | Auto-renews for another full year |
+| Renewal notice | They remind you before renewal | Renewal window you must remember |
+| Unused hours | Roll over, or are refunded | Forfeited, with hours unspecified |
+| Deliverable ownership | Transfers as produced | Transfers only on "full payment of all sums" |
+| Account access | Yours throughout | Agency-owned accounts you are invited to |
+| Exit assistance | Defined handover window included | Billed separately at a premium rate |
+| Pause option | Documented reduced-rate pause | No pause — cancel or keep paying |
+
+Two of these do most of the damage. An ownership clause conditioned on "all sums due under
+this agreement" can mean a billing dispute freezes your access to your own site. And an
+auto-renewal with a narrow notice window renews quietly while you are busy.
+
+### Questions to resolve before signing
+
+Ask these in writing, and keep the answers with the contract:
+
+1. **If we cancel in month four, what do we keep?** The answer should be everything
+   produced, unconditionally.
+2. **Who owns the hosting, analytics, and ad accounts?** If the answer is the agency, ask
+   for them to be transferred before the first invoice.
+3. **What does the handover include, and is it billed?** A defined window — typically two
+   to four weeks — should be part of the retainer, not an extra.
+4. **What is actually delivered monthly?** "Ongoing SEO" is not a deliverable. Named
+   outputs with a cadence are.
+5. **Can we pause instead of cancel?** Seasonal businesses in particular should have this
+   in writing rather than negotiating it under pressure.
+
+### A clean exit sequence
+
+When you do leave, order matters — secure access before giving notice, not after:
+
+1. **Audit access first.** Confirm you hold Owner/Admin on the registrar, DNS, repo,
+   hosting, Analytics, and Search Console. Fix anything you do not own *before* step 2.
+2. **Give notice in writing**, citing the clause and stating the effective date explicitly.
+3. **Request the handover package**: repo access with history, environment variables via a
+   password manager, infrastructure documentation, and any third-party licences.
+4. **Run the rebuild test** — clone, install, build, deploy yourself on a clean machine —
+   while the agency is still contractually obliged to help.
+5. **Remove their access last**, after that test passes, not on the notice date.
+6. **Settle final invoices promptly.** Where ownership is payment-conditioned, an unpaid
+   balance is leverage over your own assets.
+
+The single most useful habit: treat step 1 as something you verify at the *start* of the
+relationship. An access audit in month one is a five-minute conversation; in month twelve,
+during a cancellation, it is a negotiation.
+
+---
+
 ## Frequently Asked Questions
 
 ### Why do agencies insist on 6- to 12-month minimums?

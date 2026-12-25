@@ -1,0 +1,2432 @@
+[
+ {
+  "orphan": "hubspot-cms-vs-wordpress-b2b",
+  "file": "cluster-hubspot-cms-vs-wordpress-b2b.md",
+  "category": "website-strategy",
+  "primaryKeyword": "hubspot cms vs wordpress b2b",
+  "words": 576,
+  "donorCandidates": [
+   {
+    "slug": "trailing-slash-wordpress-migration-seo",
+    "file": "cluster-trailing-slash-wordpress-migration-seo.md",
+    "cat": "website-strategy",
+    "inbound": 8,
+    "words": 697,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "react-vs-wordpress-b2b",
+    "file": "pillar-react-vs-wordpress-b2b.md",
+    "cat": "website-strategy",
+    "inbound": 5,
+    "words": 1438,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "wordpress-to-nextjs-seo-risk",
+    "file": "cluster-wordpress-to-nextjs-seo-risk.md",
+    "cat": "website-strategy",
+    "inbound": 1,
+    "words": 720,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-domain-migration-checklist",
+    "file": "cluster-nextjs-domain-migration-checklist.md",
+    "cat": "website-strategy",
+    "inbound": 16,
+    "words": 921,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "wordpress-vs-webflow-b2b-lead-gen",
+  "file": "cluster-wordpress-vs-webflow-b2b-lead-gen.md",
+  "category": "conversions-leads",
+  "primaryKeyword": "wordpress vs webflow b2b lead gen",
+  "words": 566,
+  "donorCandidates": [
+   {
+    "slug": "b2b-demo-requests-fail-attended-meetings-599",
+    "file": "blog_599_new.md",
+    "cat": "conversions-leads",
+    "inbound": 13,
+    "words": 1776,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "why-saas-website-not-converting",
+    "file": "blog_08.md",
+    "cat": "conversions-leads",
+    "inbound": 6,
+    "words": 1514,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "high-converting-b2b-hero-section-2026-334",
+    "file": "blog_334_new.md",
+    "cat": "conversions-leads",
+    "inbound": 5,
+    "words": 1350,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "b2b-pricing-page-bounces-high-intent-buyers-332",
+    "file": "blog_332_new.md",
+    "cat": "conversions-leads",
+    "inbound": 4,
+    "words": 1425,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "ga4-not-tracking-nextjs-route-changes",
+  "file": "cluster-ga4-not-tracking-nextjs-route-changes.md",
+  "category": "tech-speed",
+  "primaryKeyword": "ga4 next.js route changes",
+  "words": 374,
+  "donorCandidates": [
+   {
+    "slug": "nextjs-csr-seo-problems",
+    "file": "cluster-nextjs-csr-seo-problems.md",
+    "cat": "tech-speed",
+    "inbound": 18,
+    "words": 1020,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-inp-performance-fix",
+    "file": "cluster-nextjs-inp-performance-fix.md",
+    "cat": "tech-speed",
+    "inbound": 2,
+    "words": 468,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-locale-routing-seo",
+    "file": "cluster-nextjs-locale-routing-seo.md",
+    "cat": "tech-speed",
+    "inbound": 1,
+    "words": 411,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-middleware-redirect-loops",
+    "file": "cluster-nextjs-middleware-redirect-loops.md",
+    "cat": "tech-speed",
+    "inbound": 1,
+    "words": 350,
+    "overlap": 2,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "linkedin-lead-generation-saas-2026",
+  "file": "blog_05.md",
+  "category": "founder-led-marketing",
+  "primaryKeyword": "linkedin lead generation for saas",
+  "words": 1411,
+  "donorCandidates": [
+   {
+    "slug": "optimizing-linkedin-content-ai-scraping-citation",
+    "file": "blog_17.md",
+    "cat": "founder-led-marketing",
+    "inbound": 1,
+    "words": 1522,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "full-funnel-organic-lead-generation-system-b2b",
+    "file": "blog_35.md",
+    "cat": "organic-lead-generation",
+    "inbound": 5,
+    "words": 1642,
+    "overlap": 2,
+    "sameCat": false
+   },
+   {
+    "slug": "geo-optimization-saas-ai-search-2026",
+    "file": "blog_04.md",
+    "cat": "seo-ai-search",
+    "inbound": 2,
+    "words": 1755,
+    "overlap": 2,
+    "sameCat": false
+   },
+   {
+    "slug": "b2b-saas-website-redesign-cost-2026",
+    "file": "blog_06.md",
+    "cat": "cost-roi",
+    "inbound": 2,
+    "words": 1383,
+    "overlap": 2,
+    "sameCat": false
+   }
+  ]
+ },
+ {
+  "orphan": "saas-organic-growth-strategies-2026",
+  "file": "blog_07.md",
+  "category": "saas-tech-startups",
+  "primaryKeyword": "SaaS organic growth strategies 2026",
+  "words": 1483,
+  "donorCandidates": [
+   {
+    "slug": "b2b-saas-content-for-ai-search",
+    "file": "cluster-b2b-saas-content-for-ai-search.md",
+    "cat": "saas-tech-startups",
+    "inbound": 4,
+    "words": 622,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "hire-saas-seo-expert",
+    "file": "blog_02.md",
+    "cat": "saas-tech-startups",
+    "inbound": 2,
+    "words": 1317,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "saas-website-development-agency-us",
+    "file": "blog_01.md",
+    "cat": "saas-tech-startups",
+    "inbound": 1,
+    "words": 698,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "custom-react-website-saas-startup",
+    "file": "blog_03.md",
+    "cat": "saas-tech-startups",
+    "inbound": 1,
+    "words": 1846,
+    "overlap": 1,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "increase-saas-demo-requests-seo",
+  "file": "blog_09.md",
+  "category": "conversions-leads",
+  "primaryKeyword": "increase saas demo requests seo",
+  "words": 1304,
+  "donorCandidates": [
+   {
+    "slug": "b2b-demo-requests-fail-attended-meetings-599",
+    "file": "blog_599_new.md",
+    "cat": "conversions-leads",
+    "inbound": 13,
+    "words": 1776,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "saas-demo-no-show-reduction",
+    "file": "cluster-saas-demo-no-show-reduction.md",
+    "cat": "conversions-leads",
+    "inbound": 1,
+    "words": 449,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "why-saas-website-not-converting",
+    "file": "blog_08.md",
+    "cat": "conversions-leads",
+    "inbound": 6,
+    "words": 1514,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "saas-homepage-messaging-clarity",
+    "file": "cluster-saas-homepage-messaging-clarity.md",
+    "cat": "conversions-leads",
+    "inbound": 3,
+    "words": 434,
+    "overlap": 1,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "comparison-seo-vs-geo-vs-paid-international-b2b",
+  "file": "blog_21.md",
+  "category": "seo-ai-search",
+  "primaryKeyword": "SEO vs GEO B2B comparison",
+  "words": 1932,
+  "donorCandidates": [
+   {
+    "slug": "ga4-traffic-migration-discrepancy",
+    "file": "cluster-ga4-traffic-migration-discrepancy.md",
+    "cat": "seo-ai-search",
+    "inbound": 9,
+    "words": 848,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "cloudflare-blocking-chatgpt-crawlers",
+    "file": "cluster-cloudflare-blocking-chatgpt-crawlers.md",
+    "cat": "seo-ai-search",
+    "inbound": 8,
+    "words": 637,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "schema-markup-b2b-product-service-pages",
+    "file": "blog_104_new.md",
+    "cat": "seo-ai-search",
+    "inbound": 8,
+    "words": 2653,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "monitoring-ai-search-mentions-b2b-brand",
+    "file": "blog_25.md",
+    "cat": "seo-ai-search",
+    "inbound": 7,
+    "words": 1754,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "geo-roadmap-saas-companies",
+  "file": "blog_23.md",
+  "category": "seo-ai-search",
+  "primaryKeyword": "GEO roadmap SaaS",
+  "words": 1585,
+  "donorCandidates": [
+   {
+    "slug": "saas-website-trust-signals",
+    "file": "cluster-saas-website-trust-signals.md",
+    "cat": "seo-ai-search",
+    "inbound": 5,
+    "words": 427,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "geo-optimization-saas-ai-search-2026",
+    "file": "blog_04.md",
+    "cat": "seo-ai-search",
+    "inbound": 2,
+    "words": 1755,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "ga4-traffic-migration-discrepancy",
+    "file": "cluster-ga4-traffic-migration-discrepancy.md",
+    "cat": "seo-ai-search",
+    "inbound": 9,
+    "words": 848,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "cloudflare-blocking-chatgpt-crawlers",
+    "file": "cluster-cloudflare-blocking-chatgpt-crawlers.md",
+    "cat": "seo-ai-search",
+    "inbound": 8,
+    "words": 637,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "integrating-geo-overall-b2b-growth-strategy",
+  "file": "blog_26.md",
+  "category": "seo-ai-search",
+  "primaryKeyword": "integrate GEO B2B growth",
+  "words": 1727,
+  "donorCandidates": [
+   {
+    "slug": "b2b-seo-strategy-rank-high-intent-buyer-keywords",
+    "file": "blog_91_new.md",
+    "cat": "seo-ai-search",
+    "inbound": 3,
+    "words": 1599,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "ga4-traffic-migration-discrepancy",
+    "file": "cluster-ga4-traffic-migration-discrepancy.md",
+    "cat": "seo-ai-search",
+    "inbound": 9,
+    "words": 848,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "cloudflare-blocking-chatgpt-crawlers",
+    "file": "cluster-cloudflare-blocking-chatgpt-crawlers.md",
+    "cat": "seo-ai-search",
+    "inbound": 8,
+    "words": 637,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "schema-markup-b2b-product-service-pages",
+    "file": "blog_104_new.md",
+    "cat": "seo-ai-search",
+    "inbound": 8,
+    "words": 2653,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "organic-lead-generation-strategies-b2b-international-markets",
+  "file": "blog_27.md",
+  "category": "seo-ai-search",
+  "primaryKeyword": "international B2B organic lead generation",
+  "words": 1586,
+  "donorCandidates": [
+   {
+    "slug": "ai-overviews-b2b-click-through-rate-strategies",
+    "file": "blog_18.md",
+    "cat": "seo-ai-search",
+    "inbound": 3,
+    "words": 1775,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "ga4-traffic-migration-discrepancy",
+    "file": "cluster-ga4-traffic-migration-discrepancy.md",
+    "cat": "seo-ai-search",
+    "inbound": 9,
+    "words": 848,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "cloudflare-blocking-chatgpt-crawlers",
+    "file": "cluster-cloudflare-blocking-chatgpt-crawlers.md",
+    "cat": "seo-ai-search",
+    "inbound": 8,
+    "words": 637,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "schema-markup-b2b-product-service-pages",
+    "file": "blog_104_new.md",
+    "cat": "seo-ai-search",
+    "inbound": 8,
+    "words": 2653,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "rfq-generation-content-strategies-b2b-manufacturers",
+  "file": "blog_29.md",
+  "category": "b2b-manufacturers-exporters",
+  "primaryKeyword": "manufacturing rfq generation",
+  "words": 593,
+  "donorCandidates": [
+   {
+    "slug": "seo-industrial-product-pages-drive-rfqs",
+    "file": "blog_97_new.md",
+    "cat": "b2b-manufacturers-exporters",
+    "inbound": 1,
+    "words": 1219,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "full-funnel-organic-lead-generation-system-b2b",
+    "file": "blog_35.md",
+    "cat": "organic-lead-generation",
+    "inbound": 5,
+    "words": 1642,
+    "overlap": 1,
+    "sameCat": false
+   },
+   {
+    "slug": "b2b-saas-content-for-ai-search",
+    "file": "cluster-b2b-saas-content-for-ai-search.md",
+    "cat": "saas-tech-startups",
+    "inbound": 4,
+    "words": 622,
+    "overlap": 1,
+    "sameCat": false
+   },
+   {
+    "slug": "ai-overviews-b2b-click-through-rate-strategies",
+    "file": "blog_18.md",
+    "cat": "seo-ai-search",
+    "inbound": 3,
+    "words": 1775,
+    "overlap": 1,
+    "sameCat": false
+   }
+  ]
+ },
+ {
+  "orphan": "international-b2b-lead-nurturing-organic-channels",
+  "file": "blog_30.md",
+  "category": "organic-lead-generation",
+  "primaryKeyword": "international B2B lead nurturing",
+  "words": 1625,
+  "donorCandidates": [
+   {
+    "slug": "full-funnel-organic-lead-generation-system-b2b",
+    "file": "blog_35.md",
+    "cat": "organic-lead-generation",
+    "inbound": 5,
+    "words": 1642,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "high-intent-keyword-targeting-b2b-organic-leads",
+    "file": "blog_36.md",
+    "cat": "organic-lead-generation",
+    "inbound": 5,
+    "words": 1682,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "why-business-websites-get-zero-leads",
+    "file": "pillar-why-business-websites-get-zero-leads.md",
+    "cat": "organic-lead-generation",
+    "inbound": 9,
+    "words": 1396,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "signs-website-losing-deals",
+    "file": "pillar-signs-website-losing-deals.md",
+    "cat": "organic-lead-generation",
+    "inbound": 2,
+    "words": 1241,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "gated-vs-ungated-content-b2b-lead-generation",
+  "file": "blog_32.md",
+  "category": "organic-lead-generation",
+  "primaryKeyword": "gated content B2B leads",
+  "words": 1666,
+  "donorCandidates": [
+   {
+    "slug": "full-funnel-organic-lead-generation-system-b2b",
+    "file": "blog_35.md",
+    "cat": "organic-lead-generation",
+    "inbound": 5,
+    "words": 1642,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "why-business-websites-get-zero-leads",
+    "file": "pillar-why-business-websites-get-zero-leads.md",
+    "cat": "organic-lead-generation",
+    "inbound": 9,
+    "words": 1396,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "high-intent-keyword-targeting-b2b-organic-leads",
+    "file": "blog_36.md",
+    "cat": "organic-lead-generation",
+    "inbound": 5,
+    "words": 1682,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "signs-website-losing-deals",
+    "file": "pillar-signs-website-losing-deals.md",
+    "cat": "organic-lead-generation",
+    "inbound": 2,
+    "words": 1241,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "content-syndication-strategies-b2b-lead-generation",
+  "file": "blog_33.md",
+  "category": "organic-lead-generation",
+  "primaryKeyword": "B2B content syndication",
+  "words": 1621,
+  "donorCandidates": [
+   {
+    "slug": "full-funnel-organic-lead-generation-system-b2b",
+    "file": "blog_35.md",
+    "cat": "organic-lead-generation",
+    "inbound": 5,
+    "words": 1642,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "why-business-websites-get-zero-leads",
+    "file": "pillar-why-business-websites-get-zero-leads.md",
+    "cat": "organic-lead-generation",
+    "inbound": 9,
+    "words": 1396,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "high-intent-keyword-targeting-b2b-organic-leads",
+    "file": "blog_36.md",
+    "cat": "organic-lead-generation",
+    "inbound": 5,
+    "words": 1682,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "signs-website-losing-deals",
+    "file": "pillar-signs-website-losing-deals.md",
+    "cat": "organic-lead-generation",
+    "inbound": 2,
+    "words": 1241,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "case-study-organic-b2b-lead-generation-action",
+  "file": "blog_34.md",
+  "category": "case-studies",
+  "primaryKeyword": "B2B organic leads case study",
+  "words": 1361,
+  "donorCandidates": [
+   {
+    "slug": "geo-case-study-b2b-brand-dominated-perplexity-results",
+    "file": "blog_14.md",
+    "cat": "case-studies",
+    "inbound": 8,
+    "words": 649,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "anatomy-high-margin-b2b-case-study-page-335",
+    "file": "blog_335_new.md",
+    "cat": "case-studies",
+    "inbound": 3,
+    "words": 1281,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "full-funnel-organic-lead-generation-system-b2b",
+    "file": "blog_35.md",
+    "cat": "organic-lead-generation",
+    "inbound": 5,
+    "words": 1642,
+    "overlap": 3,
+    "sameCat": false
+   },
+   {
+    "slug": "high-intent-keyword-targeting-b2b-organic-leads",
+    "file": "blog_36.md",
+    "cat": "organic-lead-generation",
+    "inbound": 5,
+    "words": 1682,
+    "overlap": 2,
+    "sameCat": false
+   }
+  ]
+ },
+ {
+  "orphan": "building-b2b-referral-engine-without-paid-ads",
+  "file": "blog_38.md",
+  "category": "organic-lead-generation",
+  "primaryKeyword": "B2B referral engine",
+  "words": 1640,
+  "donorCandidates": [
+   {
+    "slug": "why-business-websites-get-zero-leads",
+    "file": "pillar-why-business-websites-get-zero-leads.md",
+    "cat": "organic-lead-generation",
+    "inbound": 9,
+    "words": 1396,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "full-funnel-organic-lead-generation-system-b2b",
+    "file": "blog_35.md",
+    "cat": "organic-lead-generation",
+    "inbound": 5,
+    "words": 1642,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "high-intent-keyword-targeting-b2b-organic-leads",
+    "file": "blog_36.md",
+    "cat": "organic-lead-generation",
+    "inbound": 5,
+    "words": 1682,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "signs-website-losing-deals",
+    "file": "pillar-signs-website-losing-deals.md",
+    "cat": "organic-lead-generation",
+    "inbound": 2,
+    "words": 1241,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "webinars-b2b-organic-lead-channel",
+  "file": "blog_39.md",
+  "category": "organic-lead-generation",
+  "primaryKeyword": "B2B webinar lead generation",
+  "words": 1512,
+  "donorCandidates": [
+   {
+    "slug": "full-funnel-organic-lead-generation-system-b2b",
+    "file": "blog_35.md",
+    "cat": "organic-lead-generation",
+    "inbound": 5,
+    "words": 1642,
+    "overlap": 3,
+    "sameCat": true
+   },
+   {
+    "slug": "high-intent-keyword-targeting-b2b-organic-leads",
+    "file": "blog_36.md",
+    "cat": "organic-lead-generation",
+    "inbound": 5,
+    "words": 1682,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "why-business-websites-get-zero-leads",
+    "file": "pillar-why-business-websites-get-zero-leads.md",
+    "cat": "organic-lead-generation",
+    "inbound": 9,
+    "words": 1396,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "signs-website-losing-deals",
+    "file": "pillar-signs-website-losing-deals.md",
+    "cat": "organic-lead-generation",
+    "inbound": 2,
+    "words": 1241,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "partnership-co-marketing-organic-b2b-leads",
+  "file": "blog_42.md",
+  "category": "organic-lead-generation",
+  "primaryKeyword": "B2B co-marketing partnerships",
+  "words": 1477,
+  "donorCandidates": [
+   {
+    "slug": "high-intent-keyword-targeting-b2b-organic-leads",
+    "file": "blog_36.md",
+    "cat": "organic-lead-generation",
+    "inbound": 5,
+    "words": 1682,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "why-business-websites-get-zero-leads",
+    "file": "pillar-why-business-websites-get-zero-leads.md",
+    "cat": "organic-lead-generation",
+    "inbound": 9,
+    "words": 1396,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "full-funnel-organic-lead-generation-system-b2b",
+    "file": "blog_35.md",
+    "cat": "organic-lead-generation",
+    "inbound": 5,
+    "words": 1642,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "signs-website-losing-deals",
+    "file": "pillar-signs-website-losing-deals.md",
+    "cat": "organic-lead-generation",
+    "inbound": 2,
+    "words": 1241,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "using-case-studies-as-lead-generation-asset",
+  "file": "blog_43.md",
+  "category": "organic-lead-generation",
+  "primaryKeyword": "case study lead generation B2B",
+  "words": 1669,
+  "donorCandidates": [
+   {
+    "slug": "full-funnel-organic-lead-generation-system-b2b",
+    "file": "blog_35.md",
+    "cat": "organic-lead-generation",
+    "inbound": 5,
+    "words": 1642,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "why-business-websites-get-zero-leads",
+    "file": "pillar-why-business-websites-get-zero-leads.md",
+    "cat": "organic-lead-generation",
+    "inbound": 9,
+    "words": 1396,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "high-intent-keyword-targeting-b2b-organic-leads",
+    "file": "blog_36.md",
+    "cat": "organic-lead-generation",
+    "inbound": 5,
+    "words": 1682,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "signs-website-losing-deals",
+    "file": "pillar-signs-website-losing-deals.md",
+    "cat": "organic-lead-generation",
+    "inbound": 2,
+    "words": 1241,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "organic-lead-generation-long-b2b-sales-cycles",
+  "file": "blog_45.md",
+  "category": "organic-lead-generation",
+  "primaryKeyword": "organic lead generation long sales cycles",
+  "words": 1568,
+  "donorCandidates": [
+   {
+    "slug": "full-funnel-organic-lead-generation-system-b2b",
+    "file": "blog_35.md",
+    "cat": "organic-lead-generation",
+    "inbound": 5,
+    "words": 1642,
+    "overlap": 3,
+    "sameCat": true
+   },
+   {
+    "slug": "high-intent-keyword-targeting-b2b-organic-leads",
+    "file": "blog_36.md",
+    "cat": "organic-lead-generation",
+    "inbound": 5,
+    "words": 1682,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "why-business-websites-get-zero-leads",
+    "file": "pillar-why-business-websites-get-zero-leads.md",
+    "cat": "organic-lead-generation",
+    "inbound": 9,
+    "words": 1396,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "signs-website-losing-deals",
+    "file": "pillar-signs-website-losing-deals.md",
+    "cat": "organic-lead-generation",
+    "inbound": 2,
+    "words": 1241,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "nextjs-dynamic-routes-404-seo",
+  "file": "cluster-nextjs-dynamic-routes-404-seo.md",
+  "category": "tech-speed",
+  "primaryKeyword": "next.js dynamic routes 404",
+  "words": 368,
+  "donorCandidates": [
+   {
+    "slug": "nextjs-csr-seo-problems",
+    "file": "cluster-nextjs-csr-seo-problems.md",
+    "cat": "tech-speed",
+    "inbound": 18,
+    "words": 1020,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-inp-performance-fix",
+    "file": "cluster-nextjs-inp-performance-fix.md",
+    "cat": "tech-speed",
+    "inbound": 2,
+    "words": 468,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-locale-routing-seo",
+    "file": "cluster-nextjs-locale-routing-seo.md",
+    "cat": "tech-speed",
+    "inbound": 1,
+    "words": 411,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-middleware-redirect-loops",
+    "file": "cluster-nextjs-middleware-redirect-loops.md",
+    "cat": "tech-speed",
+    "inbound": 1,
+    "words": 350,
+    "overlap": 2,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "cloudflare-pages-vs-vercel-nextjs",
+  "file": "cluster-cloudflare-pages-vs-vercel-nextjs.md",
+  "category": "tech-speed",
+  "primaryKeyword": "cloudflare vs vercel next.js",
+  "words": 406,
+  "donorCandidates": [
+   {
+    "slug": "nextjs-csr-seo-problems",
+    "file": "cluster-nextjs-csr-seo-problems.md",
+    "cat": "tech-speed",
+    "inbound": 18,
+    "words": 1020,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-inp-performance-fix",
+    "file": "cluster-nextjs-inp-performance-fix.md",
+    "cat": "tech-speed",
+    "inbound": 2,
+    "words": 468,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-locale-routing-seo",
+    "file": "cluster-nextjs-locale-routing-seo.md",
+    "cat": "tech-speed",
+    "inbound": 1,
+    "words": 411,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-middleware-redirect-loops",
+    "file": "cluster-nextjs-middleware-redirect-loops.md",
+    "cat": "tech-speed",
+    "inbound": 1,
+    "words": 350,
+    "overlap": 2,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "cls-font-loading-layout-shift",
+  "file": "cluster-cls-font-loading-layout-shift.md",
+  "category": "tech-speed",
+  "primaryKeyword": "cls font loading layout shift",
+  "words": 479,
+  "donorCandidates": [
+   {
+    "slug": "nextjs-csr-seo-problems",
+    "file": "cluster-nextjs-csr-seo-problems.md",
+    "cat": "tech-speed",
+    "inbound": 18,
+    "words": 1020,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "wordpress-plugin-bloat-performance",
+    "file": "cluster-wordpress-plugin-bloat-performance.md",
+    "cat": "tech-speed",
+    "inbound": 5,
+    "words": 949,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "headless-cms-vs-traditional-for-b2b-websites",
+    "file": "blog_74_new.md",
+    "cat": "tech-speed",
+    "inbound": 4,
+    "words": 1393,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "csp-header-blocking-forms",
+    "file": "cluster-csp-header-blocking-forms.md",
+    "cat": "tech-speed",
+    "inbound": 3,
+    "words": 461,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "create-react-app-to-nextjs",
+  "file": "cluster-create-react-app-to-nextjs.md",
+  "category": "tech-speed",
+  "primaryKeyword": "create react app to next.js",
+  "words": 437,
+  "donorCandidates": [
+   {
+    "slug": "nextjs-csr-seo-problems",
+    "file": "cluster-nextjs-csr-seo-problems.md",
+    "cat": "tech-speed",
+    "inbound": 18,
+    "words": 1020,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-inp-performance-fix",
+    "file": "cluster-nextjs-inp-performance-fix.md",
+    "cat": "tech-speed",
+    "inbound": 2,
+    "words": 468,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-locale-routing-seo",
+    "file": "cluster-nextjs-locale-routing-seo.md",
+    "cat": "tech-speed",
+    "inbound": 1,
+    "words": 411,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-middleware-redirect-loops",
+    "file": "cluster-nextjs-middleware-redirect-loops.md",
+    "cat": "tech-speed",
+    "inbound": 1,
+    "words": 350,
+    "overlap": 2,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "divi-avada-to-nextjs",
+  "file": "cluster-divi-avada-to-nextjs.md",
+  "category": "website-strategy",
+  "primaryKeyword": "divi avada to next.js",
+  "words": 469,
+  "donorCandidates": [
+   {
+    "slug": "nextjs-domain-migration-checklist",
+    "file": "cluster-nextjs-domain-migration-checklist.md",
+    "cat": "website-strategy",
+    "inbound": 16,
+    "words": 921,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-headless-cms-comparison",
+    "file": "cluster-nextjs-headless-cms-comparison.md",
+    "cat": "website-strategy",
+    "inbound": 2,
+    "words": 430,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-vs-astro-corporate-website",
+    "file": "cluster-nextjs-vs-astro-corporate-website.md",
+    "cat": "website-strategy",
+    "inbound": 1,
+    "words": 596,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "wordpress-to-nextjs-seo-risk",
+    "file": "cluster-wordpress-to-nextjs-seo-risk.md",
+    "cat": "website-strategy",
+    "inbound": 1,
+    "words": 720,
+    "overlap": 2,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "framer-vs-wordpress-saas-marketing",
+  "file": "cluster-framer-vs-wordpress-saas-marketing.md",
+  "category": "saas-tech-startups",
+  "primaryKeyword": "framer vs wordpress saas marketing",
+  "words": 510,
+  "donorCandidates": [
+   {
+    "slug": "b2b-saas-content-for-ai-search",
+    "file": "cluster-b2b-saas-content-for-ai-search.md",
+    "cat": "saas-tech-startups",
+    "inbound": 4,
+    "words": 622,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "hire-saas-seo-expert",
+    "file": "blog_02.md",
+    "cat": "saas-tech-startups",
+    "inbound": 2,
+    "words": 1317,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "saas-website-development-agency-us",
+    "file": "blog_01.md",
+    "cat": "saas-tech-startups",
+    "inbound": 1,
+    "words": 698,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "custom-react-website-saas-startup",
+    "file": "blog_03.md",
+    "cat": "saas-tech-startups",
+    "inbound": 1,
+    "words": 1846,
+    "overlap": 1,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "gatsby-to-nextjs-migration",
+  "file": "cluster-gatsby-to-nextjs-migration.md",
+  "category": "website-strategy",
+  "primaryKeyword": "gatsby to next.js migration",
+  "words": 351,
+  "donorCandidates": [
+   {
+    "slug": "nextjs-domain-migration-checklist",
+    "file": "cluster-nextjs-domain-migration-checklist.md",
+    "cat": "website-strategy",
+    "inbound": 16,
+    "words": 921,
+    "overlap": 3,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-headless-cms-comparison",
+    "file": "cluster-nextjs-headless-cms-comparison.md",
+    "cat": "website-strategy",
+    "inbound": 2,
+    "words": 430,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-vs-astro-corporate-website",
+    "file": "cluster-nextjs-vs-astro-corporate-website.md",
+    "cat": "website-strategy",
+    "inbound": 1,
+    "words": 596,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "wordpress-to-nextjs-seo-risk",
+    "file": "cluster-wordpress-to-nextjs-seo-risk.md",
+    "cat": "website-strategy",
+    "inbound": 1,
+    "words": 720,
+    "overlap": 2,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "headless-wordpress-nextjs-vs-custom",
+  "file": "cluster-headless-wordpress-nextjs-vs-custom.md",
+  "category": "website-strategy",
+  "primaryKeyword": "headless wordpress next.js vs custom",
+  "words": 514,
+  "donorCandidates": [
+   {
+    "slug": "nextjs-headless-cms-comparison",
+    "file": "cluster-nextjs-headless-cms-comparison.md",
+    "cat": "website-strategy",
+    "inbound": 2,
+    "words": 430,
+    "overlap": 3,
+    "sameCat": true
+   },
+   {
+    "slug": "wordpress-to-nextjs-seo-risk",
+    "file": "cluster-wordpress-to-nextjs-seo-risk.md",
+    "cat": "website-strategy",
+    "inbound": 1,
+    "words": 720,
+    "overlap": 3,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-domain-migration-checklist",
+    "file": "cluster-nextjs-domain-migration-checklist.md",
+    "cat": "website-strategy",
+    "inbound": 16,
+    "words": 921,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-vs-astro-corporate-website",
+    "file": "cluster-nextjs-vs-astro-corporate-website.md",
+    "cat": "website-strategy",
+    "inbound": 1,
+    "words": 596,
+    "overlap": 2,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "linkedin-profile-to-website-conversion",
+  "file": "cluster-linkedin-profile-to-website-conversion.md",
+  "category": "founder-led-marketing",
+  "primaryKeyword": "linkedin profile to website conversion",
+  "words": 359,
+  "donorCandidates": [
+   {
+    "slug": "optimizing-linkedin-content-ai-scraping-citation",
+    "file": "blog_17.md",
+    "cat": "founder-led-marketing",
+    "inbound": 1,
+    "words": 1522,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "b2b-website-roi-calculator-framework",
+    "file": "blog_87_new.md",
+    "cat": "cost-roi",
+    "inbound": 16,
+    "words": 1273,
+    "overlap": 1,
+    "sameCat": false
+   },
+   {
+    "slug": "technical-seo-foundations-every-b2b-website-needs",
+    "file": "blog_84_new.md",
+    "cat": "website-strategy",
+    "inbound": 9,
+    "words": 1706,
+    "overlap": 1,
+    "sameCat": false
+   },
+   {
+    "slug": "why-saas-website-not-converting",
+    "file": "blog_08.md",
+    "cat": "conversions-leads",
+    "inbound": 6,
+    "words": 1514,
+    "overlap": 1,
+    "sameCat": false
+   }
+  ]
+ },
+ {
+  "orphan": "nextjs-image-optimization-cost",
+  "file": "cluster-nextjs-image-optimization-cost.md",
+  "category": "tech-speed",
+  "primaryKeyword": "next.js image optimization cost",
+  "words": 371,
+  "donorCandidates": [
+   {
+    "slug": "nextjs-csr-seo-problems",
+    "file": "cluster-nextjs-csr-seo-problems.md",
+    "cat": "tech-speed",
+    "inbound": 18,
+    "words": 1020,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-inp-performance-fix",
+    "file": "cluster-nextjs-inp-performance-fix.md",
+    "cat": "tech-speed",
+    "inbound": 2,
+    "words": 468,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-locale-routing-seo",
+    "file": "cluster-nextjs-locale-routing-seo.md",
+    "cat": "tech-speed",
+    "inbound": 1,
+    "words": 411,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-middleware-redirect-loops",
+    "file": "cluster-nextjs-middleware-redirect-loops.md",
+    "cat": "tech-speed",
+    "inbound": 1,
+    "words": 350,
+    "overlap": 2,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "nextjs-metadata-not-updating",
+  "file": "cluster-nextjs-metadata-not-updating.md",
+  "category": "tech-speed",
+  "primaryKeyword": "next.js metadata not updating",
+  "words": 361,
+  "donorCandidates": [
+   {
+    "slug": "nextjs-csr-seo-problems",
+    "file": "cluster-nextjs-csr-seo-problems.md",
+    "cat": "tech-speed",
+    "inbound": 18,
+    "words": 1020,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-inp-performance-fix",
+    "file": "cluster-nextjs-inp-performance-fix.md",
+    "cat": "tech-speed",
+    "inbound": 2,
+    "words": 468,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-locale-routing-seo",
+    "file": "cluster-nextjs-locale-routing-seo.md",
+    "cat": "tech-speed",
+    "inbound": 1,
+    "words": 411,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-middleware-redirect-loops",
+    "file": "cluster-nextjs-middleware-redirect-loops.md",
+    "cat": "tech-speed",
+    "inbound": 1,
+    "words": 350,
+    "overlap": 2,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "nextjs-migration-seo-recovery",
+  "file": "cluster-nextjs-migration-seo-recovery.md",
+  "category": "website-strategy",
+  "primaryKeyword": "next.js migration seo recovery",
+  "words": 748,
+  "donorCandidates": [
+   {
+    "slug": "nextjs-domain-migration-checklist",
+    "file": "cluster-nextjs-domain-migration-checklist.md",
+    "cat": "website-strategy",
+    "inbound": 16,
+    "words": 921,
+    "overlap": 3,
+    "sameCat": true
+   },
+   {
+    "slug": "domain-migration-traffic-drop-recovery",
+    "file": "cluster-domain-migration-traffic-drop-recovery.md",
+    "cat": "website-strategy",
+    "inbound": 2,
+    "words": 814,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-headless-cms-comparison",
+    "file": "cluster-nextjs-headless-cms-comparison.md",
+    "cat": "website-strategy",
+    "inbound": 2,
+    "words": 430,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-vs-astro-corporate-website",
+    "file": "cluster-nextjs-vs-astro-corporate-website.md",
+    "cat": "website-strategy",
+    "inbound": 1,
+    "words": 596,
+    "overlap": 2,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "nextjs-robots-txt-blocking-assets",
+  "file": "cluster-nextjs-robots-txt-blocking-assets.md",
+  "category": "seo-ai-search",
+  "primaryKeyword": "robots.txt blocking next.js static",
+  "words": 332,
+  "donorCandidates": [
+   {
+    "slug": "indexnow-setup-nextjs-bing-ai",
+    "file": "cluster-indexnow-setup-nextjs-bing-ai.md",
+    "cat": "seo-ai-search",
+    "inbound": 1,
+    "words": 315,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "cloudflare-blocking-chatgpt-crawlers",
+    "file": "cluster-cloudflare-blocking-chatgpt-crawlers.md",
+    "cat": "seo-ai-search",
+    "inbound": 8,
+    "words": 637,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "host-firewall-blocking-ai-crawlers",
+    "file": "cluster-host-firewall-blocking-ai-crawlers.md",
+    "cat": "seo-ai-search",
+    "inbound": 3,
+    "words": 605,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "ga4-traffic-migration-discrepancy",
+    "file": "cluster-ga4-traffic-migration-discrepancy.md",
+    "cat": "seo-ai-search",
+    "inbound": 9,
+    "words": 848,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "nextjs-sitemap-xml-stale-cache",
+  "file": "cluster-nextjs-sitemap-xml-stale-cache.md",
+  "category": "tech-speed",
+  "primaryKeyword": "next.js sitemap stale cache",
+  "words": 346,
+  "donorCandidates": [
+   {
+    "slug": "nextjs-csr-seo-problems",
+    "file": "cluster-nextjs-csr-seo-problems.md",
+    "cat": "tech-speed",
+    "inbound": 18,
+    "words": 1020,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-inp-performance-fix",
+    "file": "cluster-nextjs-inp-performance-fix.md",
+    "cat": "tech-speed",
+    "inbound": 2,
+    "words": 468,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-locale-routing-seo",
+    "file": "cluster-nextjs-locale-routing-seo.md",
+    "cat": "tech-speed",
+    "inbound": 1,
+    "words": 411,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-middleware-redirect-loops",
+    "file": "cluster-nextjs-middleware-redirect-loops.md",
+    "cat": "tech-speed",
+    "inbound": 1,
+    "words": 350,
+    "overlap": 2,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "reddit-mentions-chatgpt-recommendations",
+  "file": "cluster-reddit-mentions-chatgpt-recommendations.md",
+  "category": "seo-ai-search",
+  "primaryKeyword": "reddit mentions chatgpt recommendations",
+  "words": 368,
+  "donorCandidates": [
+   {
+    "slug": "cloudflare-blocking-chatgpt-crawlers",
+    "file": "cluster-cloudflare-blocking-chatgpt-crawlers.md",
+    "cat": "seo-ai-search",
+    "inbound": 8,
+    "words": 637,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "monitoring-ai-search-mentions-b2b-brand",
+    "file": "blog_25.md",
+    "cat": "seo-ai-search",
+    "inbound": 7,
+    "words": 1754,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "competitors-cited-in-chatgpt",
+    "file": "cluster-competitors-cited-in-chatgpt.md",
+    "cat": "seo-ai-search",
+    "inbound": 6,
+    "words": 891,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "brand-visibility-in-chatgpt",
+    "file": "cluster-brand-visibility-in-chatgpt.md",
+    "cat": "seo-ai-search",
+    "inbound": 3,
+    "words": 841,
+    "overlap": 1,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "saas-enterprise-security-requirements",
+  "file": "cluster-saas-enterprise-security-requirements.md",
+  "category": "saas-tech-startups",
+  "primaryKeyword": "saas enterprise security requirements",
+  "words": 450,
+  "donorCandidates": [
+   {
+    "slug": "b2b-saas-content-for-ai-search",
+    "file": "cluster-b2b-saas-content-for-ai-search.md",
+    "cat": "saas-tech-startups",
+    "inbound": 4,
+    "words": 622,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "hire-saas-seo-expert",
+    "file": "blog_02.md",
+    "cat": "saas-tech-startups",
+    "inbound": 2,
+    "words": 1317,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "saas-website-development-agency-us",
+    "file": "blog_01.md",
+    "cat": "saas-tech-startups",
+    "inbound": 1,
+    "words": 698,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "custom-react-website-saas-startup",
+    "file": "blog_03.md",
+    "cat": "saas-tech-startups",
+    "inbound": 1,
+    "words": 1846,
+    "overlap": 1,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "squarespace-to-nextjs-rebuild",
+  "file": "cluster-squarespace-to-nextjs-rebuild.md",
+  "category": "website-strategy",
+  "primaryKeyword": "squarespace to next.js rebuild",
+  "words": 432,
+  "donorCandidates": [
+   {
+    "slug": "nextjs-domain-migration-checklist",
+    "file": "cluster-nextjs-domain-migration-checklist.md",
+    "cat": "website-strategy",
+    "inbound": 16,
+    "words": 921,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-headless-cms-comparison",
+    "file": "cluster-nextjs-headless-cms-comparison.md",
+    "cat": "website-strategy",
+    "inbound": 2,
+    "words": 430,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-vs-astro-corporate-website",
+    "file": "cluster-nextjs-vs-astro-corporate-website.md",
+    "cat": "website-strategy",
+    "inbound": 1,
+    "words": 596,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "wordpress-to-nextjs-seo-risk",
+    "file": "cluster-wordpress-to-nextjs-seo-risk.md",
+    "cat": "website-strategy",
+    "inbound": 1,
+    "words": 720,
+    "overlap": 2,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "wordpress-malware-reinfection-cleanup",
+  "file": "cluster-wordpress-malware-reinfection-cleanup.md",
+  "category": "website-strategy",
+  "primaryKeyword": "wordpress malware reinfection cleanup",
+  "words": 494,
+  "donorCandidates": [
+   {
+    "slug": "trailing-slash-wordpress-migration-seo",
+    "file": "cluster-trailing-slash-wordpress-migration-seo.md",
+    "cat": "website-strategy",
+    "inbound": 8,
+    "words": 697,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "react-vs-wordpress-b2b",
+    "file": "pillar-react-vs-wordpress-b2b.md",
+    "cat": "website-strategy",
+    "inbound": 5,
+    "words": 1438,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "410-vs-404-seo-cleanup",
+    "file": "cluster-410-vs-404-seo-cleanup.md",
+    "cat": "website-strategy",
+    "inbound": 5,
+    "words": 540,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "wordpress-to-nextjs-seo-risk",
+    "file": "cluster-wordpress-to-nextjs-seo-risk.md",
+    "cat": "website-strategy",
+    "inbound": 1,
+    "words": 720,
+    "overlap": 1,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "how-to-build-high-converting-b2b-website",
+  "file": "blog_71_new.md",
+  "category": "website-strategy",
+  "primaryKeyword": "How to Build a High-Converting B2B Website That Generates Qualified Leads in 2026",
+  "words": 1207,
+  "donorCandidates": [
+   {
+    "slug": "how-much-custom-b2b-website-costs-2026",
+    "file": "pillar-how-much-b2b-website-costs-2026.md",
+    "cat": "website-strategy",
+    "inbound": 5,
+    "words": 1152,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "fast-loading-b2b-websites-performance-benchmarks",
+    "file": "blog_80_new.md",
+    "cat": "website-strategy",
+    "inbound": 12,
+    "words": 1622,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "technical-seo-foundations-every-b2b-website-needs",
+    "file": "blog_84_new.md",
+    "cat": "website-strategy",
+    "inbound": 9,
+    "words": 1706,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "website-migration-guide-growing-b2b-companies",
+    "file": "blog_85_new.md",
+    "cat": "website-strategy",
+    "inbound": 5,
+    "words": 1077,
+    "overlap": 1,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "why-b2b-websites-fail-to-convert-international",
+  "file": "blog_73_new.md",
+  "category": "website-strategy",
+  "primaryKeyword": "Why Most B2B Websites Fail to Convert International Buyers (and How to Fix Yours)",
+  "words": 1018,
+  "donorCandidates": [
+   {
+    "slug": "fast-loading-b2b-websites-performance-benchmarks",
+    "file": "blog_80_new.md",
+    "cat": "website-strategy",
+    "inbound": 12,
+    "words": 1622,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "webflow-limitations-large-websites",
+    "file": "cluster-webflow-limitations-large-websites.md",
+    "cat": "website-strategy",
+    "inbound": 4,
+    "words": 948,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "international-seo-for-b2b-hreflang-market-targeting",
+    "file": "blog_101_new.md",
+    "cat": "website-strategy",
+    "inbound": 4,
+    "words": 2606,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "nextjs-domain-migration-checklist",
+    "file": "cluster-nextjs-domain-migration-checklist.md",
+    "cat": "website-strategy",
+    "inbound": 16,
+    "words": 921,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "b2b-landing-page-strategy-product-categories",
+  "file": "blog_89_new.md",
+  "category": "website-strategy",
+  "primaryKeyword": "B2B Landing Page Strategy for Product Categories",
+  "words": 1528,
+  "donorCandidates": [
+   {
+    "slug": "nextjs-domain-migration-checklist",
+    "file": "cluster-nextjs-domain-migration-checklist.md",
+    "cat": "website-strategy",
+    "inbound": 16,
+    "words": 921,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "fast-loading-b2b-websites-performance-benchmarks",
+    "file": "blog_80_new.md",
+    "cat": "website-strategy",
+    "inbound": 12,
+    "words": 1622,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "technical-seo-foundations-every-b2b-website-needs",
+    "file": "blog_84_new.md",
+    "cat": "website-strategy",
+    "inbound": 9,
+    "words": 1706,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "trailing-slash-wordpress-migration-seo",
+    "file": "cluster-trailing-slash-wordpress-migration-seo.md",
+    "cat": "website-strategy",
+    "inbound": 8,
+    "words": 697,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "technical-seo-checklist-b2b-websites-enterprise",
+  "file": "blog_92_new.md",
+  "category": "seo-ai-search",
+  "primaryKeyword": "Technical SEO Checklist for B2B Websites Targeting Enterprise Buyers",
+  "words": 1643,
+  "donorCandidates": [
+   {
+    "slug": "technical-requirements-strong-geo-performance",
+    "file": "blog_20.md",
+    "cat": "seo-ai-search",
+    "inbound": 4,
+    "words": 1672,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "technical-seo-audits-required-before-and-after-website-rebuild",
+    "file": "blog_278_new.md",
+    "cat": "seo-ai-search",
+    "inbound": 2,
+    "words": 660,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "future-proofing-b2b-websites-generative-engine-optimization",
+    "file": "blog_15.md",
+    "cat": "seo-ai-search",
+    "inbound": 1,
+    "words": 1674,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "how-buyers-use-ai-search-before-contacting-b2b-vendors",
+    "file": "blog_24.md",
+    "cat": "seo-ai-search",
+    "inbound": 1,
+    "words": 1820,
+    "overlap": 1,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "keyword-research-long-b2b-sales-cycles",
+  "file": "blog_93_new.md",
+  "category": "seo-ai-search",
+  "primaryKeyword": "Keyword Research for Long B2B Sales Cycles",
+  "words": 1558,
+  "donorCandidates": [
+   {
+    "slug": "ga4-traffic-migration-discrepancy",
+    "file": "cluster-ga4-traffic-migration-discrepancy.md",
+    "cat": "seo-ai-search",
+    "inbound": 9,
+    "words": 848,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "cloudflare-blocking-chatgpt-crawlers",
+    "file": "cluster-cloudflare-blocking-chatgpt-crawlers.md",
+    "cat": "seo-ai-search",
+    "inbound": 8,
+    "words": 637,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "schema-markup-b2b-product-service-pages",
+    "file": "blog_104_new.md",
+    "cat": "seo-ai-search",
+    "inbound": 8,
+    "words": 2653,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "monitoring-ai-search-mentions-b2b-brand",
+    "file": "blog_25.md",
+    "cat": "seo-ai-search",
+    "inbound": 7,
+    "words": 1754,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "eeat-for-b2b-seo-build-authority-fast",
+  "file": "blog_95_new.md",
+  "category": "seo-ai-search",
+  "primaryKeyword": "E-E-A-T for B2B SEO: How to Build Authority Fast",
+  "words": 1630,
+  "donorCandidates": [
+   {
+    "slug": "building-entity-authority-ai-search-engines",
+    "file": "blog_13.md",
+    "cat": "seo-ai-search",
+    "inbound": 2,
+    "words": 1943,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "ga4-traffic-migration-discrepancy",
+    "file": "cluster-ga4-traffic-migration-discrepancy.md",
+    "cat": "seo-ai-search",
+    "inbound": 9,
+    "words": 848,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "cloudflare-blocking-chatgpt-crawlers",
+    "file": "cluster-cloudflare-blocking-chatgpt-crawlers.md",
+    "cat": "seo-ai-search",
+    "inbound": 8,
+    "words": 637,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "schema-markup-b2b-product-service-pages",
+    "file": "blog_104_new.md",
+    "cat": "seo-ai-search",
+    "inbound": 8,
+    "words": 2653,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "seo-for-b2b-service-businesses-targeting-us-uk-markets",
+  "file": "blog_105_new.md",
+  "category": "seo-ai-search",
+  "primaryKeyword": "SEO for B2B Service Businesses Targeting US/UK Markets",
+  "words": 1159,
+  "donorCandidates": [
+   {
+    "slug": "schema-markup-b2b-product-service-pages",
+    "file": "blog_104_new.md",
+    "cat": "seo-ai-search",
+    "inbound": 8,
+    "words": 2653,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "ga4-traffic-migration-discrepancy",
+    "file": "cluster-ga4-traffic-migration-discrepancy.md",
+    "cat": "seo-ai-search",
+    "inbound": 9,
+    "words": 848,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "cloudflare-blocking-chatgpt-crawlers",
+    "file": "cluster-cloudflare-blocking-chatgpt-crawlers.md",
+    "cat": "seo-ai-search",
+    "inbound": 8,
+    "words": 637,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "monitoring-ai-search-mentions-b2b-brand",
+    "file": "blog_25.md",
+    "cat": "seo-ai-search",
+    "inbound": 7,
+    "words": 1754,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "seo-audits-uncover-hidden-lead-opportunities",
+  "file": "blog_108_new.md",
+  "category": "seo-ai-search",
+  "primaryKeyword": "SEO Audits That Uncover Hidden Lead Opportunities",
+  "words": 1025,
+  "donorCandidates": [
+   {
+    "slug": "technical-seo-audits-required-before-and-after-website-rebuild",
+    "file": "blog_278_new.md",
+    "cat": "seo-ai-search",
+    "inbound": 2,
+    "words": 660,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "ga4-traffic-migration-discrepancy",
+    "file": "cluster-ga4-traffic-migration-discrepancy.md",
+    "cat": "seo-ai-search",
+    "inbound": 9,
+    "words": 848,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "cloudflare-blocking-chatgpt-crawlers",
+    "file": "cluster-cloudflare-blocking-chatgpt-crawlers.md",
+    "cat": "seo-ai-search",
+    "inbound": 8,
+    "words": 637,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "schema-markup-b2b-product-service-pages",
+    "file": "blog_104_new.md",
+    "cat": "seo-ai-search",
+    "inbound": 8,
+    "words": 2653,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "creating-content-ai-answers-cite-b2b-topics",
+  "file": "blog_113_new.md",
+  "category": "seo-ai-search",
+  "primaryKeyword": "Creating Content That AI Answers Cite for B2B Topics",
+  "words": 795,
+  "donorCandidates": [
+   {
+    "slug": "creating-source-authoritative-content-ai-systems",
+    "file": "blog_22.md",
+    "cat": "seo-ai-search",
+    "inbound": 2,
+    "words": 1558,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "ga4-traffic-migration-discrepancy",
+    "file": "cluster-ga4-traffic-migration-discrepancy.md",
+    "cat": "seo-ai-search",
+    "inbound": 9,
+    "words": 848,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "cloudflare-blocking-chatgpt-crawlers",
+    "file": "cluster-cloudflare-blocking-chatgpt-crawlers.md",
+    "cat": "seo-ai-search",
+    "inbound": 8,
+    "words": 637,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "schema-markup-b2b-product-service-pages",
+    "file": "blog_104_new.md",
+    "cat": "seo-ai-search",
+    "inbound": 8,
+    "words": 2653,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "difference-between-traditional-seo-geo-b2b",
+  "file": "blog_114_new.md",
+  "category": "seo-ai-search",
+  "primaryKeyword": "Difference Between Traditional SEO and GEO for B2B",
+  "words": 767,
+  "donorCandidates": [
+   {
+    "slug": "ga4-traffic-migration-discrepancy",
+    "file": "cluster-ga4-traffic-migration-discrepancy.md",
+    "cat": "seo-ai-search",
+    "inbound": 9,
+    "words": 848,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "cloudflare-blocking-chatgpt-crawlers",
+    "file": "cluster-cloudflare-blocking-chatgpt-crawlers.md",
+    "cat": "seo-ai-search",
+    "inbound": 8,
+    "words": 637,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "schema-markup-b2b-product-service-pages",
+    "file": "blog_104_new.md",
+    "cat": "seo-ai-search",
+    "inbound": 8,
+    "words": 2653,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "monitoring-ai-search-mentions-b2b-brand",
+    "file": "blog_25.md",
+    "cat": "seo-ai-search",
+    "inbound": 7,
+    "words": 1754,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "why-b2b-website-traffic-not-converting-to-sales-calls",
+  "file": "blog_121_new.md",
+  "category": "conversions-leads",
+  "primaryKeyword": "b2b website traffic not converting to calls",
+  "words": 1073,
+  "donorCandidates": [
+   {
+    "slug": "why-saas-website-not-converting",
+    "file": "blog_08.md",
+    "cat": "conversions-leads",
+    "inbound": 6,
+    "words": 1514,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "high-converting-b2b-hero-section-2026-334",
+    "file": "blog_334_new.md",
+    "cat": "conversions-leads",
+    "inbound": 5,
+    "words": 1350,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "b2b-demo-requests-fail-attended-meetings-599",
+    "file": "blog_599_new.md",
+    "cat": "conversions-leads",
+    "inbound": 13,
+    "words": 1776,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "b2b-pricing-page-bounces-high-intent-buyers-332",
+    "file": "blog_332_new.md",
+    "cat": "conversions-leads",
+    "inbound": 4,
+    "words": 1425,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "website-traffic-up-qualified-pipeline-down",
+  "file": "blog_123_new.md",
+  "category": "conversions-leads",
+  "primaryKeyword": "traffic up pipeline down b2b",
+  "words": 1553,
+  "donorCandidates": [
+   {
+    "slug": "why-saas-website-not-converting",
+    "file": "blog_08.md",
+    "cat": "conversions-leads",
+    "inbound": 6,
+    "words": 1514,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "b2b-demo-requests-fail-attended-meetings-599",
+    "file": "blog_599_new.md",
+    "cat": "conversions-leads",
+    "inbound": 13,
+    "words": 1776,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "high-converting-b2b-hero-section-2026-334",
+    "file": "blog_334_new.md",
+    "cat": "conversions-leads",
+    "inbound": 5,
+    "words": 1350,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "b2b-pricing-page-bounces-high-intent-buyers-332",
+    "file": "blog_332_new.md",
+    "cat": "conversions-leads",
+    "inbound": 4,
+    "words": 1425,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "enterprise-buyers-leave-contact-form",
+  "file": "blog_124_new.md",
+  "category": "conversions-leads",
+  "primaryKeyword": "enterprise buyers leave contact form",
+  "words": 1817,
+  "donorCandidates": [
+   {
+    "slug": "b2b-pricing-page-bounces-high-intent-buyers-332",
+    "file": "blog_332_new.md",
+    "cat": "conversions-leads",
+    "inbound": 4,
+    "words": 1425,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "b2b-comparison-pages-convert-buyers",
+    "file": "cluster-b2b-comparison-pages-convert-buyers.md",
+    "cat": "conversions-leads",
+    "inbound": 1,
+    "words": 372,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "b2b-demo-requests-fail-attended-meetings-599",
+    "file": "blog_599_new.md",
+    "cat": "conversions-leads",
+    "inbound": 13,
+    "words": 1776,
+    "overlap": 0,
+    "sameCat": true
+   },
+   {
+    "slug": "why-saas-website-not-converting",
+    "file": "blog_08.md",
+    "cat": "conversions-leads",
+    "inbound": 6,
+    "words": 1514,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "high-intent-bounce-pricing-page",
+  "file": "blog_125_new.md",
+  "category": "conversions-leads",
+  "primaryKeyword": "high intent bounce pricing page",
+  "words": 1698,
+  "donorCandidates": [
+   {
+    "slug": "b2b-pricing-page-bounces-high-intent-buyers-332",
+    "file": "blog_332_new.md",
+    "cat": "conversions-leads",
+    "inbound": 4,
+    "words": 1425,
+    "overlap": 4,
+    "sameCat": true
+   },
+   {
+    "slug": "saas-pricing-page-confusion",
+    "file": "cluster-saas-pricing-page-confusion.md",
+    "cat": "conversions-leads",
+    "inbound": 1,
+    "words": 426,
+    "overlap": 2,
+    "sameCat": true
+   },
+   {
+    "slug": "high-converting-b2b-hero-section-2026-334",
+    "file": "blog_334_new.md",
+    "cat": "conversions-leads",
+    "inbound": 5,
+    "words": 1350,
+    "overlap": 1,
+    "sameCat": true
+   },
+   {
+    "slug": "b2b-demo-requests-fail-attended-meetings-599",
+    "file": "blog_599_new.md",
+    "cat": "conversions-leads",
+    "inbound": 13,
+    "words": 1776,
+    "overlap": 0,
+    "sameCat": true
+   }
+  ]
+ },
+ {
+  "orphan": "form-submissions-dropped-after-redesign",
+  "file": "blog_126_new.md",
+  "category": "conversion-rate-optimization",
+  "primaryKeyword": "form submissions dropped after redesign",
+  "words": 926,
+  "donorCandidates": [
+   {
+    "slug": "b2b-saas-website-redesign-cost-2026",
+    "file": "blog_06.md",
+    "cat": "cost-roi",
+    "inbound": 2,
+    "words": 1383,
+    "overlap": 1,
+    "sameCat": false
+   },
+   {
+    "slug": "technical-seo-audits-required-before-and-after-website-rebuild",
+    "file": "blog_278_new.md",
+    "cat": "seo-ai-search",
+    "inbound": 2,
+    "words": 660,
+    "overlap": 1,
+    "sameCat": false
+   },
+   {
+    "slug": "website-redesign-checklist-founders",
+    "file": "pillar-website-redesign-checklist-founders.md",
+    "cat": "website-strategy",
+    "inbound": 1,
+    "words": 1364,
+    "overlap": 1,
+    "sameCat": false
+   },
+   {
+    "slug": "nextjs-csr-seo-problems",
+    "file": "cluster-nextjs-csr-seo-problems.md",
+    "cat": "tech-speed",
+    "inbound": 18,
+    "words": 1020,
+    "overlap": 0,
+    "sameCat": false
+   }
+  ]
+ },
+ {
+  "orphan": "too-many-competing-calls-to-action-confuse-potential-buyers",
+  "file": "blog_139_new.md",
+  "category": "conversion-rate-optimization",
+  "primaryKeyword": "too many competing calls to action B2B",
+  "words": 694,
+  "donorCandidates": [
+   {
+    "slug": "b2b-pricing-page-bounces-high-intent-buyers-332",
+    "file": "blog_332_new.md",
+    "cat": "conversions-leads",
+    "inbound": 4,
+    "words": 1425,
+    "overlap": 1,
+    "sameCat": false
+   },
+   {
+    "slug": "b2b-comparison-pages-convert-buyers",
+    "file": "cluster-b2b-comparison-pages-convert-buyers.md",
+    "cat": "conversions-leads",
+    "inbound": 1,
+    "words": 372,
+    "overlap": 1,
+    "sameCat": false
+   },
+   {
+    "slug": "how-buyers-use-ai-search-before-contacting-b2b-vendors",
+    "file": "blog_24.md",
+    "cat": "seo-ai-search",
+    "inbound": 1,
+    "words": 1820,
+    "overlap": 1,
+    "sameCat": false
+   },
+   {
+    "slug": "nextjs-csr-seo-problems",
+    "file": "cluster-nextjs-csr-seo-problems.md",
+    "cat": "tech-speed",
+    "inbound": 18,
+    "words": 1020,
+    "overlap": 0,
+    "sameCat": false
+   }
+  ]
+ }
+]

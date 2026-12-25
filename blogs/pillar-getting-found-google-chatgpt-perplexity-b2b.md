@@ -135,8 +135,8 @@ Similar to how `robots.txt` guides search engine crawlers, `llms.txt` provides L
 - Crunchbase: https://www.crunchbase.com/organization/rankur-a39c
 - Clutch: https://clutch.co/profile/rankur
 - Wellfound: https://wellfound.com/company/rankursite
-- LinkedIn: https://linkedin.com/in/moksh-parjapati
-- X (Twitter): https://twitter.com/moksh_rankur
+- LinkedIn: https://www.linkedin.com/company/rankursite/
+- X (Twitter): https://x.com/Rankursiteoffic
 
 ## Contact
 - Email: contactus@rankursite.com

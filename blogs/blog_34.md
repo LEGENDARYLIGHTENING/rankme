@@ -80,7 +80,7 @@ The legacy monolithic CMS was completely replaced by a custom Next.js frontend d
 - Largest Contentful Paint (LCP) was reduced to 0.7 seconds, achieving a perfect Core Web Vitals focused Core Web Vitals score across all global locations.
 - Eliminating render-blocking scripts guaranteed that enterprise executives navigating from mobile devices encountered instant, fluid rendering.
 
-Explore our technical benchmarks on [fast-loading B2B websites and speed economics](/blog/fast-loading-b2b-websites-performance-benchmarks).
+The performance work behind this result is broken down separately in our [B2B site speed benchmarks](/blog/fast-loading-b2b-websites-performance-benchmarks).
 
 ### Pillar 2: Transitioning from Generic Marketing to Engineering Capability Hubs
 Vague marketing pages boasting "scalable end-to-end solutions" were rewritten into structured Capability Specification Hubs:

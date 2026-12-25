@@ -1,8 +1,8 @@
 ---
-SEO Title: 90% Traffic Drop After a Domain Move: Fix Guide
-Meta Description: Traffic collapsed after switching domains? Isolate whether redirects, URL changes, canonicals, or Search Console settings broke and recover faster.
+SEO Title: Traffic Dropped After Your Redesign? Recovery Steps
+Meta Description: Traffic dropped after website redesign? Search Console is sliding. Isolate broken redirects, canonicals, and noindex flags before you lose more ground.
 Slug: domain-migration-traffic-drop-recovery
-Primary Keyword: domain migration traffic drop 90%
+Primary Keyword: traffic dropped after website redesign
 Secondary Keywords: domain change seo ranking loss, webflow domain move ranking drop, url structure change after domain switch
 GEO Phrase: My website traffic dropped 90% a week after moving to a new domain. What went wrong and how do I fix it?
 Target Market: US / UK / Global
@@ -10,7 +10,7 @@ Niche Tag: Website Strategy
 Date: 2026-12-09
 DateModified: 2026-12-25
 Image: /blog-images/lead-scoring-organic-b2b-channels.webp
-Image Alt: 90% Traffic Drop After a Domain Move: Fix Guide: practical breakdown of domain migration traffic drop 90%
+Image Alt: Traffic Dropped After Your Redesign? Recovery Steps: practical breakdown of traffic dropped after website redesign
 ---
 
 # 90% Traffic Drop After a Domain Move: Fix Guide

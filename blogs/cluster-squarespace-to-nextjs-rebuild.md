@@ -78,6 +78,70 @@ Squarespace exports blog content as XML referencing images hosted on `images.squ
 
 ---
 
+## Capturing Everything Before You Lose Access
+
+Squarespace's export is partial by design. It gives you pages and blog posts as a
+WordPress-format XML file; it does not give you your image library at usable paths, your
+URL inventory, or your form submissions. Capture those separately *while the site is still
+live* — after cutover, the originals are gone.
+
+```bash
+# 1. Full URL inventory from the live sitemap — this becomes your redirect map
+curl -sS https://yourdomain.com/sitemap.xml \
+  | grep -oE '<loc>[^<]+</loc>' | sed -E 's|</?loc>||g' | sort -u > urls-before.txt
+wc -l urls-before.txt
+
+# 2. Confirm each URL's live status, so you redirect only what actually resolves
+while read -r u; do
+  printf '%s %s\n' "$(curl -s -o /dev/null -w '%{http_code}' "$u")" "$u"
+done < urls-before.txt > status-before.txt
+grep -c '^200' status-before.txt
+```
+
+```bash
+# 3. Pull the real image assets. Squarespace serves them from its own CDN with
+#    query-string transforms; strip the params to get originals.
+grep -ohrE 'https://images\.squarespace-cdn\.com/[^"'"'"' )]+' . \
+  | sed -E 's/\?.*$//' | sort -u > image-urls.txt
+wget -i image-urls.txt -P ./assets-original/ -nc
+```
+
+The image step is the one teams skip and regret. The XML export embeds CDN URLs, not
+files — so a migration that imports the XML "successfully" produces a site whose every
+image still loads from Squarespace. When the subscription lapses, every image 404s at
+once.
+
+### What to preserve, and where it lives
+
+| Asset | Where it actually is | Export path |
+| :--- | :--- | :--- |
+| Pages & posts | Squarespace XML export | Settings → Import/Export |
+| Images | Squarespace CDN, not the export | Scrape by URL (above) |
+| URL inventory | Live sitemap | `sitemap.xml` |
+| Form submissions | Form storage / connected email | Export per form — not in the XML |
+| 301s you already set | Squarespace URL Mappings panel | Copy manually; carry them forward |
+| Analytics history | GA property (if connected) | Stays, but annotate the cutover date |
+| Member/commerce data | Separate subsystem | Export before cancelling |
+
+Existing URL Mappings matter more than they look. If Squarespace has been 301ing an old
+path for two years, that redirect still carries link equity — dropping it on migration
+turns a working redirect into a 404.
+
+### Cutover order that protects rankings
+
+1. Build on a staging host with `X-Robots-Tag: noindex` — never a public preview URL
+   Google can crawl.
+2. Map every `200` URL from `status-before.txt` to its new destination. Each mapping must
+   be a **single hop**, including the ones inherited from URL Mappings.
+3. Re-host every image locally and rewrite the references; verify zero remaining
+   `squarespace-cdn.com` URLs in the built output.
+4. Flip DNS, remove the staging `noindex`, submit the new sitemap.
+5. Re-run the status check against `urls-before.txt` — now expecting `301` to a `200`, with
+   no chains and no 404s. Keep the Squarespace subscription active for a few weeks as a
+   rollback path.
+
+---
+
 ## Frequently Asked Questions
 
 ### Can you export a Squarespace site's code and host it elsewhere?

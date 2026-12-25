@@ -78,6 +78,81 @@ If you operate solely in non-consent-mandated regions or misconfigured a plugin 
 
 ---
 
+## Verifying Consent Mode Actually Transitions
+
+A sudden collapse in GA4 sessions after shipping a cookie banner is almost never an SEO
+problem — it is Consent Mode denying storage and never being told the user agreed. The
+signal is unmistakable once you know where to look: traffic holds in Search Console while
+GA4 sessions drop sharply on the exact deploy date.
+
+Consent Mode v2 requires a **default** state set before the tag loads, then an **update**
+when the user chooses. Missing the update is the entire bug.
+
+```jsx
+// app/layout.jsx — default MUST be set before gtag/js loads
+<Script id="consent-default" strategy="beforeInteractive">{`
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'denied',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+`}</Script>
+```
+
+```js
+// In your banner's accept handler — this is the half that is usually missing
+function acceptAnalytics() {
+  window.gtag?.('consent', 'update', {
+    analytics_storage: 'granted',
+    ad_storage: 'granted',
+    ad_user_data: 'granted',
+    ad_personalization: 'granted',
+  });
+  localStorage.setItem('consent', 'granted');
+}
+
+// And on every subsequent load, REPLAY the stored decision
+if (localStorage.getItem('consent') === 'granted') {
+  window.gtag?.('consent', 'update', { analytics_storage: 'granted', ad_storage: 'granted' });
+}
+```
+
+That replay step is the second most common omission: consent is granted once, the user
+returns the next day, the default `denied` applies again, and the session is never
+counted.
+
+### Reading it off the wire
+
+```bash
+# In DevTools → Network, filter: collect?
+# Inspect the request URL parameters:
+#   gcs=G100  -> analytics_storage DENIED   (this is your bug)
+#   gcs=G111  -> granted
+#   gcd=...   -> consent defaults as declared
+```
+
+| Symptom | `gcs` value | Cause |
+| :--- | :--- | :--- |
+| Sessions down ~70%, SC traffic flat | `G100` on all hits | `update` never fires on accept |
+| Correct on first visit, wrong on return | `G100` after reload | Stored decision not replayed |
+| No `collect?` request at all | — | Tag blocked entirely before consent |
+| Correct in dev, wrong in prod | varies | Banner script order differs per environment |
+
+Confirm the distinction before touching anything else: if Search Console impressions and
+clicks are steady across the same date range, the traffic never left — only the
+measurement did. Chasing a ranking drop that does not exist is a week lost, so rule out measurement
+before escalating — and if impressions genuinely did fall, work the
+[traffic drop recovery sequence](/blog/domain-migration-traffic-drop-recovery) instead.
+
+---
+
 ## Frequently Asked Questions
 
 ### Why did switching cookie plugins cut my GA4 numbers by 70%?

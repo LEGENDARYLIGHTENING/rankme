@@ -72,6 +72,82 @@ Also inspect embedded images: Divi/Avada pages often reference resized thumbnail
 
 ---
 
+## Stripping Builder Shortcodes Out of Exported Content
+
+The content you export from a Divi or Avada site is not content — it is builder markup
+wrapped around content. Migrating it verbatim produces pages full of literal
+`[et_pb_section]` text. Strip it programmatically and review the diff.
+
+```js
+// scripts/strip-builder-shortcodes.mjs
+import fs from 'node:fs';
+
+// Divi uses et_pb_*; Avada uses fusion_*. Both nest, so run until stable.
+const SHORTCODE = /\[\/?(?:et_pb_[a-z_]+|fusion_[a-z_]+)[^\]]*\]/gi;
+
+function clean(html) {
+  let out = html;
+  let prev;
+  do {
+    prev = out;
+    out = out.replace(SHORTCODE, '');
+  } while (out !== prev);
+
+  return out
+    .replace(/&nbsp;/g, ' ')
+    .replace(/<p>\s*<\/p>/g, '')          // empties left by removed wrappers
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+}
+
+const file = process.argv[2];
+const src = fs.readFileSync(file, 'utf8');
+const out = clean(src);
+
+// Report what is LEFT over, so nothing silently survives
+const leftovers = out.match(/\[[a-z_]+[^\]]*\]/gi);
+if (leftovers) {
+  console.warn('Remaining shortcodes (review manually):',
+    [...new Set(leftovers)].slice(0, 20));
+}
+console.log(`${src.length} -> ${out.length} chars`);
+fs.writeFileSync(file.replace(/\.html$/, '.clean.html'), out);
+```
+
+The `do/while` loop matters: builder markup nests several levels deep, and a single pass
+leaves inner tags behind.
+
+Audit the whole export before you trust any of it:
+
+```bash
+# Which exported files still contain builder markup?
+grep -rlE '\[(et_pb_|fusion_)' content/ | wc -l
+
+# Which shortcode types, by frequency — tells you what needs a real component
+grep -rhoE '\[(et_pb_|fusion_)[a-z_]+' content/ | sort | uniq -c | sort -rn | head -20
+```
+
+That frequency list is your component backlog. A shortcode appearing 200 times is a
+layout primitive worth rebuilding properly; one appearing twice is worth rewriting by
+hand.
+
+| Builder element | Next.js replacement | Notes |
+| :--- | :--- | :--- |
+| `et_pb_section` / `fusion_builder_row` | Semantic `<section>` + CSS Grid | Usually deletable entirely |
+| `et_pb_image` / `fusion_imageframe` | `next/image` | Re-point to migrated asset paths |
+| `et_pb_toggle` / `fusion_toggle` | `<details>`/`<summary>` | Native, accessible, zero JS |
+| `et_pb_tabs` | Small client component | Only if genuinely needed |
+| `et_pb_cta` / `fusion_button` | Design-system Button | Consolidate the variants |
+| Inline builder CSS | Design tokens | The builder CSS is not worth porting |
+
+Two checks before launch. Search the built HTML for any surviving `[` shortcode pattern —
+one leftover renders as literal text on a live page. And diff visible text content
+old-vs-new per URL: the rendered words should match closely even though the markup is
+entirely different. A large word-count drop means the stripper ate real content, not just
+wrappers.
+
+---
+
 ## Frequently Asked Questions
 
 ### Can you automatically convert Divi or Avada layouts straight to Next.js?

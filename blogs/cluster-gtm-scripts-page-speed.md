@@ -75,6 +75,87 @@ Trimming unused tag wrappers often cuts mobile JavaScript execution cleanly whil
 
 ---
 
+## Quantifying Each Tag Before You Remove It
+
+Arguing about tags is unproductive; measuring them ends the argument in ten minutes.
+Compare the same page with and without the container and read the difference in main-thread
+time, not just transfer size.
+
+```bash
+# Baseline vs GTM-blocked, same URL, same conditions
+npx lighthouse https://yourdomain.com/ \
+  --only-categories=performance \
+  --throttling-method=simulate \
+  --output=json --output-path=./with-gtm.json --quiet
+
+npx lighthouse https://yourdomain.com/ \
+  --only-categories=performance \
+  --blocked-url-patterns="*googletagmanager.com*" \
+  --throttling-method=simulate \
+  --output=json --output-path=./without-gtm.json --quiet
+
+for f in with-gtm without-gtm; do
+  node -e "
+    const r = require('./$f.json');
+    const a = r.audits;
+    console.log('$f'.padEnd(12),
+      'TBT', Math.round(a['total-blocking-time'].numericValue) + 'ms',
+      '| mainthread', Math.round(a['mainthread-work-breakdown'].numericValue) + 'ms',
+      '| JS', Math.round(a['total-byte-weight'].numericValue / 1024) + 'KB');
+  "
+done
+```
+
+Then attribute the cost per vendor with the third-party audit, which groups by entity:
+
+```bash
+node -e "
+const items = require('./with-gtm.json').audits['third-party-summary'].details.items;
+items.sort((a,b) => b.blockingTime - a.blockingTime)
+     .forEach(i => console.log(
+        String(Math.round(i.blockingTime)).padStart(6) + 'ms blocking  ' +
+        String(Math.round(i.transferSize/1024)).padStart(5) + 'KB  ' + i.entity));
+"
+```
+
+Blocking time is the number that matters. A 40KB tag that runs a heavy init loop hurts
+INP more than a 300KB image, because bytes download in parallel while JavaScript executes
+on the one thread that also handles clicks.
+
+### What to do with each result
+
+| Blocking time | Verdict | Action |
+| :--- | :--- | :--- |
+| > 250ms | Unacceptable on a marketing page | Remove, or move server-side |
+| 100–250ms | Justify it | Keep only with a named owner and a metric it feeds |
+| < 100ms | Acceptable | Load `afterInteractive` |
+| Fires on 100% of pages, used on 1 | Misconfigured | Scope the trigger to that page |
+
+The structural fixes, in order of leverage:
+
+1. **Delete tags nobody owns.** Most containers accumulate pixels for campaigns that
+   ended. If no one can name the report a tag feeds, it goes.
+2. **Scope triggers.** A checkout pixel firing on every blog post is pure cost.
+3. **Load the container late.** `strategy="afterInteractive"` at minimum;
+   `lazyOnload` for anything not needed for consent or core measurement.
+4. **Move measurement server-side.** Server-side GTM or a direct Measurement Protocol
+   call removes the client cost entirely for conversion tracking.
+
+```jsx
+// Keep consent-critical tags early; push everything else back
+<Script
+  id="gtm"
+  strategy="afterInteractive"
+  dangerouslySetInnerHTML={{ __html: `(function(w,d,s,l,i){ /* standard GTM snippet */ })(window,document,'script','dataLayer','GTM-XXXX');` }}
+/>
+```
+
+Re-run the comparison after each change. Teams routinely find that two of fifteen tags
+account for most of the blocking time — which makes the decision easy and avoids a fight
+about the other thirteen.
+
+---
+
 ## Frequently Asked Questions
 
 ### Will delaying ad pixels until `Window Loaded` break conversions?

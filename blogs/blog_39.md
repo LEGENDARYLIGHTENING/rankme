@@ -100,7 +100,7 @@ Instead, structure the workshop around active, live examination:
 2. **Quantified Financial Modeling:** Walk through interactive spreadsheets showing how a 1.2-second load delay directly strips millions of dollars from annual pipeline generation.
 3. **Candid, Unscripted Q&A:** Dedicate at least twenty minutes to unscripted questions. Answering complex technical challenges on the fly proves that your leadership team possesses genuine domain expertise rather than rehearsed marketing talking points.
 
-Explore our technical benchmarks on [fast-loading B2B websites and enterprise speed standards](/blog/fast-loading-b2b-websites-performance-benchmarks).
+Registration pages are where webinar funnels leak most, and load time is a large part of that — see our [B2B page-speed benchmarks](/blog/fast-loading-b2b-websites-performance-benchmarks) for the thresholds that matter.
 
 ---
 

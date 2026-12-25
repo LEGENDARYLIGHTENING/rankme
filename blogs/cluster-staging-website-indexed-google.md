@@ -76,6 +76,71 @@ Layering auth + `X-Robots-Tag` ensures staging previews never accidentally canni
 
 ---
 
+## Why `robots.txt` Cannot Deindex, and What Can
+
+The reflex is to add `Disallow: /` to the staging host. That is precisely the wrong move
+once pages are already indexed, and understanding why saves weeks.
+
+`robots.txt` controls **crawling**, not **indexing**. A disallowed URL that Google
+already knows about stays in the index — it just can never be re-crawled, which means
+Googlebot can never see the `noindex` you add later. You have locked the door with the
+page still inside, and the listing persists indefinitely as a URL-only result.
+
+The correct order:
+
+| Step | Action | Why this order |
+| :--- | :--- | :--- |
+| 1 | **Remove** any `Disallow` for the affected paths | Google must be able to crawl to see the removal signal |
+| 2 | Serve `X-Robots-Tag: noindex` on every staging response | Header beats meta tag — covers PDFs, JSON, images too |
+| 3 | Request removal in Search Console for the staging property | Fast temporary suppression (~6 months) |
+| 4 | Wait for re-crawl and confirm deindexing | Verify with `site:staging.yourdomain.com` |
+| 5 | **Then** add HTTP auth so it can never recur | Auth after deindexing, not before |
+
+Doing step 5 first is the other common trap: a password wall returns `401`, Googlebot
+cannot read the `noindex`, and the stale listing survives just as stubbornly.
+
+Make the header unconditional on any non-production host:
+
+```js
+// proxy.js — noindex every response on any host that is not production
+// (Next.js 16 renamed the `middleware` convention to `proxy`; on 15 and earlier
+//  use `middleware.js` with `export function middleware`. Behaviour is identical.)
+import { NextResponse } from 'next/server';
+
+const PRODUCTION_HOST = 'yourdomain.com';
+
+export function proxy(request) {
+  const host = (request.headers.get('host') || '').toLowerCase().replace(/^www\./, '');
+  const response = NextResponse.next();
+
+  if (host !== PRODUCTION_HOST) {
+    // Applies to HTML, JSON, PDFs, images — everything a meta tag cannot reach
+    response.headers.set('X-Robots-Tag', 'noindex, nofollow, noarchive');
+  }
+  return response;
+}
+
+export const config = { matcher: '/((?!_next/static|_next/image).*)' };
+```
+
+Host-based rather than env-based is deliberate: `NODE_ENV` is `production` on preview
+deployments too, so an env check leaves every preview URL indexable.
+
+Confirm it on a real deployment before trusting it:
+
+```bash
+# Staging must carry the header; production must NOT
+for h in staging.yourdomain.com yourdomain.com; do
+  printf '%-28s %s\n' "$h" "$(curl -sSI https://$h/ | grep -i x-robots-tag || echo 'none')"
+done
+```
+
+A production host returning `noindex` is the catastrophic inverse of this bug — worth
+asserting in CI, because it deindexes the real site silently and the only symptom is
+traffic going to zero.
+
+---
+
 ## Frequently Asked Questions
 
 ### How do I remove an already-indexed staging URL fast?

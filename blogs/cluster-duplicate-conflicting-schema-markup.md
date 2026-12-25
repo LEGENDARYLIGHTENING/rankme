@@ -85,6 +85,91 @@ Check your WordPress plugins, theme header scripts, and Google Tag Manager conta
 
 ---
 
+## Auditing Every JSON-LD Block a URL Actually Emits
+
+Conflicts are invisible in source view because the blocks come from different places —
+the framework layout, a plugin, a page component, and sometimes a tag manager. Extract
+them from the rendered HTML and count the types:
+
+```bash
+curl -sS https://yourdomain.com/your-page \
+  | python3 -c "
+import sys, re, json, collections
+html = sys.stdin.read()
+blocks = re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', html, re.S)
+print(f'{len(blocks)} JSON-LD block(s)')
+types = collections.Counter()
+def walk(node):
+    if isinstance(node, dict):
+        t = node.get('@type')
+        if isinstance(t, str): types[t] += 1
+        elif isinstance(t, list):
+            for x in t: types[x] += 1
+        for v in node.values(): walk(v)
+    elif isinstance(node, list):
+        for v in node: walk(v)
+for b in blocks:
+    try: walk(json.loads(b))
+    except json.JSONDecodeError as e: print('  INVALID JSON:', e)
+for t, n in types.most_common():
+    flag = '  <-- DUPLICATE' if n > 1 and t in {'Organization','WebSite','BreadcrumbList','Article','BlogPosting','Product','FAQPage','AggregateRating'} else ''
+    print(f'  {n:>2}  {t}{flag}')
+"
+```
+
+Types where more than one instance on a single URL is a genuine conflict:
+
+| Type | Allowed per URL | Conflict symptom |
+| :--- | :--- | :--- |
+| `Organization` | 1 (site-wide) | Google picks one arbitrarily; logo/name flip |
+| `WebSite` | 1 | Sitelinks searchbox stops appearing |
+| `BreadcrumbList` | 1 per trail | Breadcrumbs vanish from SERP |
+| `Article` / `BlogPosting` | 1 | Article rich result dropped |
+| `AggregateRating` | 1 per item | Ratings suppressed entirely |
+| `FAQPage` | 1 | Only one set parsed, usually the first |
+
+The fix is architectural, not cosmetic: emit **one** `@graph` per page, with stable `@id`
+values that other nodes reference instead of re-declaring.
+
+```jsx
+// Site-wide entities live once, in the root layout
+const siteGraph = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'Organization', '@id': 'https://yourdomain.com/#organization',
+      name: 'Your Company', url: 'https://yourdomain.com' },
+    { '@type': 'WebSite', '@id': 'https://yourdomain.com/#website',
+      url: 'https://yourdomain.com',
+      publisher: { '@id': 'https://yourdomain.com/#organization' } },
+  ],
+};
+```
+
+```jsx
+// Page-level schema REFERENCES those ids — it never repeats them
+const articleGraph = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'BlogPosting',
+      '@id': `https://yourdomain.com/blog/${slug}#article`,
+      headline: post.title,
+      publisher: { '@id': 'https://yourdomain.com/#organization' },  // reference, not copy
+      author: { '@id': 'https://yourdomain.com/#founder' },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': `https://yourdomain.com/blog/${slug}` } },
+  ],
+};
+```
+
+That `{ '@id': ... }` reference is the whole technique. It gives Google one
+unambiguous entity graph instead of four competing descriptions, and it keeps payload
+down — a page emitting `Organization` four times is shipping the same facts repeatedly
+while making them less trustworthy, not more.
+
+If a plugin or tag manager injects its own block, disable it there rather than trying to
+reconcile both. Two valid blocks still conflict.
+
+---
+
 ## Frequently Asked Questions
 
 ### Can two separate JSON-LD `<script>` tags exist on the same page?

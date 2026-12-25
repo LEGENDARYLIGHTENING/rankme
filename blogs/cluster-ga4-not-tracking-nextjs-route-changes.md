@@ -89,6 +89,97 @@ Also inspect **Admin → Events → Custom events** once a quarter to confirm no
 
 ---
 
+## A Pageview Listener That Cannot Double-Count
+
+The App Router changes the URL without a document load, so GA4's automatic pageview
+fires once — on first paint — and never again. The usual fix (a `usePathname()` effect)
+then over-corrects and double-counts the first view, because Enhanced Measurement
+already sent it.
+
+Both problems are solved by disabling the automatic send and owning every pageview:
+
+```jsx
+// app/analytics.jsx
+'use client';
+import { useEffect, useRef } from 'react';
+import { usePathname, useSearchParams } from 'next/navigation';
+
+export default function Analytics({ measurementId }) {
+  const pathname = usePathname();
+  const searchParams = useSearchParams();
+  const lastSent = useRef(null);
+
+  useEffect(() => {
+    if (typeof window.gtag !== 'function') return;
+
+    const qs = searchParams.toString();
+    const url = pathname + (qs ? `?${qs}` : '');
+
+    // Guard against StrictMode double-invoke and no-op param churn
+    if (lastSent.current === url) return;
+    lastSent.current = url;
+
+    window.gtag('event', 'page_view', {
+      page_path: url,
+      page_location: window.location.href,
+      page_title: document.title,
+      send_to: measurementId,
+    });
+  }, [pathname, searchParams, measurementId]);
+
+  return null;
+}
+```
+
+The critical half is the config — `send_page_view: false` is what prevents the duplicate:
+
+```jsx
+// app/layout.jsx
+import Script from 'next/script';
+import { Suspense } from 'react';
+import Analytics from './analytics';
+
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <body>
+        {children}
+        <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
+                strategy="afterInteractive" />
+        <Script id="ga-init" strategy="afterInteractive">{`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', '${GA_ID}', { send_page_view: false });
+        `}</Script>
+        {/* useSearchParams() requires a Suspense boundary */}
+        <Suspense fallback={null}>
+          <Analytics measurementId={GA_ID} />
+        </Suspense>
+      </body>
+    </html>
+  );
+}
+```
+
+Three details that cause real bugs if skipped:
+
+| Detail | Omitting it causes |
+| :--- | :--- |
+| `send_page_view: false` | Every first pageview counted twice |
+| `<Suspense>` around the listener | Build error: `useSearchParams` must be wrapped |
+| `lastSent` ref guard | StrictMode double-fires in development |
+| Explicit `page_title` | GA4 reports the *previous* page's title on soft nav |
+
+Verify with DebugView rather than Realtime — Realtime aggregates and hides duplicates.
+Open DevTools, filter the Network tab to `collect?`, and soft-navigate between three
+pages. You want exactly three `page_view` hits with three distinct `dl` values. Two hits
+on the first page means `send_page_view` is still on.
+
+---
+
 ## Frequently Asked Questions
 
 ### Does missing route tracking affect Google Search Console?

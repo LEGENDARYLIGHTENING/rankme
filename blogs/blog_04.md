@@ -143,8 +143,8 @@ Ensure your root layout injects an interconnected JSON-LD schema linking your br
       "url": "https://rankursite.com",
       "logo": "https://rankursite.com/logo.png",
       "sameAs": [
-        "https://www.linkedin.com/company/rankur",
-        "https://twitter.com/moksh_rankur",
+        "https://www.linkedin.com/company/rankursite/",
+        "https://x.com/Rankursiteoffic",
         "https://skillshop.credential.net/4de8075c-d494-4e05-b6ed-1bb204e4e982"
       ]
     },

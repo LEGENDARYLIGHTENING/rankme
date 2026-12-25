@@ -49,16 +49,80 @@ Pair this with our guide to [international B2B SEO, hreflang validation, and avo
 When serving multiple countries or languages (for example `/usa`, `/uk`, `/canada`), inconsistent trailing slashes, missing `hreflang` reciprocals, or automatic IP redirects confuse Googlebot and fragment rankings.
 
 ```js
-// Example clean metadata helper for regional pages
-export function buildRegionalAlternates(pathSuffix, locales) {
-  const languages = {};
-  for (const loc of locales) {
-    languages[loc.hreflang] = `https://yourdomain.com/${loc.slug}${pathSuffix}`;
-  }
-  languages['x-default'] = `https://yourdomain.com${pathSuffix}`;
-  return {
-    canonical: `https://yourdomain.com${pathSuffix}\
+// src/lib/i18n.js — one source of truth for locales and alternates
+export const LOCALES = [
+  { slug: '',   hreflang: 'en' },   // default locale lives at the root
+  { slug: 'de', hreflang: 'de' },
+  { slug: 'fr', hreflang: 'fr' },
+];
 
+const ORIGIN = 'https://yourdomain.com';
+
+/** Build self-referencing canonical + reciprocal hreflang for one path. */
+export function buildRegionalAlternates(pathSuffix, currentSlug = '') {
+  const languages = {};
+
+  for (const loc of LOCALES) {
+    const prefix = loc.slug ? `/${loc.slug}` : '';
+    languages[loc.hreflang] = `${ORIGIN}${prefix}${pathSuffix}`;
+  }
+  // x-default always points at the unprefixed default locale
+  languages['x-default'] = `${ORIGIN}${pathSuffix}`;
+
+  const selfPrefix = currentSlug ? `/${currentSlug}` : '';
+  return {
+    canonical: `${ORIGIN}${selfPrefix}${pathSuffix}`,
+    languages,
+  };
+}
+```
+
+Wire it into `generateMetadata` so every locale emits its own canonical rather than
+inheriting the default one:
+
+```js
+// app/[locale]/blog/[slug]/page.jsx
+import { buildRegionalAlternates } from '@/src/lib/i18n';
+
+export async function generateMetadata({ params }) {
+  const { locale, slug } = await params;
+  const { canonical, languages } = buildRegionalAlternates(`/blog/${slug}`, locale);
+
+  return {
+    alternates: { canonical, languages },
+    openGraph: { url: canonical },
+  };
+}
+```
+
+The switcher itself must rebuild the **current** path rather than jumping to the
+locale root. That is the single line most teams get wrong:
+
+```jsx
+'use client';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import { LOCALES } from '@/src/lib/i18n';
+
+export default function LocaleSwitcher({ locale }) {
+  const pathname = usePathname();
+  // strip the existing locale segment, keep everything after it
+  const bare = pathname.replace(/^\/(?:de|fr)(?=\/|$)/, '') || '/';
+
+  return (
+    <nav aria-label="Language">
+      {LOCALES.filter((l) => l.slug !== locale).map((l) => (
+        <Link key={l.hreflang} href={l.slug ? `/${l.slug}${bare}` : bare} hrefLang={l.hreflang}>
+          {l.hreflang.toUpperCase()}
+        </Link>
+      ))}
+    </nav>
+  );
+}
+```
+
+Because this renders real `<a href>` elements, every alternate stays crawlable —
+an `onClick` + `router.push()` switcher is invisible to Googlebot.
 
 ---
 
@@ -71,6 +135,83 @@ After adding regional pages (`/usa`, `/uk`, `/canada`, `/australia`), verify tha
 - **Keep `x-default` pointed at your global homepage (`/`):** Gives search engines a clean fallback when a searcher's region isn't explicitly covered.
 
 Test one page per region using a raw `curl -s` check for `rel="alternate"` and `rel="canonical"` tags before scaling up to dozens of regional landing pages.
+
+---
+
+## Handling Pages That Do Not Exist in Every Locale
+
+Deep-link switching only stays clean when you decide, explicitly, what happens for a
+page that has no translation. There are three defensible behaviours — and one that
+quietly destroys crawl budget.
+
+| Strategy | Switcher behaviour | `hreflang` emitted | Use when |
+| :--- | :--- | :--- | :--- |
+| **Omit the locale** | Hide/disable that language for this page | No alternate for the missing locale | Default. Safest for search engines. |
+| **Link to translated parent** | Send to `/de/blog` instead of the post | No alternate for the missing locale | Large archives with partial translation |
+| **Serve source language under prefix** | `/de/blog/post` renders English | Alternate only if content genuinely differs | Legal/compliance pages that must exist everywhere |
+| **Auto-stub every route** ❌ | Renders empty or machine-translated shell | Reciprocal alternates to thin pages | Never — this is how you get thousands of "Crawled, currently not indexed" URLs |
+
+The rule that keeps the graph valid: **only emit an `hreflang` alternate for a URL that
+genuinely returns `200` with real content in that language.** A reciprocal tag pointing
+at a stub is worse than no tag at all, because it invites Google to crawl and then
+discard the page — and you can watch that happen in the
+[Crawled, currently not indexed report](/blog/crawled-currently-not-indexed-fix).
+
+Encode the decision in your route so it cannot drift:
+
+```js
+// app/[locale]/blog/[slug]/page.jsx
+import { notFound } from 'next/navigation';
+import { getPost, getTranslations } from '@/src/lib/content';
+
+export const dynamicParams = false;
+
+export async function generateStaticParams() {
+  // Generate ONLY the locale/slug pairs that actually have content.
+  const out = [];
+  for (const post of await getPost.all()) {
+    for (const locale of await getTranslations(post.slug)) {
+      out.push({ locale, slug: post.slug });
+    }
+  }
+  return out;
+}
+```
+
+With `dynamicParams = false`, a request for an untranslated pair returns a genuine
+`404` instead of rendering an empty shell — no stub, no thin page, no wasted crawl.
+
+---
+
+## Verifying Locale Routing Before You Scale It
+
+Check the HTML the crawler actually receives, not the browser view after hydration.
+Run this against one page per locale:
+
+```bash
+for u in "/blog/pricing-guide" "/de/blog/pricing-guide" "/fr/blog/pricing-guide"; do
+  echo "--- $u"
+  curl -sS "https://yourdomain.com$u" \
+    | grep -oE '<html[^>]*lang="[^"]*"|rel="canonical" href="[^"]*"|hreflang="[^"]*" href="[^"]*"'
+done
+```
+
+Four assertions must hold on every locale:
+
+1. **`<html lang>` matches the URL prefix.** `/de/...` must emit `lang="de"`, not the
+   layout's hardcoded default.
+2. **The canonical is self-referencing.** `/de/blog/x` canonicalizes to `/de/blog/x` —
+   never to the English original. A cross-locale canonical tells Google to drop the
+   translation entirely.
+3. **Alternates are reciprocal.** If `/de/blog/x` lists `/fr/blog/x`, then
+   `/fr/blog/x` must list `/de/blog/x` and both must list themselves. One-directional
+   sets are silently ignored.
+4. **Every alternate returns `200` directly** — no `301`, no `404`. Verify with
+   `curl -o /dev/null -w '%{http_code} %{url_effective}'` on each extracted URL.
+
+Build this into CI rather than running it by hand. A locale regression is invisible in
+the UI — the switcher still "works" — and surfaces weeks later as collapsed
+international impressions in Search Console.
 
 ---
 

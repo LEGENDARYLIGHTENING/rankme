@@ -85,6 +85,87 @@ Even when your page component calls `notFound()`, a broad rewrite rule or catch-
 
 ---
 
+## Returning the Right Status Code for Each Failure Class
+
+"Not found" is not one state. A URL that never existed, a URL that existed and was
+deliberately removed, and a URL that is merely unpublished need three different
+responses — and Google treats them very differently.
+
+| Situation | Correct status | Next.js mechanism | Google's behaviour |
+| :--- | :--- | :--- | :--- |
+| Slug never existed (typo, scraped junk) | `404` | `notFound()` | Drops after re-crawl; no penalty |
+| Page intentionally deleted for good | `410` | Middleware early return | Drops **faster** than 404 |
+| Content exists but is unpublished/draft | `404` + `noindex` | `notFound()` guard on status | Will not index the shell |
+| URL moved to a new slug | `301` | `next.config` redirect | Passes signals to the new URL |
+| Temporarily unavailable | `503` | Route handler | Retries later, keeps the URL |
+
+The mistake that costs rankings is returning `200` with an "oops, nothing here" page.
+Google calls that a **soft 404**, and because the response says success, the empty page
+can sit in the index for weeks competing with your real content.
+
+Lock the dynamic segment so only real slugs ever render:
+
+```js
+// app/blog/[slug]/page.jsx
+import { notFound } from 'next/navigation';
+import { getPublishedSlugs, getPost } from '@/src/lib/content';
+
+// Any slug NOT returned by generateStaticParams 404s instead of rendering on demand.
+export const dynamicParams = false;
+
+export async function generateStaticParams() {
+  const slugs = await getPublishedSlugs();   // published only — never drafts
+  return slugs.map((slug) => ({ slug }));
+}
+
+export default async function Page({ params }) {
+  const { slug } = await params;
+  const post = await getPost(slug);
+
+  // Defence in depth: even if a draft slipped into params, refuse to render it.
+  if (!post || post.status !== 'published') notFound();
+
+  return <Article post={post} />;
+}
+```
+
+For deliberately retired URLs, answer before the router ever runs:
+
+```js
+// proxy.js  (Next.js 16 renamed `middleware` to `proxy`; identical behaviour.
+//            On Next 15 and earlier, use `middleware.js` / `export function middleware`.)
+import { NextResponse } from 'next/server';
+import goneSlugs from './src/data/goneSlugs.json';
+
+const GONE = new Set(goneSlugs);
+
+export function proxy(request) {
+  const slug = request.nextUrl.pathname.replace(/^\/blog\//, '');
+  if (GONE.has(slug)) {
+    return new NextResponse('410 Gone', {
+      status: 410,
+      headers: { 'Content-Type': 'text/plain', 'X-Robots-Tag': 'noindex' },
+    });
+  }
+  return NextResponse.next();
+}
+```
+
+Verify the status codes rather than the rendered page — a styled 404 looks identical to
+a soft 404 in a browser:
+
+```bash
+for u in /blog/real-post /blog/never-existed /blog/deleted-last-year; do
+  printf '%-32s %s\n' "$u" "$(curl -s -o /dev/null -w '%{http_code}' https://yourdomain.com$u)"
+done
+```
+
+Expect `200`, `404`, `410` in that order. Anything returning `200` for the last two is a
+soft 404 and needs fixing before it reaches
+[Google Search Console's soft 404 report](/blog/google-search-console-soft-404-fix).
+
+---
+
 ## Frequently Asked Questions
 
 ### Why does a deleted blog post still appear in Google as a Soft 404?

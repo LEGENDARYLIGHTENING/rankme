@@ -79,6 +79,64 @@ Honesty and precision build instant trust with skeptical B2B evaluators.
 
 ---
 
+## Proof Technical Buyers Can Independently Verify
+
+Early-stage SaaS has no recognizable logos to show, and the instinct is to compensate with
+adjectives. Technical buyers discount adjectives entirely. What moves them is anything
+they can check without asking you.
+
+The distinction is verifiability, not volume:
+
+| Weak (unverifiable) | Strong (checkable) |
+| :--- | :--- | 
+| "Enterprise-grade security" | A `/security` page listing actual controls and sub-processors |
+| "Trusted by industry leaders" | Named customers, or an honest "we're early, here's who we work with" |
+| "99.9% uptime" | A public status page with real incident history |
+| "Fast and reliable" | Published API latency, or a link to your status page metrics |
+| "GDPR compliant" | A DPA available on request, named data regions |
+| "Loved by developers" | Public docs, a changelog with dates, a real repo |
+| "Expert team" | Named people with verifiable backgrounds |
+
+The pattern: every strong item points at something existing *outside* the marketing page.
+That is what makes it credible — it could be falsified, and it isn't.
+
+### The assets worth building first
+
+1. **A changelog with real dates.** Nothing signals an alive product more cheaply. A
+   changelog showing steady shipping over months answers "will this company exist next
+   year" better than any claim.
+2. **A public status page.** Including past incidents. Buyers evaluating reliability read
+   *how you handled* outages; a page with no incidents and no history reads as either new
+   or hidden.
+3. **A real security page.** Not a trust-badge image — the actual list: authentication
+   methods, encryption at rest and in transit, who your sub-processors are, where data is
+   stored, how to report a vulnerability.
+4. **Accessible documentation.** Un-gated, indexable, searchable. Docs are read during
+   evaluation more than any marketing page, and gating them removes you from
+   consideration silently.
+5. **Named humans.** A founder with a verifiable track record outperforms a stock team
+   photo. For early-stage especially, buyers are underwriting the people.
+
+### What actively damages credibility
+
+- **Fabricated logos or testimonials.** A single unverifiable claim invalidates the rest,
+  and prospects do check — reverse image search and LinkedIn take seconds.
+- **Invented statistics.** "Companies see 3× pipeline growth" with no source reads as
+  marketing noise to exactly the audience you want.
+- **Badges that link nowhere.** A compliance badge that is an image rather than a link to
+  a report is worse than no badge.
+- **Testimonials with no attribution.** "— CTO, Fortune 500 company" is treated as fiction.
+  A named person at a named company, even a small one, is worth more.
+- **A pricing page that says "Contact sales" with no range.** It reads as either
+  inconsistent pricing or an unwillingness to be pinned down.
+
+The honest version of early-stage positioning outperforms the inflated one with this
+audience. "We're eighteen months old, here are three customers in your segment, here is
+our changelog and status page" is a stronger case than borrowed enterprise language,
+because every part of it can be checked — and checking it is what builds the trust.
+
+---
+
 ## Frequently Asked Questions
 
 ### How many customer testimonials do you need to convert B2B buyers?

@@ -90,6 +90,73 @@ Changing the image filename when doing a major thumbnail overhaul guarantees eve
 
 ---
 
+## Tracing Which Layer Is Serving the Old Tag
+
+Stale metadata has four possible owners, and they fail in a fixed order. Testing them
+out of order wastes hours — people usually start with the social platform, which is the
+*least* likely culprit.
+
+Walk it from the origin outward:
+
+```bash
+URL="https://yourdomain.com/blog/your-post"
+
+# 1. ORIGIN — bypass the CDN entirely. If this is stale, it is a build problem.
+curl -sS -H 'Cache-Control: no-cache' -H 'Pragma: no-cache' "$URL" \
+  | grep -oE '<title>[^<]*|property="og:(title|image|url)" content="[^"]*'
+
+# 2. CDN — is the edge holding a cached copy?
+curl -sSI "$URL" | grep -iE 'x-vercel-cache|age|cache-control|x-nextjs-'
+```
+
+| Layer | Signal that it is the culprit | Fix |
+| :--- | :--- | :--- |
+| **Build output** | Origin fetch with `no-cache` still shows old tag | `generateMetadata` reading stale data; rebuild |
+| **ISR / data cache** | `x-nextjs-cache: HIT`, `age` high | `revalidatePath()` or shorter `revalidate` |
+| **CDN edge** | `x-vercel-cache: HIT`, origin is correct | Purge, or set `s-maxage` deliberately |
+| **Social scraper** | Origin + CDN correct, card still old | Re-scrape in the platform's debugger |
+
+Only the fourth needs a platform debugger — and each caches independently, so clearing
+one does nothing for the others:
+
+- **LinkedIn** — Post Inspector (`linkedin.com/post-inspector/`). Caches roughly 7 days
+  and will not re-fetch early; a changed `og:image` URL is the only reliable bypass.
+- **Facebook / Instagram** — Sharing Debugger, "Scrape Again".
+- **X/Twitter** — reads the card fresh more often; usually resolves on its own.
+- **Slack / WhatsApp** — append a throwaway query (`?v=2`) to force a new unfurl.
+
+Because LinkedIn's cache is effectively immutable for a week, **version the asset path
+rather than overwriting it**:
+
+```js
+// Changing the filename guarantees a fresh fetch; overwriting og-image.jpg does not.
+export const metadata = {
+  openGraph: {
+    images: [{ url: 'https://yourdomain.com/og/post-slug-v2.jpg', width: 1200, height: 630 }],
+  },
+};
+```
+
+If `generateMetadata` reads from a CMS, the stale value is usually the fetch cache, not
+the renderer. Make the dependency explicit so a content edit actually invalidates it:
+
+```js
+export async function generateMetadata({ params }) {
+  const { slug } = await params;
+  const post = await fetch(`${API}/posts/${slug}`, {
+    next: { tags: [`post:${slug}`], revalidate: 3600 },
+  }).then((r) => r.json());
+
+  return { title: post.title, description: post.excerpt };
+}
+```
+
+Then invalidate on publish from your CMS webhook with
+`revalidateTag(\`post:${slug}\`)` — targeted, instant, and it does not require a
+full redeploy.
+
+---
+
 ## Frequently Asked Questions
 
 ### Why does WhatsApp keep showing my old preview even after LinkedIn updated?

@@ -1,6 +1,7 @@
 import ServiceLandingPage from '../../../src/components/ServiceLandingPage';
 import { constructMetadata } from '../../../src/components/Seo';
 import JsonLd, { buildBreadcrumbSchema, buildFaqSchema } from '../../../src/components/JsonLd';
+import sitemapStats from '../../../src/data/sitemap-stats.json';
 
 export const metadata = constructMetadata({
   title: 'Webflow & WordPress to Next.js Migration Without SEO Loss | Rankur',
@@ -94,7 +95,7 @@ export default function Page() {
         proofText="Every migration standard deployed for clients runs live in production today:"
         proofPoints={[
           'Wafa Educational & Charitable Trust (wafatrustindia.org): Full WordPress-to-Next.js 16 migration on Vercel Edge achieving Lighthouse 97 desktop and clean on-page technical SEO.',
-          'Rankur (rankursite.com): Automated sitemap and redirect gates verifying 202/202 live sitemap URLs at 200 OK with zero redirect or canonical mismatches.',
+          `Rankur (rankursite.com): Automated sitemap and redirect gates verifying ${sitemapStats.canonicalUrlCount}/${sitemapStats.canonicalUrlCount} live sitemap URLs at 200 OK with zero redirect or canonical mismatches.`,
         ]}
         faqs={faqs}
       />

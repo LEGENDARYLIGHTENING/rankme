@@ -76,6 +76,65 @@ That loop keeps every blog post grounded in actual buyer frustration rather than
 
 ---
 
+## Measuring Whether Community Mentions Actually Surface
+
+The reason to care about community threads is retrieval, not referral traffic. A thread
+that sends you forty visitors may be cited in hundreds of AI answers — and your analytics
+will show almost none of it. Measure the citation, not the click.
+
+Run a fixed prompt set on a schedule and record what gets cited. The prompts must mirror
+how buyers actually ask, not how you describe yourself:
+
+| Prompt pattern | What it tests |
+| :--- | :--- |
+| "Best `<category>` for `<specific use case>`" | Category inclusion |
+| "`<Competitor>` alternatives for `<segment>`" | Displacement visibility |
+| "Is `<your brand>` any good for `<use case>`" | Sentiment of what is retrieved |
+| "Who should I hire for `<specific problem>`" | High-intent recommendation surface |
+
+Log four things per run: the prompt, whether you were named, which URLs were cited, and
+what the sources actually said. The third column is the one that changes strategy — when
+a competitor is cited via a community thread you are absent from, that thread is the
+asset, not their website.
+
+Track it in a flat file so trends survive tool changes:
+
+```bash
+# citations.csv — append one row per prompt per run
+date,engine,prompt_id,brand_named,cited_domains,sentiment
+2026-12-25,chatgpt,cat-01,no,"g2.com;reddit.com/r/..",neutral
+2026-12-25,perplexity,cat-01,yes,"yourdomain.com;reddit.com/r/..",positive
+```
+
+### What genuinely earns retrieval
+
+Threads get cited when they answer a specific question with specific detail. The
+participation that works looks like engineering support, not marketing:
+
+- **Answer the exact question asked**, including when the honest answer is "this tool is
+  not a fit for that." Hedged, universally positive answers read as promotional and get
+  downranked by readers and models alike.
+- **Post the detail that is hard to find** — a real config, a measured number from your
+  own system, a failure mode and how you hit it. Generic advice is already abundant;
+  specifics are what get quoted.
+- **Disclose affiliation plainly** in the comment itself. It costs nothing in credibility
+  and removes the main reason moderators remove otherwise-useful answers.
+- **Let the link be optional.** A comment that stands alone without a link, and mentions
+  your product only where directly relevant, survives moderation and keeps being
+  retrieved for years.
+
+What reliably fails: new accounts posting links, multiple accounts agreeing with each
+other, and recommending yourself in a thread you did not otherwise contribute to. Beyond
+the ban risk, these produce exactly the thin, promotional text that retrieval systems
+discount — so the effort buys nothing even when it survives.
+
+The durable play is converting what you learn into your own content. A thread where five
+people describe the same failure is a validated topic; the
+[content AI answers actually cite](/blog/creating-source-authoritative-content-ai-systems)
+is the version that answers it with real specifics on a page you control.
+
+---
+
 ## Frequently Asked Questions
 
 ### Should a B2B company buy fake Reddit comment campaigns?

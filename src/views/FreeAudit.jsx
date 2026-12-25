@@ -51,6 +51,57 @@ const deliverableSample = [
   },
 ];
 
+const auditChecks = [
+  {
+    area: 'Speed & Rendering',
+    intro: 'What a real device and a crawler each receive, rather than a lab score in isolation.',
+    items: [
+      'Mobile and desktop LCP, INP, and CLS, with the element actually responsible for each',
+      'Render-blocking resources and third-party script cost measured as main-thread blocking time, not transfer size',
+      'Whether critical content exists in the initial HTML or only after hydration',
+      'Image delivery: formats, dimensions, and whether the largest element is prioritised',
+    ],
+  },
+  {
+    area: 'Technical SEO & Index Hygiene',
+    intro: 'The checks that decide whether a page is eligible to rank at all.',
+    items: [
+      'Sitemap parity: every submitted URL returning 200, with no redirects or noindex leaks',
+      'Redirect behaviour, including chains created by two rules firing in sequence',
+      'Canonical conflicts, including pages that ask to be indexed while pointing elsewhere',
+      'Orphaned pages that no internal link reaches',
+      'Status-code correctness: 404 against 410 against soft 404 returning 200',
+    ],
+  },
+  {
+    area: 'AI Search Visibility',
+    intro: 'Whether answer engines can reach, read, and quote the page.',
+    items: [
+      'Crawler access for GPTBot, PerplexityBot, ClaudeBot and others at both robots.txt and firewall level',
+      'Whether your pricing, scope, and claims exist as visible text or only inside JSON-LD',
+      'Entity consistency across your schema graph, llms.txt, and third-party profiles',
+      'Which competitors are currently cited for your category prompts',
+    ],
+  },
+  {
+    area: 'Conversion & Form Friction',
+    intro: 'Where a qualified visitor stops short of contacting you.',
+    items: [
+      'Competing calls to action that split attention on high-intent pages',
+      'Form field count, validation behaviour, and what happens on failure',
+      'Whether proof sits near the decision point or at the bottom of the page',
+      'Whether submissions actually arrive — the most expensive failure, and the quietest',
+    ],
+  },
+];
+
+const notIncluded = [
+  'A 60-page automated PDF with every warning a crawler can emit',
+  'Keyword volume exports you can pull from any tool yourself',
+  'Competitor backlink lists without context on what to do about them',
+  'A recommendation to rebuild when the data does not support one',
+];
+
 const bottleneckOptions = [
   'Traffic but zero booked calls',
   'Slow WordPress / Webflow site',
@@ -434,6 +485,111 @@ export default function FreeAudit() {
                 <p style={{ fontSize: '0.88rem', color: 'var(--color-text-muted)', lineHeight: '1.6' }}>{stepItem.desc}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Detailed check lists — what each layer actually covers */}
+      <section id="audit-checks" style={{ padding: 'var(--space-5xl) 0', backgroundColor: 'var(--color-dark-surface)' }}>
+        <div className="container">
+          <p className="section-label">Scope</p>
+          <h2 className="section-title">Every Check Run on Your Site</h2>
+          <p className="section-subtitle" style={{ marginBottom: 'var(--space-3xl)' }}>
+            A B2B website audit is only useful if it names the specific thing costing you inquiries.
+            These are the checks behind each of the four layers above.
+          </p>
+
+          <div style={{ display: 'grid', gap: 'var(--space-xl)' }}>
+            {auditChecks.map((group, i) => (
+              <div
+                key={i}
+                style={{
+                  backgroundColor: 'var(--color-card-bg)',
+                  border: '1px solid var(--color-border)',
+                  borderRadius: '12px',
+                  padding: 'var(--space-xl)',
+                }}
+              >
+                <h3 style={{ fontSize: '1.15rem', marginBottom: 'var(--space-xs)', color: 'var(--color-white)' }}>
+                  {group.area}
+                </h3>
+                <p style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem', lineHeight: '1.65', marginBottom: 'var(--space-md)' }}>
+                  {group.intro}
+                </p>
+                <ul style={{ margin: 0, paddingLeft: '1.1rem', display: 'grid', gap: '0.5rem' }}>
+                  {group.items.map((item, j) => (
+                    <li key={j} style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem', lineHeight: '1.6' }}>
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Honest scope boundary */}
+      <section id="audit-not-included" style={{ padding: 'var(--space-5xl) 0' }}>
+        <div className="container">
+          <p className="section-label">Scope Boundary</p>
+          <h2 className="section-title">What This Audit Deliberately Does Not Include</h2>
+          <p className="section-subtitle" style={{ marginBottom: 'var(--space-2xl)' }}>
+            Most free audits are a lead magnet wearing a report. Naming what is excluded is
+            the fastest way to show what is actually being done.
+          </p>
+          <ul style={{ margin: 0, paddingLeft: '1.1rem', display: 'grid', gap: '0.65rem', maxWidth: '760px' }}>
+            {notIncluded.map((item, i) => (
+              <li key={i} style={{ color: 'var(--color-text-muted)', fontSize: '0.95rem', lineHeight: '1.65' }}>
+                {item}
+              </li>
+            ))}
+          </ul>
+          <p style={{ color: 'var(--color-text-muted)', fontSize: '0.95rem', lineHeight: '1.7', maxWidth: '760px', marginTop: 'var(--space-xl)' }}>
+            The brief is short on purpose. A prioritised list of the few things that change
+            outcomes is more useful than an exhaustive list of everything a scanner can flag.
+          </p>
+        </div>
+      </section>
+
+      {/* First-party worked example */}
+      <section id="audit-example" style={{ padding: 'var(--space-5xl) 0', backgroundColor: 'var(--color-dark-surface)' }}>
+        <div className="container">
+          <p className="section-label">Worked Example</p>
+          <h2 className="section-title">The Same Process, Run on This Site</h2>
+          <div style={{ maxWidth: '820px' }}>
+            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.95rem', lineHeight: '1.75', marginBottom: 'var(--space-lg)' }}>
+              The clearest way to show what a teardown produces is to point at one that was
+              carried out here, on rankursite.com, using the same four layers.
+            </p>
+            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.95rem', lineHeight: '1.75', marginBottom: 'var(--space-lg)' }}>
+              The index-hygiene pass found near-duplicate articles competing for the same query,
+              pages with no internal link pointing at them, and composed redirects where two
+              rules fired in sequence and turned a single hop into two. Consolidating the
+              duplicates, linking the orphans, and resolving redirects to their final
+              destination in one hop left every URL in the sitemap returning{' '}
+              <strong style={{ color: 'var(--color-white)' }}>200 OK with no redirect or canonical mismatch</strong>,
+              verified by an automated gate that now fails the build if that stops being true.
+            </p>
+            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.95rem', lineHeight: '1.75', marginBottom: 'var(--space-lg)' }}>
+              The conversion layer produced an uncomfortable finding, which is the point of
+              running it honestly: the service and audit pages were considerably thinner than
+              the supporting articles pointing at them. The pages meant to convert had received
+              the least attention. That is the kind of thing an automated score does not surface,
+              because nothing on those pages is technically broken.
+            </p>
+            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.95rem', lineHeight: '1.75' }}>
+              Your brief will read the same way: what is leaking, what it is costing, and which
+              two or three fixes to do first.{' '}
+              <Link href="/case-studies" style={{ color: 'var(--color-gold)' }}>
+                See the client work
+              </Link>{' '}
+              or{' '}
+              <Link href="/services/webflow-wordpress-to-nextjs-migration" style={{ color: 'var(--color-gold)' }}>
+                read how migrations are handled without losing rankings
+              </Link>
+              .
+            </p>
           </div>
         </div>
       </section>

@@ -11,11 +11,37 @@ const sharp = require('sharp');
 
 const isPostbuild = process.argv.includes('--postbuild');
 const errors = [];
+const warnings = [];
 
 const DANGLING_TITLE_END_RE = /\b(?:for|of|in|on|to|at|by|with|from|into|than|and|or|but|nor|so|yet|a|an|the|that|which|who|whom|whose|your|our|their|my|its|need)\s*$/i;
 
 function fail(msg) {
   errors.push(msg);
+}
+
+// Advisory only — never fails the build. Word count is a FLOOR to notice, not a
+// target to hit: a hard gate here would push drafts toward filler/boilerplate,
+// which is exactly the regression that had to be reverted on 2026-12-25.
+function warn(msg) {
+  warnings.push(msg);
+}
+
+function checkIndexedWordCounts() {
+  const MIN_WORDS = 800;
+  const idxPath = path.join(rootDir, 'src/data/blogs-index.json');
+  const triagePath = path.join(rootDir, 'src/data/blog-triage.json');
+  if (!fs.existsSync(idxPath) || !fs.existsSync(triagePath)) return;
+
+  const blogs = JSON.parse(fs.readFileSync(idxPath, 'utf8'));
+  const keep = new Set(JSON.parse(fs.readFileSync(triagePath, 'utf8')).keepSlugs || []);
+
+  const thin = blogs
+    .filter((b) => b.slug && keep.has(b.slug) && (b.wordCount || 0) < MIN_WORDS)
+    .sort((x, y) => (x.wordCount || 0) - (y.wordCount || 0));
+
+  for (const b of thin) {
+    warn(`[thin-content] ${b.slug} is ${b.wordCount}w (< ${MIN_WORDS}w). Add substance specific to this post — do NOT pad with shared boilerplate.`);
+  }
 }
 
 function decodeHtmlEntities(s) {
@@ -432,7 +458,7 @@ async function runPrebuildChecks() {
   const nextCfgLatest = fs.readFileSync(path.join(rootDir, 'next.config.mjs'), 'utf8');
   const vercelLatest = JSON.parse(fs.readFileSync(path.join(rootDir, 'vercel.json'), 'utf8'));
   if (!nextCfgLatest.includes('skipTrailingSlashRedirect: true')) {
-    fail('[S3/L1] next.config.mjs must enable skipTrailingSlashRedirect: true so middleware returns 301 instead of 308');
+    fail('[S3/L1] next.config.mjs must enable skipTrailingSlashRedirect: true so proxy.js returns 301 instead of 308');
   }
   for (const hKey of ['Strict-Transport-Security', 'X-Content-Type-Options', 'X-Frame-Options', 'Referrer-Policy', 'Permissions-Policy', 'Content-Security-Policy']) {
     if (!nextCfgLatest.includes(hKey)) fail(`[S8] next.config.mjs missing header ${hKey}`);
@@ -794,11 +820,19 @@ if (isPostbuild) {
   }
 }
 
+checkIndexedWordCounts();
+
+if (warnings.length > 0) {
+  console.warn(`\n⚠️  seo-check: ${warnings.length} advisory warning(s) (build NOT failed):`);
+  warnings.slice(0, 20).forEach((w) => console.warn('  -', w));
+  if (warnings.length > 20) console.warn(`  ... and ${warnings.length - 20} more.`);
+}
+
 if (errors.length > 0) {
   console.error(`\n❌ seo-check FAILED with ${errors.length} error(s):`);
   errors.slice(0, 30).forEach(e => console.error('  -', e));
   if (errors.length > 30) console.error(`  ... and ${errors.length - 30} more.`);
   process.exit(1);
 } else {
-  console.log('✅ seo-check PASSED (0 violations).');
+  console.log(`✅ seo-check PASSED (0 violations${warnings.length ? `, ${warnings.length} warning(s)` : ''}).`);
 }

@@ -82,6 +82,72 @@ That protects hard-earned search history while immediately unlocking faster mobi
 
 ---
 
+## Deciding With an Exit-Cost Test, Not a Feature List
+
+Feature comparisons make this decision look close. It is not usually close, because the
+features both platforms have are rarely what constrains a growing B2B site — and the
+constraint that matters is how hard it is to leave.
+
+Run the exit test before you evaluate anything else: **if you had to move off this
+platform in 18 months, what would you be able to take with you?**
+
+| Asset | Wix | Custom (Next.js) |
+| :--- | :--- | :--- |
+| Content | Exportable, format-limited | Plain files or your own DB |
+| URL structure | Platform-constrained | Entirely yours |
+| Design/templates | Not portable | Portable code |
+| Custom functionality | Rebuilt from scratch | Moves with the repo |
+| Image assets | Platform CDN URLs | Your own storage |
+| Redirects you configured | Re-created manually | Versioned in config |
+| Analytics & tracking | Re-implemented | Moves with the code |
+
+That table is the real cost difference. The monthly subscription is the visible price; the
+rebuild you pay for later is the actual one.
+
+### Where the practical ceiling sits
+
+Wix is genuinely the right answer for a brochure site that needs to exist next week and
+will not change much. The pressure points that reliably force a move:
+
+- **Core Web Vitals on mobile.** Platform-controlled script loading leaves limited headroom
+  — you cannot remove what you did not add.
+- **Technical SEO control.** Programmatic sitemaps, per-page JSON-LD graphs, `X-Robots-Tag`
+  headers, and redirect logic are either constrained or unavailable.
+- **Content scale.** Templated pages generated from a data source — the mechanism behind
+  most B2B organic growth — is not a builder workflow.
+- **Integrations.** Anything needing server-side logic against your CRM, product database,
+  or auth system hits the wall first.
+
+```bash
+# Measure the ceiling on your own site before arguing about it
+npx lighthouse https://yoursite.com/ --only-categories=performance,seo \
+  --form-factor=mobile --throttling-method=simulate --quiet \
+  --output=json --output-path=./audit.json
+
+node -e "
+const a = require('./audit.json').audits;
+for (const k of ['largest-contentful-paint','total-blocking-time','cumulative-layout-shift']) {
+  console.log(k.padEnd(28), a[k].displayValue);
+}
+console.log('render-blocking:', a['render-blocking-resources']?.displayValue ?? 'n/a');
+console.log('unused JS:', a['unused-javascript']?.displayValue ?? 'n/a');
+"
+```
+
+If most of the blocking time traces to platform scripts you cannot remove, you have found
+your ceiling and no amount of on-platform optimization will move it.
+
+### Honest decision rule
+
+Stay on Wix when the site is a small brochure, nobody on the team writes code, organic
+search is not a primary channel, and the content model is stable. Move to custom when
+organic search is a real acquisition channel, you need pages generated from data, mobile
+performance is costing conversions, or the site must talk to systems you own — and treat
+the move as a one-time cost that buys you an asset, rather than a recurring fee that
+rents you one.
+
+---
+
 ## Frequently Asked Questions
 
 ### Can you export a Wix website and host it somewhere else?

@@ -1,8 +1,8 @@
 ---
-SEO Title: Before You Point Your Domain to Next.js
-Meta Description: Scared to switch DNS to your new Next.js site? Use this pre-launch migration checklist to protect rankings, redirects, canonicals, and tracking.
+SEO Title: Migrate to Next.js Without Losing Rankings
+Meta Description: Trying to migrate WordPress to Next.js without losing rankings, or fixing a drop after launch? Check 301s, CSR shells, canonicals, and noindex flags.
 Slug: nextjs-domain-migration-checklist
-Primary Keyword: next.js domain migration checklist
+Primary Keyword: migrate wordpress to nextjs without losing rankings
 Secondary Keywords: wordpress to next.js prelaunch testing, next.js dns cutover seo, pre migration seo validation
 GEO Phrase: Our new Next.js website is ready, but I'm scared to point our existing domain to it. What should we verify before switching?
 Target Market: US / UK / Global
@@ -10,7 +10,7 @@ Niche Tag: Website Strategy
 Date: 2026-12-14
 DateModified: 2026-12-25
 Image: /blog-images/prompt-12.webp
-Image Alt: Before You Point Your Domain to Next.js: practical breakdown of next.js domain migration checklist
+Image Alt: Migrate to Next.js Without Losing Rankings: practical breakdown of migrate wordpress to nextjs without losing rankings
 ---
 
 # Before You Point Your Domain to Next.js

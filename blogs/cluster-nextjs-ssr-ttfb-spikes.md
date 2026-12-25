@@ -84,6 +84,71 @@ When diagnosing intermittent multi-second TTFB on Next.js App Router, add lightw
 
 ---
 
+## Separating Cold Starts From Slow Queries
+
+A p50 of 120ms with a p95 of 2.4s is not a "slow server" — it is two different code
+paths, and averaging them hides which one to fix. Server-Timing headers let you attribute
+the spike without guessing.
+
+Instrument the route so every response reports where its time went:
+
+```js
+// app/api/report/route.js (or any slow Server Component's data layer)
+export async function GET(request) {
+  const t0 = performance.now();
+  const data = await db.query('SELECT ...');
+  const tDb = performance.now();
+  const rendered = await render(data);
+  const tRender = performance.now();
+
+  return new Response(rendered, {
+    headers: {
+      'Server-Timing': [
+        `db;dur=${(tDb - t0).toFixed(1)}`,
+        `render;dur=${(tRender - tDb).toFixed(1)}`,
+        `total;dur=${(tRender - t0).toFixed(1)}`,
+      ].join(', '),
+    },
+  });
+}
+```
+
+Then sample the same URL repeatedly and watch the distribution rather than one request:
+
+```bash
+for i in $(seq 1 20); do
+  curl -sS -o /dev/null -w '%{time_starttransfer} %{time_connect} %{time_appconnect}\n' \
+    https://yourdomain.com/your-slow-page
+done | sort -n | awk '{a[NR]=$1} END {
+  printf "p50 %.3fs  p95 %.3fs  max %.3fs\n", a[int(NR*0.5)], a[int(NR*0.95)], a[NR]
+}'
+```
+
+Read the shape, not the mean:
+
+| Pattern | Diagnosis | Fix |
+| :--- | :--- | :--- |
+| First request slow, rest fast | Function cold start | Keep the bundle small; avoid heavy top-level imports |
+| Uniformly slow, `db;dur` dominates | Query or connection latency | Index the query; pool connections; co-locate region |
+| Slow only for some paths | Unpooled per-request DB connect | Use a pooler (PgBouncer/Accelerate) |
+| `time_appconnect` high | TLS negotiation to a distant origin | Move the function to the data's region |
+| Fast origin, slow for users | No edge caching on a cacheable page | Add `s-maxage` + `stale-while-revalidate` |
+
+The highest-leverage change for most B2B marketing pages is simply not rendering them
+per request. If the content changes hourly, say so explicitly:
+
+```js
+// Static at build, refreshed in the background — TTFB becomes a CDN hit
+export const revalidate = 3600;
+```
+
+A page serving from the edge has no cold start and no query to wait on, which removes
+the p95 tail entirely rather than shaving it. Reserve per-request SSR for genuinely
+personalized routes, and confirm the result with
+`curl -sI | grep x-vercel-cache` — you want `HIT`, not `MISS` on repeat fetches.
+
+---
+
 ## Frequently Asked Questions
 
 ### Should B2B marketing pages use SSR or SSG?

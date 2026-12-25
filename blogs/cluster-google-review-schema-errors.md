@@ -77,6 +77,72 @@ Clean schema builds steady entity trust without risking a manual review-snippet 
 
 ---
 
+## The Self-Serving Review Rule, Stated Precisely
+
+Most disappearing star ratings trace to one Google policy, not to a markup bug: **review
+snippets are not shown for reviews a business collects and publishes about itself.**
+Markup that validates perfectly will still render no stars if the reviewed entity is your
+own organization on your own site.
+
+| Markup on your site | Snippet eligible? | Why |
+| :--- | :--- | :--- |
+| `Review` of your own `Organization` | ❌ No | Self-serving |
+| `AggregateRating` on your own `LocalBusiness` | ❌ No | Self-serving |
+| `Review` of a specific `Product` you sell | ✅ Yes | Reviewed item ≠ the publisher |
+| `Review` of a third-party `Book`/`Movie`/`Course` | ✅ Yes | Independent subject |
+| `AggregateRating` inside `Service` | ❌ No | `Service` is not a supported type |
+| Ratings nowhere in visible page text | ❌ No | Must be visible to users |
+
+This is also why the markup can stay in place legitimately. Keeping `Review` nodes on
+your `Organization` still feeds entity understanding and AI-answer context — it simply
+will not draw stars in the SERP. Removing it to "fix" the error throws away the
+entity signal for no gain.
+
+If Search Console reports errors rather than just absent stars, those *are* fixable —
+they are usually missing required fields:
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Specific Product Name",
+  "review": [{
+    "@type": "Review",
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": "5",
+      "bestRating": "5"
+    },
+    "author": { "@type": "Person", "name": "Jane Doe" },
+    "reviewBody": "The text of the actual review."
+  }],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "23",
+    "bestRating": "5"
+  }
+}
+```
+
+The fields that most often trigger "missing field" errors:
+
+- **`author`** — required on every `Review`; must be a `Person` or `Organization`, never
+  a bare string in a context expecting an object.
+- **`reviewRating.ratingValue`** — required; must be numeric, not `"five stars"`.
+- **`bestRating`** — only optional when your scale is 1–5. On any other scale it is
+  required, or Google assumes 5 and misreports your score.
+- **`reviewCount`** — required on `AggregateRating`; must be ≥ 1 and must match a count
+  users can actually verify on the page.
+
+Validate with Google's Rich Results Test rather than the generic Schema.org validator —
+only the former applies the eligibility policy, which is the part that decides whether
+stars appear. Pair this with a check for
+[conflicting JSON-LD blocks](/blog/duplicate-conflicting-schema-markup): two
+`AggregateRating` nodes on one URL will fail even when each is individually valid.
+
+---
+
 ## Frequently Asked Questions
 
 ### Can a B2B agency get review stars on its homepage with `Review` schema?

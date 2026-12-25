@@ -82,6 +82,76 @@ Whichever move you make, validate staging HTML, canonical tags, redirect parity,
 
 ---
 
+## Testing the Constraint That Will Actually Bite
+
+SaaS marketing teams rarely outgrow Framer or WordPress on design capability. They
+outgrow them on one of four specific constraints — and you can test all four against your
+own roadmap in an hour, which beats arguing about the platforms in the abstract.
+
+| Constraint | Question to answer | Where each platform struggles |
+| :--- | :--- | :--- |
+| **Programmatic pages** | Do you need hundreds of pages from a data source? | Framer: not a workflow. WordPress: possible, slow. |
+| **App/marketing parity** | Must the site share components with the product? | Both: separate codebase and design system |
+| **Localization** | Multiple locales with real `hreflang`? | Framer: limited. WordPress: plugin-dependent. |
+| **Experimentation** | Server-side A/B tests on key pages? | Both: client-side flicker or third-party |
+
+Score your next four quarters against those rows. If none applies, platform choice is a
+preference question and Framer's speed-to-ship usually wins. If two or more apply, you
+will migrate within a year — and shipping on the eventual platform now is cheaper than
+shipping twice.
+
+### The parity question is usually decisive
+
+For SaaS specifically, the constraint that forces the move most often is not SEO — it is
+that the marketing site and the product drift apart. Two design systems, two sets of
+buttons, two definitions of the brand, and every pricing change implemented twice.
+
+```jsx
+// What becomes possible when marketing and product share a codebase:
+// the pricing page reads the SAME source of truth the app bills from.
+import { PLANS } from '@acme/billing-config';   // shared package
+
+export default function PricingPage() {
+  return (
+    <section>
+      {PLANS.map((plan) => (
+        <PlanCard
+          key={plan.id}
+          name={plan.name}
+          price={plan.monthlyPrice}      // cannot drift from what you charge
+          features={plan.features}
+        />
+      ))}
+    </section>
+  );
+}
+```
+
+A pricing page that cannot contradict the billing system removes an entire category of
+support ticket. On a separate CMS, that consistency is a manual process — and manual
+processes decay.
+
+### A fair reading of each
+
+**Framer wins** when the marketing site is design-led, the team has no engineering
+capacity for it, the page count stays modest, and time-to-publish is the binding
+constraint. It is genuinely excellent at this, and dismissing it as "a design tool" is
+wrong.
+
+**WordPress wins** when you have a large existing content library, non-technical editors
+who already know it, and no requirement to share code with a product. Its editorial
+workflow and plugin ecosystem remain unmatched for pure publishing.
+
+**Next.js wins** when organic search is a primary acquisition channel, you need pages
+generated from data, the marketing site must share components with the app, or you need
+server-side control over headers, redirects, and experiments.
+
+The expensive mistake is not picking the "wrong" platform — it is picking for the site you
+have rather than the one your roadmap describes, then paying the migration cost at the
+worst possible moment, mid-funnel-rebuild.
+
+---
+
 ## Frequently Asked Questions
 
 ### Can a SaaS startup start on Framer and move to Next.js later?

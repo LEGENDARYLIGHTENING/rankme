@@ -74,6 +74,79 @@ With those guardrails active, writers or founders can publish directly via pull 
 
 ---
 
+## Making Markdown-in-Git Usable by Non-Developers
+
+Markdown in Git gives you version control, review, and zero vendor cost — and it fails the
+moment a marketer has to clone a repo. The fix is not abandoning it; it is putting a
+visual editing layer on top of the same files.
+
+Git-backed editors (Tina, Decap, Keystatic, or the GitHub web editor itself) commit to the
+repo while presenting a normal editing UI. The content model stays in your repo; only the
+authoring surface changes.
+
+What makes the difference in practice is validating frontmatter so a malformed post fails
+in CI rather than at build time on production:
+
+```js
+// scripts/validate-frontmatter.mjs
+import fs from 'node:fs';
+import path from 'node:path';
+import matter from 'gray-matter';
+
+const REQUIRED = ['title', 'description', 'date', 'slug'];
+const DIR = 'content/posts';
+let failed = 0;
+
+for (const file of fs.readdirSync(DIR).filter((f) => f.endsWith('.md'))) {
+  const { data } = matter(fs.readFileSync(path.join(DIR, file), 'utf8'));
+
+  for (const key of REQUIRED) {
+    if (!data[key]) { console.error(`${file}: missing "${key}"`); failed++; }
+  }
+  if (data.description && data.description.length > 155) {
+    console.error(`${file}: description ${data.description.length} chars (max 155)`);
+    failed++;
+  }
+  if (data.slug && !/^[a-z0-9-]+$/.test(data.slug)) {
+    console.error(`${file}: slug must be lowercase-kebab-case`);
+    failed++;
+  }
+  if (data.date && Number.isNaN(Date.parse(data.date))) {
+    console.error(`${file}: unparseable date "${data.date}"`);
+    failed++;
+  }
+}
+
+console.log(failed ? `${failed} frontmatter error(s)` : 'frontmatter OK');
+process.exit(failed ? 1 : 0);
+```
+
+Run it in `prebuild` so a broken post can never reach production:
+
+```json
+{ "scripts": { "prebuild": "node scripts/validate-frontmatter.mjs" } }
+```
+
+### Matching the workflow to the team
+
+| Team situation | Workflow | Trade-off |
+| :--- | :--- | :--- |
+| Developers write most content | Markdown in Git, PR review | Fastest, zero cost, no UI |
+| Marketers publish weekly, devs available | Git-backed visual editor | Keeps Git history, small setup cost |
+| Marketers publish daily, own the calendar | Headless CMS + webhook revalidate | Vendor cost, real preview, full independence |
+| Content is the product (docs, large library) | Headless CMS with roles | Governance matters more than cost |
+
+The decision rule that holds up: **optimize for whoever publishes most often.** A workflow
+that is elegant for engineers but requires a developer for every typo fix will route all
+content through a bottleneck — and the real cost is not the developer's time, it is the
+posts that never get written because the friction is too high.
+
+Whatever layer you choose, keep three things non-negotiable: content lives in files or a
+DB you can export, every change is reviewable before publish, and preview renders the real
+page rather than an approximation.
+
+---
+
 ## Frequently Asked Questions
 
 ### Will adding a headless CMS slow down our Next.js site?

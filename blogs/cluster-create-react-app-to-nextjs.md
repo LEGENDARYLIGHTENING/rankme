@@ -78,6 +78,65 @@ Keep complex authenticated widgets wrapped in `'use client'` during phase one so
 
 ---
 
+## Porting Routes and Environment Variables Without a Rewrite
+
+A CRA app can move to Next.js incrementally. The two things that break loudly are
+client-side routing and environment variables, and both have mechanical translations.
+
+React Router's declarative routes become filesystem routes:
+
+| CRA / React Router | Next.js App Router |
+| :--- | :--- |
+| `<Route path="/about" element={<About/>}/>` | `app/about/page.jsx` |
+| `<Route path="/blog/:slug" .../>` | `app/blog/[slug]/page.jsx` |
+| `<Route path="*" element={<NotFound/>}/>` | `app/not-found.jsx` |
+| `useNavigate()` | `useRouter()` from `next/navigation` |
+| `useParams()` | `params` prop (Server) / `useParams()` (Client) |
+| `useSearchParams()` | `useSearchParams()` + `<Suspense>` |
+| `<Link to="/x">` | `<Link href="/x">` from `next/link` |
+| `<Outlet/>` | `layout.jsx` with `{children}` |
+
+Environment variables change prefix *and* semantics — this is the one that causes silent
+production failures:
+
+```bash
+# .env.local
+# CRA: every REACT_APP_* var was bundled into the client
+REACT_APP_API_URL=https://api.example.com      # old
+
+# Next.js: NEXT_PUBLIC_* is exposed to the browser; anything else is server-only
+NEXT_PUBLIC_API_URL=https://api.example.com    # safe to read in a Client Component
+API_SECRET=sk_live_xxx                          # server-only — never shipped
+```
+
+The dangerous direction is a secret that was *accidentally* safe in CRA because nobody
+read it client-side, then gets prefixed with `NEXT_PUBLIC_` during a find-and-replace.
+Audit every renamed variable and ask whether the browser genuinely needs it.
+
+```bash
+# Catch secrets that would be shipped to the client
+grep -rE 'NEXT_PUBLIC_[A-Z_]*(SECRET|KEY|TOKEN|PASSWORD)' .env* || echo 'no public secrets'
+```
+
+The migration order that keeps the app shippable throughout:
+
+1. **Scaffold `app/` alongside the CRA entry.** Move one leaf route — an About page with
+   no data — and confirm it builds and renders.
+2. **Replace `react-helmet` with the Metadata API** on that page. This is the SEO payoff:
+   CRA shipped an empty `<div id="root">` to crawlers and social scrapers; the ported page
+   emits real `<title>` and `og:` tags in the initial HTML.
+3. **Port leaf routes before layouts.** Shared chrome last, so each move is independently
+   verifiable.
+4. **Convert data fetching from `useEffect` to async Server Components** only after
+   routing is stable — doing both at once makes a regression impossible to bisect.
+5. **Delete React Router** when the last route has moved, not before.
+
+Keep URLs byte-identical through the whole sequence. If slugs must change, ship that as a
+separate deploy with [single-hop 301s](/blog/nextjs-domain-migration-checklist) once the
+port is verified — never in the same release.
+
+---
+
 ## Frequently Asked Questions
 
 ### Do we need to rewrite all our React components to move from CRA to Next.js?
