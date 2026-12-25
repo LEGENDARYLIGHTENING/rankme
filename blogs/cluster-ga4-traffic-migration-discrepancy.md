@@ -40,7 +40,7 @@ Check [Google's official guide comparing Search Console and Analytics data](http
 
 ## 5 Common Causes of a Post-Migration GA4 Drop
 
-1. **Tag dropped or duplicated on the new platform:** On WordPress, a plugin often injected GA4 automatically. During a Webflow or Next.js move, teams forget to add the exact `G-XXXXXXXXXX` Measurement ID to the global site `<head>`, or paste it only on the homepage template.
+1. **Tag dropped or duplicated on the new platform:** On WordPress, a plugin often injected GA4 automatically. During a Webflow or Next.js move, teams forget to add the exact `G-XXXXXXXXXX` Measurement ID to the global site `<head>`, paste it only on the homepage template, or ship an App Router build where [GA4 stops tracking Next.js route changes](/blog/ga4-not-tracking-nextjs-route-changes).
 2. **Aggressive consent gating:** Adding a new consent banner during redesign—without Google Consent Mode—blocks `gtag.js` for every visitor who ignores the banner or clicks Decline. That alone can erase most visible sessions overnight.
 3. **Strict `Content-Security-Policy` headers:** Hardened security headers on Vercel, Cloudflare, or custom servers often forget `https://*.analytics.google.com` or `https://*.google-analytics.com` in `connect-src`. The script loads, sends pings, and the browser silently blocks them in DevTools.
 4. **Cross-domain or payment self-referrals:** Unwanted redirects across `www`, staging subdomains, or third-party checkout pages can break session attribution or inflate Direct/Unassigned traffic.
@@ -58,7 +58,7 @@ Run this clean diagnostic on your live production domain:
 4. **Compare GSC date-by-date:** Open GSC → **Performance** → compare the exact 14 days *after* launch vs the 14 days *before* launch. Ignore the most recent 24–48 hours while Google finishes processing data.
 5. **Audit top landing pages individually:** Check whether one specific high-traffic page lost clicks due to a changed slug, missing `301`, or altered H1/title tag.
 
-Use [Google Tag Assistant](https://support.google.com/tagmanager/answer/10039345) or GA4 DebugView to confirm events fire accurately once you patch the tag or CSP rule. If you are planning a clean move with verified analytics from day one, review my [Webflow & WordPress to Next.js migration service](/services/webflow-wordpress-to-nextjs-migration) and [post-rebuild technical SEO checklist](/blog/technical-seo-audits-required-before-and-after-website-rebuild).
+Use [Google Tag Assistant](https://support.google.com/tagmanager/answer/10039345) or GA4 DebugView to confirm events fire accurately once you patch the tag or CSP rule. If you are planning a clean move with verified analytics from day one, review my [Webflow & WordPress to Next.js migration service](/services/webflow-wordpress-to-nextjs-migration) and [post-rebuild technical SEO checklist](/blog/website-migration-guide-growing-b2b-companies).
 
 ---
 

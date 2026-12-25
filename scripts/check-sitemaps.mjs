@@ -10,7 +10,7 @@ const sitemapDir = path.join(rootDir, 'public/sitemap');
 const serverAppDir = path.join(rootDir, '.next/server/app');
 
 // 1. Gather all XML child sitemaps
-const childSitemaps = ['core.xml', 'countries.xml', 'blogs.xml'];
+const childSitemaps = ['core.xml', 'countries.xml', 'blogs.xml', 'categories.xml'];
 const sitemapUrls = [];
 
 for (const sm of childSitemaps) {

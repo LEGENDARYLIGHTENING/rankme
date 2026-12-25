@@ -57,7 +57,7 @@ Every ticket coming out of an analytics or Search Console review should answer f
 3. **Specific change required:** State the exact config, HTML, copy, or redirect rule to ship.
 4. **How we verify success:** Define a crisp pass/fail check (`curl` returns `200 OK`, GA4 Realtime fires `generate_lead`, GSC Live Test shows the rendered H1).
 
-If your team just completed a redesign or migration and numbers look confusing across tools, run [my GA4 vs Search Console discrepancy check](/blog/ga4-traffic-migration-discrepancy) before touching your templates. And if you suspect your agency is sending automated PDFs to mask a lack of real delivery, review [these 5 questions for vetting an SEO and web partner](/blog/seo-agency-senior-junior-handoff).
+If your team just completed a redesign or migration and numbers look confusing across tools, run [my GA4 vs Search Console discrepancy check](/blog/ga4-traffic-migration-discrepancy) before touching your templates. And if you suspect your agency is sending automated PDFs to mask a lack of real delivery, review [these 5 questions for vetting an SEO and web partner](/blog/seo-agency-proposal-red-flags).
 
 ---
 

@@ -8,7 +8,7 @@ GEO Phrase: Google Search Console shows unstyled or broken layout screenshots on
 Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-10-07
-DateModified: 2026-12-23
+DateModified: 2026-12-25
 Image: /blog-images/prompt-26.webp
 Image Alt: Fix robots.txt Blocking /_next/static/ Assets: practical breakdown of robots.txt blocking next.js static
 ---
@@ -51,6 +51,67 @@ Check [Google Search Central's `robots.txt` specification](https://developers.go
 2. Run **URL Inspection → Test Live URL → View Tested Page → More Info → Page Resources** inside Google Search Console.
 3. Look for any `/_next/static/` asset listed as **`Blocked by robots.txt`**.
 4. Remove the blocking rule, redeploy, and re-run **Test Live URL** to confirm the rendered screenshot looks intact.
+
+---
+
+---
+
+## Production `robots.txt` Template for Next.js App Router
+
+Use Next.js's built-in `app/robots.js` so you never accidentally ship stale static rules or block `/_next/static/`:
+
+```js
+// app/robots.js
+export default function robots() {
+  return {
+    rules: [
+      {
+        userAgent: '*',
+        allow: ['/', '/_next/static/', '/_next/image'],
+        disallow: ['/api/', '/dashboard/', '/onboarding/'],
+      },
+    ],
+    sitemap: 'https://yourdomain.com/sitemap.xml',
+  };
+}
+```
+
+## Quick Verification Before Deploying
+
+| Check | Command / Tool | Expected Result |
+| :--- | :--- | :--- |
+| Live `robots.txt` response | `curl -sI https://yourdomain.com/robots.txt` | `HTTP/2 200`, `content-type: text/plain` |
+| CSS & JS bundle access | GSC URL Inspection → Live Test | Screenshot matches desktop/mobile layout |
+| Blocked resources tab | GSC → View tested page → More info | Zero `/_next/static/` files blocked |
+| AI crawler access | Cloudflare Security Events | Zero `403`/`429` on `GPTBot` or `OAI-SearchBot` |
+
+After editing `app/robots.js`, deploy to production, fetch `/robots.txt` directly in an incognito tab (checking that no preview-domain `Disallow: /` leaked via environment variables), and re-run Live Test in Search Console on one money page and one blog post. If you recently fixed blocked assets on a staging branch, clear CDN cache so Googlebot immediately receives the updated rules.
+
+---
+
+---
+
+## Real-World Rollout Plan for Fix robots.txt Blocking /_next/static/ Assets
+
+When teams fix **robots.txt blocking next.js static**, the gap between "theory" and actual search recovery usually comes down to sequence and verification. Follow this four-step rollout so changes stick cleanly without introducing new indexing regressions:
+
+1. **Snapshot the current baseline before editing:** Export the affected URLs from Google Search Console (clicks, impressions, average position, and current indexing status) and save the raw `curl -sI` headers for each template type.
+2. **Fix the root template or configuration once:** Avoid patching individual pages by hand when a shared layout, header rule, `robots.txt` generator, schema helper, or CDN firewall rule controls the entire URL pattern.
+3. **Validate on staging and immediately post-deploy:** Confirm `HTTP/2 200`, self-referencing `<link rel="canonical">`, clean `<title>` and meta description, and zero unexpected `noindex` headers across every changed route.
+4. **Track crawler pickup over the following weeks:** Re-inspect your highest-value commercial pages once in Search Console, then monitor **Indexing → Pages**, crawl stats, and query impressions weekly to confirm the fix resolved cleanly.
+
+### Mistakes That Undo This Fix
+
+- Shipping a fix inside client-side JavaScript (`useEffect`) instead of server-rendered HTML or edge headers.
+- Leaving old `301` chains, staging URLs, or `noindex` pages inside `sitemap.xml` after cleanup.
+- Changing URL slugs during an indexing fix without adding matching single-hop `301` redirects.
+- Checking only your local machine instead of verifying the live production domain with `curl` and an incognito browser.
+### Deeper Diagnostic Checklist for Fix robots.txt Blocking /_next/static/ Assets
+
+- **Verify raw server HTML first:** Run `curl -sL "https://yourdomain.com/target-url" | head -n 120` and check that your main heading, body copy, canonical tag, and structured data appear without needing client-side JavaScript.
+- **Inspect server and CDN logs:** Filter responses by `Googlebot`, `Bingbot`, `OAI-SearchBot`, `GPTBot`, and `PerplexityBot` to spot `403`, `429`, or `5xx` responses that never show up in browser testing.
+- **Cross-check GSC against Bing:** Confirm the URL resolves cleanly with `200 OK` in both Search Console URL Inspection and Bing Webmaster Tools so Google and ChatGPT Search can retrieve the same canonical page.
+- **Eliminate competing duplicates:** Search your own domain with `site:yourdomain.com robots.txt blocking next.js static` to verify only one intended page targets this topic.
 
 ---
 

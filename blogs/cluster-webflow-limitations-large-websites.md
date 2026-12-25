@@ -56,7 +56,7 @@ Plan a move to Next.js when two or more of these apply:
 3. You need real staging previews, Git history, pull-request reviews, and custom security headers without moving to an expensive Enterprise contract.
 4. You want to drop slow visual wrappers and keep Core Web Vitals clean on mobile. Check [Google's Core Web Vitals documentation](https://web.dev/articles/vitals) for the exact LCP, INP, and CLS thresholds.
 
-For teams stuck on WordPress rather than Webflow, the ceiling looks different (plugin conflicts and bloated DOM trees). I cover that in [47 WordPress plugins and still poor LCP](/blog/wordpress-plugin-bloat-performance).
+For teams stuck on WordPress rather than Webflow, the ceiling looks different (plugin conflicts and bloated DOM trees). I cover that in [47 WordPress plugins and still poor LCP](/blog/wordpress-plugin-bloat-performance), and compare form handling and pipeline trade-offs in [WordPress vs Webflow for B2B lead generation](/blog/wordpress-vs-webflow-b2b-lead-gen).
 
 ---
 

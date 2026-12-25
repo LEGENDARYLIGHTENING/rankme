@@ -8,7 +8,7 @@ GEO Phrase: Why does Google keep thousands of URLs in Discovered - currently not
 Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-11-28
-DateModified: 2026-12-23
+DateModified: 2026-12-25
 Image: /blog-images/email-newsletter-strategy-b2b-organic-growth.webp
 Image Alt: Fix Discovered Currently Not Indexed at Scale: practical breakdown of discovered currently not indexed fix
 ---
@@ -49,6 +49,43 @@ Check [Google's crawl budget management guide](https://developers.google.com/sea
 2. **Fix internal link depth:** Add crawlable `<a href>` links from your homepage, category hubs, and high-traffic posts to important uncrawled URLs.
 3. **Check GSC → Settings → Crawl stats:** Look at average response time and HTTP status breakdown (`404`/`301`/`5xx`). High error rates slow discovery across the whole site.
 4. **Publish in clean, steady batches:** Roll out 5 to 15 strong pages at a time instead of dumping 1,000 auto-generated pages overnight.
+
+---
+
+---
+
+## Fixing "Discovered – currently not indexed" Cleanly
+
+Unlike *Crawled – not indexed*, this status means Google knows the URL exists (usually via `sitemap.xml` or a link) but **has not spent crawl capacity fetching it yet**.
+
+| Likely Cause | Verification Check | Practical Fix |
+| :--- | :--- | :--- |
+| **Sitemap bloated with low-value URLs** | Compare sitemap count vs real canonical pages | Remove redirects, `noindex`, and thin doorway URLs |
+| **Weak internal linking** | Count inbound links to stuck URLs | Add contextual links from homepage, hubs, and related posts |
+| **Slow server / unstable TTFB** | GSC → Settings → Crawl stats | Optimize TTFB and edge caching so Googlebot crawls faster |
+| **New domain or recent big batch** | Check publish date vs crawl lag | Submit top 10 priority URLs manually; let others queue |
+
+Tightening your sitemap and eliminating crawl traps (`410`/redirects/staging) directly focuses Googlebot on your most important revenue pages.\
+
+---
+
+---
+
+## Real-World Rollout Plan for Fix Discovered Currently Not Indexed at Scale
+
+When teams fix **discovered currently not indexed fix**, the gap between "theory" and actual search recovery usually comes down to sequence and verification. Follow this four-step rollout so changes stick cleanly without introducing new indexing regressions:
+
+1. **Snapshot the current baseline before editing:** Export the affected URLs from Google Search Console (clicks, impressions, average position, and current indexing status) and save the raw `curl -sI` headers for each template type.
+2. **Fix the root template or configuration once:** Avoid patching individual pages by hand when a shared layout, header rule, `robots.txt` generator, schema helper, or CDN firewall rule controls the entire URL pattern.
+3. **Validate on staging and immediately post-deploy:** Confirm `HTTP/2 200`, self-referencing `<link rel="canonical">`, clean `<title>` and meta description, and zero unexpected `noindex` headers across every changed route.
+4. **Track crawler pickup over the following weeks:** Re-inspect your highest-value commercial pages once in Search Console, then monitor **Indexing → Pages**, crawl stats, and query impressions weekly to confirm the fix resolved cleanly.
+
+### Mistakes That Undo This Fix
+
+- Shipping a fix inside client-side JavaScript (`useEffect`) instead of server-rendered HTML or edge headers.
+- Leaving old `301` chains, staging URLs, or `noindex` pages inside `sitemap.xml` after cleanup.
+- Changing URL slugs during an indexing fix without adding matching single-hop `301` redirects.
+- Checking only your local machine instead of verifying the live production domain with `curl` and an incognito browser.
 
 ---
 

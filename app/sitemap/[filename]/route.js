@@ -5,6 +5,7 @@ const VALID_SITEMAP_SLUGS = new Set([
   'core',
   'countries',
   'blogs',
+  'categories',
   'usa',
   'uk',
   'canada',

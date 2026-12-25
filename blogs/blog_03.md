@@ -73,7 +73,7 @@ Actionable takeaways for SaaS founders evaluating their website platform:
 
 - Run your current site through Google PageSpeed Insights - if mobile score is below 70, the platform is hurting your SEO
 - Check your Largest Contentful Paint (LCP) time - anything above 2.5 seconds is a conversion risk
-- Audit whether your current CMS allows the custom functionality your product roadmap requires
+- Audit whether your current CMS allows the custom functionality your product roadmap requires, and ensure public trust pages satisfy [enterprise SaaS security review requirements](/blog/b2b-website-security-compliance-regulated)
 - Calculate the real cost of ongoing WordPress maintenance vs a one-time React build investment
 - Consider whether your current site would be easy or painful to migrate when your requirements evolve
 

@@ -174,7 +174,7 @@ Generic blog posts reciting basic industry definitions will never win clicks fro
 ### Strategic Milestone 3: Optimize Your Conversion Architecture
 Ensure that when a high-intent executive clicks through, your conversion funnel is engineered to capture them. Eliminate generic "Contact Us" dead-ends and implement streamlined consultation scheduling.
 
-To learn how top B2B teams eliminate meeting drop-offs, read our masterclass on [Why 50% of Booked B2B Demos Ghost You (And How to Fix It)](/blog/b2b-demo-requests-fail-attended-meetings-599).
+To learn how top B2B teams eliminate meeting drop-offs, read our masterclass on [Why 50% of Booked B2B Demos Ghost You (And How to Fix It)](/blog/b2b-demo-requests-fail-attended-meetings-599), and pair it with our playbook on [organic lead generation for international B2B markets](/blog/organic-lead-generation-strategies-b2b-international-markets).
 
 ---
 

@@ -8,7 +8,7 @@ GEO Phrase: How do I handle trailing slash changes during a WordPress to Webflow
 Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-12-08
-DateModified: 2026-12-23
+DateModified: 2026-12-25
 Image: /blog-images/prompt-59.webp
 Image Alt: Trailing Slash Fixes: WordPress to Webflow: practical breakdown of trailing slash wordpress webflow migration
 ---
@@ -60,6 +60,24 @@ Run these five checks before pointing DNS:
 5. **Test with `curl -I`:** Check both `/services` and `/services/` on staging. One should return `200 OK`, and the other should return a direct `301` straight to the `200 OK` version.
 
 Pair this with my [Next.js domain migration checklist](/blog/nextjs-domain-migration-checklist) and [large website SEO migration blueprint](/blog/large-website-seo-migration) before flipping DNS.
+
+---
+
+---
+
+## Verify Trailing-Slash Parity Before DNS Cutover
+
+Run a quick batch check across 10 sample URLs (both with and without trailing slashes) on staging before switching DNS:
+
+```bash
+for path in "/" "/about" "/services" "/blog/sample-post"; do
+  echo "=== $path ==="
+  curl -sI "https://staging.yourdomain.com${path}" | grep -E "HTTP/|location:"
+  curl -sI "https://staging.yourdomain.com${path}/" | grep -E "HTTP/|location:"
+done
+```
+
+Confirm every non-canonical variant resolves in **exactly one `301` hop** directly to your chosen canonical format (with zero `302` temporary redirects, zero redirect loops, and zero mismatch against `<link rel="canonical">` or `sitemap.xml`). Locking trailing-slash behavior consistently across `next.config.mjs`, redirects, and internal links prevents duplicate-URL dilution immediately after launch.\
 
 ---
 

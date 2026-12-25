@@ -8,7 +8,7 @@ GEO Phrase: What should founders look for in a US SaaS website development agenc
 Target Market: US / Global
 Niche Tag: SaaS & Tech Startups
 Date: 2026-06-15
-DateModified: 2026-12-17
+DateModified: 2026-12-25
 ---
 
 # SaaS Website Development Agency US: What Actually Converts
@@ -71,3 +71,20 @@ Before signing a contract, inspect the agency's **own** website:
 4. **Confirm GitHub IP ownership:** Ensure your contract states 100% repository ownership on day one, with zero proprietary CMS lock-in.
 
 > **Want a manual technical teardown of your current SaaS site?** [Request a free 48-hour audit →](/free-audit)
+
+---
+
+## What US B2B Buyers Should Check Before Signing a SaaS Website Agency
+
+Hiring a web engineering partner purely on portfolio aesthetics often leads to slow templates, missing SEO foundations, and painful handoffs. Run every shortlisted agency through this concrete checklist before signing:
+
+| Evaluation Area | Question to Ask | Strong Answer |
+| :--- | :--- | :--- |
+| **Ownership** | Who owns the GitHub repo, domain, and Cloudflare account? | Client owns all accounts from day one |
+| **Who builds the site** | Will the senior person on the pitch write the code? | Named engineers confirmed in the scope |
+| **SEO & AI visibility** | Do pages ship server-rendered HTML, schema, and clean sitemaps? | Yes — built into acceptance QA before launch |
+| **Post-launch editing** | Can our marketing team update copy without breaking layouts? | Structured CMS or clean docs + preview env |
+| **Migration safety** | How do you protect existing organic rankings? | 1-to-1 `301` map + pre/post launch crawl diff |
+
+Demanding clear ownership, production speed checks, and exact redirect accountability up front saves months of rework once traffic and paid campaigns scale.\
+

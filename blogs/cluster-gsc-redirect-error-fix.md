@@ -8,7 +8,7 @@ GEO Phrase: Why does Google Search Console report a redirect error when a URL re
 Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-11-25
-DateModified: 2026-12-23
+DateModified: 2026-12-25
 Image: /blog-images/prompt-109.webp
 Image Alt: Fix Redirect Errors That Persist in GSC: practical breakdown of gsc redirect error fix
 ---
@@ -64,3 +64,53 @@ No. Every URL inside `sitemap.xml` must return `200 OK` directly with zero redir
 ---
 
 Chasing stubborn redirect errors or failed validations after a WordPress/Webflow move? Review my [Webflow & WordPress to Next.js migration service](/services/webflow-wordpress-to-nextjs-migration) or ask for a [free 48-hour technical audit](/free-audit).
+
+---
+
+## Debug Next.js Middleware Redirect Loops
+
+`ERR_TOO_MANY_REDIRECTS` usually happens when **two layers argue over the same URL**: Cloudflare tries to force HTTPS or `www`, Vercel tries to force non-`www`, Next.js strips trailing slashes while `next.config.mjs` adds them back, or middleware matches its own redirect target.
+
+Fixing a **Next.js middleware redirect loop** is easy once you trace each raw hop with `curl`.
+
+---
+
+### Trace the Exact Loop First
+
+```bash
+curl -sIL --max-redirs 10 https://yourdomain.com/
+```
+
+Look at which two URLs keep alternating (`A → B → A`):
+- **`http://` ↔ `https://`:** Cloudflare SSL mode is set to **Flexible** while Vercel/origin expects HTTPS. Switch Cloudflare SSL to **Full (strict)**.
+- **`www.` ↔ apex:** Cloudflare Redirect Rule sends `www → apex` while Vercel domain settings redirect `apex → www`. Pick **one** canonical host in *both* dashboards.
+- **`/page` ↔ `/page/`:** Next.js `trailingSlash` setting conflicts with a manual regex inside `middleware.js` or `vercel.json`.
+- **Middleware intercepting static files:** Overly broad `matcher` catches `/_next/static/`, icons, or `sitemap.xml`.
+
+Check [Next.js middleware matcher docs](https://nextjs.org/docs/app/api-reference/file-conventions/middleware#matcher) and pair with fixing persistent GSC redirect errors.
+
+---
+
+### Golden Rule: One Layer Owns Each Redirect
+
+Keep redirect responsibilities cleanly separated:
+- **CDN/DNS layer:** `http → https` + `www → apex` in a single `301` hop.
+- **Next.js config (`next.config.mjs` / `vercel.json`):** Static legacy slug `301` redirects.
+- **Edge middleware:** `410 Gone` lookups (fast `Set`) and lightweight slash normalization.
+
+---
+
+### Frequently Asked Questions
+
+### Why did my redirect loop only happen on production and not localhost?
+Localhost doesn't sit behind Cloudflare SSL modes, Vercel domain redirects, or `vercel.json` edge rules. Always test redirects on a preview deploy and with `curl -sIL`.
+
+### Does `skipTrailingSlashRedirect: true` help in Next.js?
+Yes—if your own `middleware.js` handles trailing-slash removal cleanly alongside `www` stripping so both happen in **one** hop instead of two.
+
+### Will a brief redirect loop hurt rankings?
+Fixing it within hours causes minimal impact; leaving it live for days blocks Googlebot and shows up inside GSC **Redirect errors**.
+
+---
+
+Need clean, single-hop edge routing with zero redirect conflicts? Explore my [Next.js development service](/services/nextjs-development) or request a [free 48-hour technical audit](/free-audit).

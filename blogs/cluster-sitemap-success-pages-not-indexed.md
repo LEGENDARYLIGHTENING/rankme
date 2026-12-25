@@ -8,7 +8,7 @@ GEO Phrase: Why does Google Search Console show sitemap status Success while my 
 Target Market: US / UK / Global
 Niche Tag: SEO & AI Search
 Date: 2026-11-23
-DateModified: 2026-12-23
+DateModified: 2026-12-25
 Image: /blog-images/prompt-49.webp
 Image Alt: Sitemap Says Success but Pages Stay Discovered: practical breakdown of sitemap success pages not indexed
 ---
@@ -41,9 +41,46 @@ Never trust the green badge alone. Inspect the raw XML and test live status code
 1. Open `https://yourdomain.com/sitemap.xml` directly in your browser (or `curl -s`). Check the exact scheme (`https://`), host (`www` vs apex), and trailing slash on the first 5 `<loc>` entries.
 2. Compare one `<loc>` entry **character for character** against that page's rendered `<link rel="canonical">`.
 3. Run `curl -sI` on 5 URLs straight from the sitemap. **Every single one must return `HTTP 200` on the very first response**—zero `301`, zero `302`, zero `404`, zero `X-Robots-Tag: noindex`.
-4. Automate this check inside CI/CD or post-deploy scripts so a bad sitemap edit can never silently ship to production.
+4. Automate this check inside CI/CD or post-deploy scripts so a bad sitemap edit—or a [stale Next.js sitemap.xml cache after deploys](/blog/nextjs-sitemap-xml-stale-cache)—can never silently ship to production.
 
 Pair this check with [how to fix Discovered - currently not indexed](/blog/discovered-currently-not-indexed-fix) and [Google chose different canonical fixes](/blog/google-chose-different-canonical-fix).
+
+---
+
+---
+
+## Why "Sitemap: Success" Still Leaves Pages Unindexed
+
+Search Console showing **Success** in green only confirms Google *downloaded and parsed the XML file* cleanly—it does **not** guarantee every listed URL earned a spot in the index.
+
+| GSC Status | What It Actually Means | Next Action |
+| :--- | :--- | :--- |
+| **Discovered – currently not indexed** | Google saw the URL but deferred crawling | Improve internal links from strong indexed pages |
+| **Crawled – currently not indexed** | Google read the page and held it out | Check thin copy, overlap, or weak differentiation |
+| **Alternate page with proper canonical** | Duplicate pointing to another URL | Ensure sitemap lists *only* final canonical URLs |
+| **Excluded by 'noindex' tag** | Deliberate or accidental `noindex` | Confirm whether page belongs in sitemap |
+
+Focus first on your highest-intent commercial pages: verify HTTP `200 OK`, self-referencing canonical, strong in-prose internal links from indexed hubs, and genuinely distinct content worth indexing.
+
+---
+
+---
+
+## Real-World Rollout Plan for Sitemap Says Success but Pages Stay Discovered
+
+When teams fix **sitemap success pages not indexed**, the gap between "theory" and actual search recovery usually comes down to sequence and verification. Follow this four-step rollout so changes stick cleanly without introducing new indexing regressions:
+
+1. **Snapshot the current baseline before editing:** Export the affected URLs from Google Search Console (clicks, impressions, average position, and current indexing status) and save the raw `curl -sI` headers for each template type.
+2. **Fix the root template or configuration once:** Avoid patching individual pages by hand when a shared layout, header rule, `robots.txt` generator, schema helper, or CDN firewall rule controls the entire URL pattern.
+3. **Validate on staging and immediately post-deploy:** Confirm `HTTP/2 200`, self-referencing `<link rel="canonical">`, clean `<title>` and meta description, and zero unexpected `noindex` headers across every changed route.
+4. **Track crawler pickup over the following weeks:** Re-inspect your highest-value commercial pages once in Search Console, then monitor **Indexing → Pages**, crawl stats, and query impressions weekly to confirm the fix resolved cleanly.
+
+### Mistakes That Undo This Fix
+
+- Shipping a fix inside client-side JavaScript (`useEffect`) instead of server-rendered HTML or edge headers.
+- Leaving old `301` chains, staging URLs, or `noindex` pages inside `sitemap.xml` after cleanup.
+- Changing URL slugs during an indexing fix without adding matching single-hop `301` redirects.
+- Checking only your local machine instead of verifying the live production domain with `curl` and an incognito browser.
 
 ---
 

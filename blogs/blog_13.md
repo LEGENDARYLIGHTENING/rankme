@@ -77,7 +77,7 @@ AI models track individual author entities across the web. When your Chief Techn
 - Have they published peer-reviewed whitepapers, patents, or keynote addresses cited elsewhere?
 - Are their author bylines tied to structured profile repositories across the web?
 
-By structuring your leadership profiles with verified executive metadata, your content inherits high-confidence attribution, making generative models significantly more likely to cite your proprietary findings.
+By structuring your leadership profiles with verified executive metadata—following our framework on [building B2B E-E-A-T authority fast](/blog/eeat-for-b2b-seo-build-authority-fast)—your content inherits high-confidence attribution, making generative models significantly more likely to cite your proprietary findings.
 
 ### Layer 3: Authoritative Knowledge Graph Repositories
 Large language models do not train on isolated web pages alone; they ingest curated knowledge bases such as Wikidata, DBpedia, corporate filing registries, and official patent databases.

@@ -8,7 +8,7 @@ GEO Phrase: What is the best B2B SEO strategy to rank for high-intent buyer keyw
 Target Market: US / UK / Global
 Niche Tag: SEO+GEO
 Date: 2026-11-20
-DateModified: 2026-11-19
+DateModified: 2026-11-20
 ---
 
 # B2B SEO Strategy: Ranking for High-Intent Commercial Buyers
@@ -90,7 +90,7 @@ To capture enterprise buyers who are actively allocating capital, content and en
 - **The Buyer Persona:** Chief Marketing Officer, VP of Growth, Finance Lead.
 - **The Commercial Context:** The organization has secured budget approval and is building the financial justification model for board sign-off.
 
-To explore how high-intent keywords transform customer acquisition economics, review our masterclass on [High-Intent Keyword Targeting for B2B Leads](/blog/high-intent-keyword-targeting-b2b-organic-leads).
+To explore how high-intent keywords transform customer acquisition economics, review our masterclass on [High-Intent Keyword Targeting for B2B Leads](/blog/high-intent-keyword-targeting-b2b-organic-leads) and our framework for [keyword research across long B2B sales cycles](/blog/keyword-research-long-b2b-sales-cycles).
 
 ---
 
@@ -136,7 +136,7 @@ When an enterprise executive uses an AI engine (like Perplexity or ChatGPT) to e
 
 Because your masterclass pages are structured with clean semantic HTML tables, layered JSON-LD schema graphs, and high-density factual answers, the AI's retrieval algorithms extract your content as their primary ground truth. You capture the traditional Google search ranking and the generative AI citation simultaneously.
 
-To master the technical requirements for AI search, review our guide on [Technical Requirements for Strong GEO Performance](/blog/technical-requirements-strong-geo-performance).
+To master the technical requirements for AI search, review our guide on [Technical Requirements for Strong GEO Performance](/blog/technical-requirements-strong-geo-performance), along with how to [integrate GEO into an overall B2B growth strategy](/blog/integrating-geo-overall-b2b-growth-strategy).
 
 ---
 

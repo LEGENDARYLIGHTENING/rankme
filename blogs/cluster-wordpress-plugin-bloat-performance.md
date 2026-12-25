@@ -54,7 +54,7 @@ Before paying for another speed plugin or agency tune-up, run a single 15-minute
 
 You should **clean up WordPress** if you can cut down to under 10 essential plugins, replace Elementor on key landing pages, and hit clean mobile scores on your current host.
 
-You should **rebuild on custom Next.js** if removing plugins breaks core layouts, every update risks a visual regression, or your team keeps spending hours fighting caching conflicts instead of publishing. On a clean React and Next.js build, pages ship static HTML from a global edge CDN with only the exact CSS and JS each route needs. If you are weighing that transition, compare it alongside [when Webflow stops scaling for B2B websites](/blog/webflow-limitations-large-websites) and [react vs WordPress for B2B](/blog/react-vs-wordpress-b2b).
+You should **rebuild on custom Next.js** if removing plugins breaks core layouts, every update risks a visual regression, recurring compromises force repeated [WordPress malware reinfection cleanup](/blog/wordpress-malware-reinfection-cleanup), or your team keeps spending hours fighting caching conflicts instead of publishing. On a clean React and Next.js build, pages ship static HTML from a global edge CDN with only the exact CSS and JS each route needs. If you are weighing that transition, compare it alongside [when Webflow stops scaling for B2B websites](/blog/webflow-limitations-large-websites) and [react vs WordPress for B2B](/blog/react-vs-wordpress-b2b).
 
 ---
 

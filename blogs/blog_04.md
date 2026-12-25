@@ -181,7 +181,7 @@ Because AI engines derive over 70% of their citations from third-party consensus
 
 ## 5. Summary & Executive Checklist
 
-Generative Engine Optimization is not a replacement for technical SEO. It is an advanced authority layer that rewards speed, factual density, and semantic clarity.
+Generative Engine Optimization is not a replacement for technical SEO. It is an advanced authority layer that rewards speed, factual density, and semantic clarity—sequenced quarter by quarter inside our [90-day GEO roadmap for SaaS companies](/blog/geo-roadmap-saas-companies).
 
 ```
 +-------------------------------------------------------------------------------+

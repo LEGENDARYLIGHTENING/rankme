@@ -611,6 +611,151 @@
       "source": "/blog/voice-search-optimization-b2b-decision-makers",
       "destination": "/blog/competitors-cited-in-chatgpt",
       "statusCode": 301
+    },
+    {
+      "source": "/blog/hreflang-return-tag-errors",
+      "destination": "/blog/international-seo-for-b2b-hreflang-market-targeting",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/us-uk-duplicate-content-seo",
+      "destination": "/blog/international-seo-for-b2b-hreflang-market-targeting",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ip-geolocation-seo-redirects",
+      "destination": "/blog/international-seo-for-b2b-hreflang-market-targeting",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cctld-vs-subfolder-seo",
+      "destination": "/blog/international-seo-for-b2b-hreflang-market-targeting",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/structured-data-strategies-ai-search-visibility",
+      "destination": "/blog/schema-markup-b2b-product-service-pages",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/organization-sameas-schema",
+      "destination": "/blog/schema-markup-b2b-product-service-pages",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/faqpage-schema-after-deprecation",
+      "destination": "/blog/schema-markup-b2b-product-service-pages",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/host-firewall-blocking-ai-crawlers",
+      "destination": "/blog/cloudflare-blocking-chatgpt-crawlers",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/creating-content-ai-answers-cite-b2b-topics",
+      "destination": "/blog/creating-source-authoritative-content-ai-systems",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/difference-between-traditional-seo-geo-b2b",
+      "destination": "/blog/comparison-seo-vs-geo-vs-paid-international-b2b",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ai-citation-tracking-vs-traffic",
+      "destination": "/blog/key-metrics-measuring-geo-success",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ai-search-citation-volatility",
+      "destination": "/blog/monitoring-ai-search-mentions-b2b-brand",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/chatgpt-buyer-prompt-visibility-audit",
+      "destination": "/blog/prompt-engineering-testing-b2b-geo-performance",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/indexnow-setup-nextjs-bing-ai",
+      "destination": "/blog/bing-webmaster-tools-chatgpt-seo",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/b2b-alternative-to-pages-seo-geo",
+      "destination": "/blog/b2b-comparison-pages-convert-buyers",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/csr-sites-invisible-to-ai",
+      "destination": "/blog/nextjs-csr-seo-problems",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/saas-pricing-page-confusion",
+      "destination": "/blog/b2b-pricing-page-bounces-high-intent-buyers-332",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/saas-demo-no-show-reduction",
+      "destination": "/blog/b2b-demo-requests-fail-attended-meetings-599",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/saas-homepage-messaging-clarity",
+      "destination": "/blog/high-converting-b2b-hero-section-2026-334",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/wordpress-to-nextjs-seo-risk",
+      "destination": "/blog/nextjs-domain-migration-checklist",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/technical-seo-audits-required-before-and-after-website-rebuild",
+      "destination": "/blog/website-migration-guide-growing-b2b-companies",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/nextjs-migration-seo-recovery",
+      "destination": "/blog/domain-migration-traffic-drop-recovery",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/nextjs-middleware-redirect-loops",
+      "destination": "/blog/gsc-redirect-error-fix",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/nextjs-image-optimization-cost",
+      "destination": "/blog/vercel-hosting-cost-spike",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/switch-web-development-agency",
+      "destination": "/blog/agency-controls-website-access",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/seo-agency-senior-junior-handoff",
+      "destination": "/blog/seo-agency-proposal-red-flags",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/rfq-generation-content-strategies-b2b-manufacturers",
+      "destination": "/blog/seo-industrial-product-pages-drive-rfqs",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/saas-enterprise-security-requirements",
+      "destination": "/blog/b2b-website-security-compliance-regulated",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/linkedin-profile-to-website-conversion",
+      "destination": "/blog/linkedin-lead-generation-saas-2026",
+      "statusCode": 301
     }
   ]
 }

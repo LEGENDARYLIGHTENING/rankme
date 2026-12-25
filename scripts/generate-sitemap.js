@@ -147,6 +147,7 @@ async function generateSitemap() {
 
   // 4. Generate Canonical Blogs Sitemap (Authoritative KEEP articles only; categories remain live & linked)
   let blogUrls = [];
+  let categoryUrls = [];
   try {
     const dataPath = path.resolve(__dirname, '../src/data/blogs-index.json');
     if (fs.existsSync(dataPath)) {
@@ -178,6 +179,35 @@ async function generateSitemap() {
           priority: '0.80'
         });
       });
+
+      // Category archives are index:true in app/blog/category/[category]/page.jsx
+      // whenever they hold >= 3 curated posts, so the indexable ones belong in a
+      // sitemap. Mirror that component's threshold exactly.
+      const CATEGORY_INDEX_THRESHOLD = 3;
+      const categoryMap = new Map();
+      for (const post of curatedPosts) {
+        if (!post.categorySlug || !post.tag) continue;
+        if (!categoryMap.has(post.categorySlug)) {
+          categoryMap.set(post.categorySlug, { slug: post.categorySlug, count: 0, lastModified: null });
+        }
+        const entry = categoryMap.get(post.categorySlug);
+        entry.count += 1;
+        const postDate = getValidDate(post.dateModified || post.datePublished || post.date);
+        if (!entry.lastModified || postDate > entry.lastModified) {
+          entry.lastModified = postDate;
+        }
+      }
+      for (const entry of categoryMap.values()) {
+        if (entry.count < CATEGORY_INDEX_THRESHOLD) continue;
+        const fullUrl = `${BASE_URL}/blog/category/${entry.slug}`;
+        allValidUrls.push(fullUrl);
+        categoryUrls.push({
+          url: fullUrl,
+          lastModified: entry.lastModified || STATIC_FALLBACK_DATE,
+          changeFrequency: 'weekly',
+          priority: '0.70'
+        });
+      }
     }
   } catch (error) {
     console.warn('Could not read blog index for sitemap generation:', error.message);
@@ -185,14 +215,19 @@ async function generateSitemap() {
   fs.writeFileSync(path.join(sitemapDir, 'blogs.xml'), generateXml(blogUrls));
   console.log(`✓ Generated sitemap/blogs.xml (${blogUrls.length} Canonical Blog URLs)`);
 
+  categoryUrls.sort((x, y) => x.url.localeCompare(y.url));
+  fs.writeFileSync(path.join(sitemapDir, 'categories.xml'), generateXml(categoryUrls));
+  console.log(`✓ Generated sitemap/categories.xml (${categoryUrls.length} Indexable Category Archives)`);
+
   // 5. Generate Master Root Sitemap Index
   const masterSitemaps = [
     `${BASE_URL}/sitemap/core.xml`,
     `${BASE_URL}/sitemap/countries.xml`,
-    `${BASE_URL}/sitemap/blogs.xml`
+    `${BASE_URL}/sitemap/blogs.xml`,
+    `${BASE_URL}/sitemap/categories.xml`
   ];
   fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), generateIndexXml(masterSitemaps));
-  console.log(`✓ Generated master public/sitemap.xml index pointing to 3 clean authoritative sitemaps`);
+  console.log(`✓ Generated master public/sitemap.xml index pointing to 4 clean authoritative sitemaps`);
 
   // 6. Update public/urls.txt with verified indexable URLs
   fs.writeFileSync(path.join(publicDir, 'urls.txt'), allValidUrls.join('\n') + '\n');

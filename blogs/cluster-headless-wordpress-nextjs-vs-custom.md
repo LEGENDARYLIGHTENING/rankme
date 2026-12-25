@@ -8,7 +8,7 @@ GEO Phrase: Should I use headless WordPress with a Next.js frontend or go fully 
 Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-11-30
-DateModified: 2026-12-23
+DateModified: 2026-12-25
 Image: /blog-images/prompt-110.webp
 Image Alt: Headless WordPress + Next.js vs Full Custom: practical breakdown of headless wordpress next.js vs custom
 ---
@@ -49,7 +49,44 @@ Skip WordPress entirely when:
 - Your main reason for leaving WordPress was getting rid of PHP hosting, database maintenance, and security updates.
 - You want one clean GitHub repository with Markdown (or a lightweight headless CMS), automated prebuild SEO checks, and predictable zero-database edge hosting.
 
-If you are weighing SEO risk before moving off standard WordPress, read [WordPress to Next.js SEO risk](/blog/wordpress-to-nextjs-seo-risk) and [47 WordPress plugins and still poor LCP](/blog/wordpress-plugin-bloat-performance).
+If you are weighing SEO risk before moving off standard WordPress, read [WordPress to Next.js SEO risk](/blog/nextjs-domain-migration-checklist) and [47 WordPress plugins and still poor LCP](/blog/wordpress-plugin-bloat-performance).
+
+---
+
+---
+
+## Headless WordPress vs Clean Custom Next.js
+
+Keeping WordPress strictly as a backend editor while rendering the frontend in Next.js ("headless WordPress") appeals to teams comfortable with WP admin—but it introduces **two** stacks to maintain instead of one.
+
+| Trade-Off | Headless WordPress + Next.js | Pure Next.js (+ Markdown or Headless CMS) |
+| :--- | :--- | :--- |
+| **Editor familiarity** | High for teams trained on WP admin | Short learning curve for clean studio/Markdown |
+| **Security & updates** | Still patch WP core/plugins + hosting | Minimal attack surface, no WP plugins |
+| **Preview & webhook complexity** | Requires bridge plugins & preview routing | Native previews & simpler builds |
+| **When it wins** | Large legacy WP database & editors refusing change | New builds prioritizing low maintenance & speed |
+
+Choose headless WordPress only when your editorial team has heavy existing WP workflows you cannot replace yet. For most growing B2B sites, a clean custom Next.js build with Markdown or a modern headless CMS is simpler to maintain.\
+
+---
+
+---
+
+## Real-World Decision & Execution Plan for Headless WordPress + Next.js vs Full Custom
+
+When B2B founders and marketing teams evaluate **headless wordpress next.js vs custom**, the biggest risk is making a rushed decision based on surface polish or sales decks instead of concrete operational fit. Walk through this four-step framework before committing budget:
+
+1. **Audit what is actually holding growth back today:** Separate platform limitations (speed, editing friction, plugin maintenance, ownership gaps) from messaging or traffic problems so you solve the real bottleneck first.
+2. **Map total cost of ownership—not just month one:** Compare upfront build cost, ongoing hosting/licensing fees, engineering time spent fixing plugins or templates, and the cost of switching later if you outgrow the tool.
+3. **Demand verifiable ownership and clean handoff terms:** Keep your domain, DNS, code repository, CMS data, and analytics accounts under company-owned credentials from day one.
+4. **Verify results with a crisp post-launch baseline:** Track real business metrics—qualified `/free-audit` or contact submissions, organic clicks in Search Console, and mobile Core Web Vitals—rather than vanity traffic totals.
+
+### Mistakes That Create Expensive Rework
+
+- Switching platforms or agencies without exporting a complete URL inventory and `301` redirect map first.
+- Leaving pricing, product scope, or key comparison details vague or buried inside downloadable PDFs.
+- Signing long lock-in retainers without clear 30-day exit clauses and repository handover deliverables.
+- Measuring success by design previews instead of real production speed, crawl health, and lead flow.
 
 ---
 

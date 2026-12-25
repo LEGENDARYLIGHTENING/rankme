@@ -651,7 +651,7 @@ async function runPostbuildChecks() {
   }
 
   // S2: Reconcile exact Sitemap XML count === Built indexable marketing page count
-  const sitemapFiles = ['core.xml', 'countries.xml', 'blogs.xml'];
+  const sitemapFiles = ['core.xml', 'countries.xml', 'blogs.xml', 'categories.xml'];
   const sitemapSet = new Set();
   for (const sm of sitemapFiles) {
     const smPath = path.join(rootDir, 'public/sitemap', sm);
@@ -670,7 +670,6 @@ async function runPostbuildChecks() {
     const rel = path.relative(nextAppDir, full).replace(/\\/g, '/');
     if (noindexCountries.has(rel)) continue;
     if (excludedPrefixes.some((p) => rel === p || rel.startsWith(`${p}/`) || rel === `${p}.html`)) continue;
-    const isCategoryHub = rel.startsWith('blog/category/');
     const html = fs.readFileSync(full, 'utf8');
     if (/\bTODO\b/i.test(html)) {
       fail(`[P0] Rendered page HTML contains "TODO": ${rel}`);
@@ -711,7 +710,9 @@ async function runPostbuildChecks() {
     }
     const rMatch = html.match(/<meta[^>]*name=["']robots["'][^>]*content=["']([^"']+)["']/i);
     if (rMatch && /noindex/i.test(rMatch[1])) continue;
-    if (isCategoryHub) continue; // Live and linked, intentionally excluded from blogs.xml per Fix 3
+    // Indexable category hubs now ship in sitemap/categories.xml and must
+    // reconcile like any other indexable page. Hubs under the 3-post threshold
+    // render noindex and already returned via the robots-meta check above.
     const route = rel === 'index.html' ? '' : '/' + rel.replace(/\.html$/, '');
     indexableBuiltSet.add(`https://rankursite.com${route}`);
   }

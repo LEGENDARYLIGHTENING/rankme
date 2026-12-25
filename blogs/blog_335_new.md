@@ -132,7 +132,7 @@ A high-converting case study page should not sit passively on your website. It s
 
 1. **The Post-Demo Follow-Up:** When a prospect expresses hesitation about migration risk, the Account Executive sends a direct link to the relevant case study: *"Understood your concern regarding SEO downtime. Here is how we migrated Wafa Trust's platform with zero loss in search authority: [Link]."*
 2. **The CFO Proposal Attachment:** When submitting a six-figure contract proposal, attach the case study scorecard to prove commercial payback.
-3. **LinkedIn Social Proof Snippets:** Extract the Executive Scorecard metrics into short, authoritative LinkedIn breakdowns that drive inbound profile views.
+3. **LinkedIn Social Proof Snippets:** Extract the Executive Scorecard metrics into short, authoritative LinkedIn breakdowns that drive inbound profile views—a distribution workflow covered further in [using B2B case studies as a lead generation asset](/blog/using-case-studies-as-lead-generation-asset).
 
 ---
 

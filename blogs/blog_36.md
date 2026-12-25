@@ -103,7 +103,7 @@ In generative search (Perplexity, ChatGPT), enterprise buyers do not use short k
 
 By structuring your content to answer these complex, multi-constraint queries, you position your brand to win both traditional long-tail search and generative AI citations.
 
-To explore how these intent patterns interact with customer acquisition economics, review our guide on [B2B Website ROI Calculator Framework](/blog/b2b-website-roi-calculator-framework).
+To explore how these intent patterns interact with customer acquisition economics, review our guide on [B2B Website ROI Calculator Framework](/blog/b2b-website-roi-calculator-framework) and our playbook for [organic lead generation in long B2B sales cycles](/blog/organic-lead-generation-long-b2b-sales-cycles).
 
 ---
 
@@ -175,7 +175,7 @@ To transition your organic search strategy from generating useless pageviews to 
 2. **Re-Index Around Buyer Pain Points:** Commission five dedicated commercial solution pages targeting exact enterprise migration, architecture, and compliance challenges.
 3. **Upgrade to High-Performance Architecture:** Ensure your commercial landing pages are pre-rendered at the edge using modern SSR frameworks, delivering server-rendered load times that keep high-intent buyers engaged.
 
-To evaluate how web architecture impacts commercial outcomes, explore our analysis on [Why Most B2B Websites Get Zero Leads](/blog/why-business-websites-get-zero-leads).
+To evaluate how web architecture impacts commercial outcomes, explore our analysis on [Why Most B2B Websites Get Zero Leads](/blog/why-business-websites-get-zero-leads). Once core landing pages convert, amplify high-intent assets through [B2B content syndication strategies](/blog/content-syndication-strategies-b2b-lead-generation) and [co-marketing partnerships for organic B2B leads](/blog/partnership-co-marketing-organic-b2b-leads).
 
 ---
 

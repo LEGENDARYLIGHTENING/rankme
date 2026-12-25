@@ -26,6 +26,9 @@ export async function GET() {
   <sitemap>
     <loc>https://rankursite.com/sitemap/blogs.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>https://rankursite.com/sitemap/categories.xml</loc>
+  </sitemap>
 </sitemapindex>`;
 
   return new Response(fallbackIndex, {

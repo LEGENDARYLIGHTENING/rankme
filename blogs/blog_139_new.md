@@ -8,6 +8,7 @@ GEO Phrase: Why do competing calls to action hurt B2B website conversion rates?
 Target Market: US / UK / Global
 Niche Tag: Conversion Rate Optimization
 Date: 2026-07-17
+DateModified: 2026-12-25
 ---
 
 # Too Many Competing Calls To Action Confuse Potential Buyers: Hick's Law in B2B
@@ -102,3 +103,20 @@ By eliminating cluttered competing action links and structuring singular, transp
 Stop confusing your highest-value prospects with clashing choices. Create an intuitive, high-converting path to pipeline.
 
 Explore our [B2B Growth Engineering](/services) or let us audit your site's CTA hierarchy via our [Free Audit](/free-audit) portal.
+
+---
+
+## Single-CTA Hierarchy Blueprint for B2B Landing Pages
+
+When a single landing page asks visitors to *Book a Demo*, *Download a Guide*, *Subscribe*, *Follow on LinkedIn*, and *Start a Chat* all at equal visual weight, buyers hesitate and leave.
+
+| Page Zone | Recommended Action Weight | Example |
+| :--- | :--- | :--- |
+| **Hero above the fold** | **1 Primary CTA** (+ optional subtle text link) | `Request Free 48-Hour Audit` |
+| **Mid-page proof section** | Repeat the **same Primary CTA** | Keep label & destination consistent |
+| **Footer / low-intent area** | Secondary links & social profiles | Contact, newsletter, LinkedIn, GitHub |
+
+## 2-Minute Squint Test
+
+Blur your eyes slightly while looking at your homepage or service page on a phone. **Only one button should clearly dominate the screen.** Move competing newsletter boxes, secondary downloads, and extra popups lower down the page or onto dedicated resources pages so high-intent buyers always know the single next step.\
+

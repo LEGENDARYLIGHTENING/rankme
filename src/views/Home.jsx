@@ -120,7 +120,7 @@ const comparisonData = [
 
 const niches = [
   { icon: Cpu, label: 'B2B SaaS & Tech', to: '/saas-websites' },
-  { icon: Factory, label: 'Industrial & manufacturing', to: '/blog/rfq-generation-content-strategies-b2b-manufacturers' },
+  { icon: Factory, label: 'Industrial & manufacturing', to: '/blog/seo-industrial-product-pages-drive-rfqs' },
   { icon: Briefcase, label: 'Professional services', to: '/services' },
   { icon: HeartHandshake, label: 'Wafa Educational & Charitable Trust (Client Case Study)', to: '/case-studies#wafa-case-study' },
 ];

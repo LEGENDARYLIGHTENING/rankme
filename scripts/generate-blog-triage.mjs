@@ -23,7 +23,6 @@ const CURATED_PILLARS = new Set([
   'react-vs-wordpress-b2b',
   'how-much-custom-b2b-website-costs-2026',
   'why-business-websites-get-zero-leads',
-  'rfq-generation-content-strategies-b2b-manufacturers',
   'seo-industrial-product-pages-drive-rfqs',
   'b2b-website-roi-calculator-framework',
   'custom-vs-template-b2b-websites-cost-outcome',
@@ -126,11 +125,8 @@ const CURATED_PILLARS = new Set([
   'seo-audits-uncover-hidden-lead-opportunities',
   'pillar-page-strategy-b2b-topical-authority',
   'geo-optimization-rank-chatgpt-perplexity-gemini-b2b',
-  'creating-content-ai-answers-cite-b2b-topics',
   'voice-search-optimization-b2b-decision-makers',
-  'structured-data-strategies-ai-search-visibility',
   'scaling-b2b-seo-with-ai-tools-without-losing-quality',
-  'difference-between-traditional-seo-geo-b2b',
   'how-to-measure-true-roi-of-custom-b2b-web-design-build-7',
   // Batch 12 Masterclass Additions
   'website-that-wins-both-google-rankings-and-ai-citations',
@@ -148,7 +144,6 @@ const CURATED_PILLARS = new Set([
   'intent-based-routing-that-sends-high-value-traffic-to-right-pages',
   'all-in-cost-for-strategy-design-development-and-launch-support',
   'create-react-app-technical-debt-versus-modern-nextjs-migration',
-  'technical-seo-audits-required-before-and-after-website-rebuild',
   'can-small-team-rank-for-competitive-high-intent-buyer-keywords',
   'three-year-total-cost-of-ownership-custom-nextjs-vs-webflow-6',
   'how-to-audit-your-website-for-core-web-vitals-conversion-leaks-6',
@@ -238,22 +233,14 @@ const CURATED_PILLARS = new Set([
   // Batch 23 — Cluster C: AI Search Competitor Gaps & Failing Retainers (Dec 2026)
   'competitors-cited-in-chatgpt',
   'brand-visibility-in-chatgpt',
-  'seo-agency-senior-junior-handoff',
   'seo-reporting-actionable-recommendations',
   // Batch 24 — Round 2: Platform Migrations & AI Crawler Access (Dec 2026)
   'trailing-slash-wordpress-migration-seo',
   'domain-migration-traffic-drop-recovery',
-  'wordpress-to-nextjs-seo-risk',
   'cloudflare-blocking-chatgpt-crawlers',
-  'host-firewall-blocking-ai-crawlers',
-  'csr-sites-invisible-to-ai',
-  'ai-search-citation-volatility',
   // Batch 25 — GPT Round 2: Recovery, Multi-Engine GEO & Attribution (Dec 2026)
-  'nextjs-migration-seo-recovery',
   'chatgpt-perplexity-visibility-differences',
-  'ai-citation-tracking-vs-traffic',
   'b2b-saas-content-for-ai-search',
-  'chatgpt-buyer-prompt-visibility-audit',
   // Batch 26 — Stack Comparisons (Dec 2026)
   'nextjs-vs-astro-corporate-website',
   'webflow-vs-framer-corporate-website',
@@ -278,9 +265,6 @@ const CURATED_PILLARS = new Set([
   'gtm-scripts-page-speed',
   'chat-widget-website-performance',
   // Batch 29 — SaaS Conversion & Funnel Fixes (Dec 2026)
-  'saas-homepage-messaging-clarity',
-  'saas-pricing-page-confusion',
-  'saas-demo-no-show-reduction',
   'free-trial-vs-demo-conversion',
   'saas-website-trust-signals',
   'saas-checkout-abandonment-fix',
@@ -290,24 +274,16 @@ const CURATED_PILLARS = new Set([
   'csp-header-blocking-forms',
   'wordpress-malware-reinfection-cleanup',
   'ga4-consent-mode-tracking-issue',
-  'saas-enterprise-security-requirements',
   // Batch 31 — Agency Contracts & Code Ownership (Dec 2026)
   'website-source-code-ownership-rights',
   'agency-controls-website-access',
   'website-development-scope-creep',
   'agency-retainer-cancellation-terms',
   'seo-agency-proposal-red-flags',
-  'switch-web-development-agency',
   // Batch 32 — International & Multi-Region SEO (Dec 2026)
-  'hreflang-return-tag-errors',
-  'cctld-vs-subfolder-seo',
-  'ip-geolocation-seo-redirects',
   'nextjs-locale-routing-seo',
-  'us-uk-duplicate-content-seo',
   // Batch 33 — Structured Data, Schema & Rich Results (Dec 2026)
-  'faqpage-schema-after-deprecation',
   'google-review-schema-errors',
-  'organization-sameas-schema',
   'duplicate-conflicting-schema-markup',
   'price-only-in-json-ld-ignored',
   // Batch 34 — Legacy-to-Next.js & CMS Choices (Dec 2026)
@@ -318,21 +294,16 @@ const CURATED_PILLARS = new Set([
   'divi-avada-to-nextjs',
   // Batch 35 — Final 16 to Hit 200 Canonical Pages (Dec 2026)
   'gatsby-to-nextjs-migration',
-  'nextjs-image-optimization-cost',
   'nextjs-metadata-not-updating',
   'nextjs-dynamic-routes-404-seo',
-  'nextjs-middleware-redirect-loops',
   'nextjs-sitemap-xml-stale-cache',
   'cloudflare-pages-vs-vercel-nextjs',
   'nextjs-robots-txt-blocking-assets',
   'ga4-not-tracking-nextjs-route-changes',
   'bing-webmaster-tools-chatgpt-seo',
-  'indexnow-setup-nextjs-bing-ai',
   'b2b-comparison-pages-convert-buyers',
-  'b2b-alternative-to-pages-seo-geo',
   'reddit-mentions-chatgpt-recommendations',
   'clutch-vs-g2-vs-sortlist-b2b-leads',
-  'linkedin-profile-to-website-conversion'
 ]);
 
 // 1. Primary keyword uniqueness and clustering
