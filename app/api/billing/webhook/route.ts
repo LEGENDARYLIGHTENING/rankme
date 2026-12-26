@@ -8,15 +8,23 @@ import { recomputeEntitlements } from '@/lib/billing/entitlements';
  */
 function verifyDodoSignature(payload: string, signature: string | null): boolean {
   const secret = process.env.DODO_WEBHOOK_SECRET;
-  if (!secret) {
-    // If secret not configured in dev, skip signature check safely
-    return true;
+  if (!secret || !secret.trim()) {
+    // Fail closed if webhook secret is not configured
+    return false;
   }
   if (!signature) return false;
 
   const hmac = crypto.createHmac('sha256', secret);
   const expectedSig = hmac.update(payload).digest('hex');
-  return crypto.timingSafeEqual(Buffer.from(signature), Buffer.from(expectedSig));
+
+  const sigBuf = Buffer.from(signature, 'utf8');
+  const expectedBuf = Buffer.from(expectedSig, 'utf8');
+
+  if (sigBuf.length !== expectedBuf.length) {
+    return false;
+  }
+
+  return crypto.timingSafeEqual(sigBuf, expectedBuf);
 }
 
 export async function POST(request: NextRequest) {
@@ -26,7 +34,7 @@ export async function POST(request: NextRequest) {
 
     // 1. Signature Verification
     if (!verifyDodoSignature(rawBody, signature)) {
-      return NextResponse.json({ error: 'Invalid webhook signature' }, { status: 400 });
+      return NextResponse.json({ error: 'Invalid webhook signature' }, { status: 401 });
     }
 
     const payload = JSON.parse(rawBody);

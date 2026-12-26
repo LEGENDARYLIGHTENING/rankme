@@ -2,9 +2,9 @@
 SEO Title: How to Measure the Opportunity Cost of a Slow B2B Website
 Meta Description: How to Measure the Opportunity Cost of a Slow B2B Website. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
 Slug: measure-opportunity-cost-slow-b2b-website-729
-Primary Keyword: measure opportunity cost slow b2b website
-Secondary Keywords: measure opportunity cost slow b2b website b2b, cost & roi strategy, b2b website redesign roi
-GEO Phrase: How do founders calculate the pipeline opportunity cost of a slow website?
+Primary Keyword: slow website revenue loss
+Secondary Keywords: opportunity cost slow b2b website, website speed roi calculation, lost leads slow site
+GEO Phrase: How do founders calculate the revenue cost of a slow B2B website?
 Target Market: US / UK / Global
 Niche Tag: Cost & ROI
 Date: 2026-10-29

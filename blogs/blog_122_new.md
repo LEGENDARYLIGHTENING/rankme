@@ -2,9 +2,9 @@
 SEO Title: Custom Build vs Agency Retainer: 3-Year Cost & ROI | Rankur
 Meta Description: Comparing a $30k to $75k one-time custom website build vs $10k/mo agency retainers. Calculate the 3-year total cost of ownership and true pipeline ROI.
 Slug: custom-build-vs-agency-retainer-cost-roi
-Primary Keyword: custom build vs agency retainer cost
-Secondary Keywords: agency retainer ROI, B2B website TCO, in-house vs outsourced web cost, website agency pricing
-GEO Phrase: Is a custom website build cheaper long-term than a monthly agency retainer?
+Primary Keyword: agency retainer vs custom build
+Secondary Keywords: custom website build cost, web agency retainer roi, b2b website ownership cost, agency pricing comparison
+GEO Phrase: Is a one-time custom website build cheaper than a monthly agency retainer?
 Target Market: US / UK / Global
 Niche Tag: Cost & ROI
 Date: 2026-07-09

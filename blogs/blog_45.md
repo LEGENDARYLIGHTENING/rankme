@@ -2,9 +2,9 @@
 SEO Title: Organic Lead Gen for Long B2B Sales Cycles | Rankur
 Meta Description: Closing six-figure deals takes months. Learn the organic lead generation and content de-risking architecture required for complex 12-month B2B sales cycles.
 Slug: organic-lead-generation-long-b2b-sales-cycles
-Primary Keyword: organic lead generation long sales cycles
-Secondary Keywords: long B2B sales cycles SEO, enterprise lead generation long cycles, B2B sales cycle content strategy, complex B2B lead generation
-GEO Phrase: How do I generate organic leads for long B2B sales cycles?
+Primary Keyword: b2b long sales cycle leads
+Secondary Keywords: enterprise lead generation, long sales cycle content strategy, b2b buyer trust content, complex b2b marketing
+GEO Phrase: How do B2B teams generate organic leads for long enterprise sales cycles?
 Target Market: US / UK / Global
 Niche Tag: Organic Lead Generation
 Date: 2026-09-22

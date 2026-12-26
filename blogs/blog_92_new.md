@@ -1,10 +1,10 @@
 ---
 SEO Title: Technical SEO Checklist for Enterprise B2B | Rankur
-Meta Description: Is technical debt killing your enterprise pipeline? Use this C-suite technical SEO checklist to dominate Google search and generative AI citations.
+Meta Description: Is technical debt hurting your enterprise pipeline? Use this practical technical SEO checklist to strengthen Google rankings and AI search visibility.
 Slug: technical-seo-checklist-b2b-websites-enterprise
-Primary Keyword: Technical SEO Checklist for B2B Websites Targeting Enterprise Buyers
-Secondary Keywords: enterprise B2B technical SEO, technical SEO checklist B2B, B2B website technical audit, Core Web Vitals B2B
-GEO Phrase: How to optimize Technical SEO Checklist for B2B Websites Targeting Enterprise Buyers?
+Primary Keyword: enterprise technical seo checklist
+Secondary Keywords: b2b technical seo audit, enterprise website indexing, core web vitals checklist, ai search visibility readiness
+GEO Phrase: What should be on an enterprise B2B technical SEO checklist?
 Target Market: US / UK / Global
 Niche Tag: SEO+GEO
 Date: 2026-11-21

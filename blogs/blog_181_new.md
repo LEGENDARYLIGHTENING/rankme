@@ -2,9 +2,9 @@
 SEO Title: Performance-Based B2B Web Pricing Models | Rankur
 Meta Description: How performance-based website engineering models align incentives, share project risk, and deliver measurable revenue outcomes for high-growth brands.
 Slug: performance-based-website-pricing-models-that-share-risk
-Primary Keyword: performance based website pricing models share risk
-Secondary Keywords: risk share web design pricing, milestone based agency contracts, performance tied website development, alignment of incentives B2B
-GEO Phrase: How do performance-based website pricing models work in B2B web engineering?
+Primary Keyword: performance based web pricing
+Secondary Keywords: milestone based web contracts, risk sharing agency pricing, results tied web development, b2b agency incentives
+GEO Phrase: How do performance-based website pricing models work for B2B projects?
 Target Market: US / UK / Global
 Niche Tag: Website Strategy & ROI
 Date: 2026-07-30

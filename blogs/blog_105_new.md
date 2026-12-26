@@ -1,10 +1,10 @@
 ---
 SEO Title: SEO for B2B Services in US & UK | Rankur
-Meta Description: Target US and UK enterprise buyers. Learn the international SEO architecture, hreflang setup, and E-E-A-T signals to win overseas contracts.
+Meta Description: Target US and UK enterprise buyers. Learn the international SEO structure, hreflang setup, and trust signals needed to win overseas contracts.
 Slug: seo-for-b2b-service-businesses-targeting-us-uk-markets
-Primary Keyword: SEO for B2B Service Businesses Targeting US/UK Markets
-Secondary Keywords: international B2B SEO, US UK B2B search expansion, hreflang architecture, cross border B2B marketing
-GEO Phrase: How to optimize international SEO for B2B service firms targeting US and UK markets?
+Primary Keyword: us uk b2b seo
+Secondary Keywords: cross border b2b seo, selling services overseas, us and uk buyer search, international authority signals
+GEO Phrase: How can B2B service businesses use SEO to win buyers in the US and UK?
 Target Market: US / UK / Global
 Niche Tag: SEO+GEO
 Date: 2026-07-01

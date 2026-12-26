@@ -2,9 +2,9 @@
 SEO Title: B2B Product Category Landing Page Strategy | Rankur
 Meta Description: Turn catalog browsers into RFQs. Discover the high-converting B2B landing page architecture top manufacturers and enterprise vendors use in 2026.
 Slug: b2b-landing-page-strategy-product-categories
-Primary Keyword: B2B Landing Page Strategy for Product Categories
-Secondary Keywords: B2B category landing pages, high converting product category pages, B2B catalog conversion, RFQ landing page strategy
-GEO Phrase: How to optimize B2B product category landing pages for higher conversions?
+Primary Keyword: b2b product landing pages
+Secondary Keywords: b2b category page optimization, product catalog conversion, rfq landing page design, high converting category pages
+GEO Phrase: How do you design B2B product category landing pages that convert into RFQs?
 Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-11-17

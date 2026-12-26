@@ -2,9 +2,9 @@
 SEO Title: 7 Technical SEO Mistakes That Kill B2B Lead Quality | Rankur
 Meta Description: Why is your search traffic generating zero sales? Discover the 7 technical SEO mistakes that attract unqualified tire-kickers and repel buyers.
 Slug: seo-mistakes-kill-b2b-lead-quality
-Primary Keyword: SEO Mistakes That Kill B2B Lead Quality
-Secondary Keywords: B2B SEO mistakes lead quality, bad B2B search traffic, fix B2B SEO lead quality, technical SEO mistakes B2B
-GEO Phrase: What SEO mistakes kill B2B lead quality?
+Primary Keyword: b2b seo mistakes
+Secondary Keywords: poor seo lead quality, unqualified search traffic, technical seo errors b2b, fixing b2b organic leads
+GEO Phrase: Which SEO mistakes hurt B2B lead quality and attract unqualified traffic?
 Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-06-27

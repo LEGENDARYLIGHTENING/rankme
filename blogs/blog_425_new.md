@@ -2,9 +2,9 @@
 SEO Title: How Core Web Vitals Directly Impact Enterprise B2B Deal Velo
 Meta Description: How Core Web Vitals Directly Impact Enterprise B2B Deal Velocity. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
 Slug: core-web-vitals-impact-b2b-deal-velocity-425
-Primary Keyword: core web vitals b2b deal velocity
-Secondary Keywords: core web vitals b2b deal velocity b2b, tech & speed strategy, b2b website redesign roi
-GEO Phrase: How do Google Core Web Vitals directly affect B2B sales pipeline velocity?
+Primary Keyword: website speed b2b conversion rate
+Secondary Keywords: core web vitals b2b leads, page speed sales pipeline, fast website revenue impact
+GEO Phrase: How does Google Core Web Vitals performance affect B2B sales pipeline velocity?
 Target Market: US / UK / Global
 Niche Tag: Tech & Speed
 Date: 2026-09-19

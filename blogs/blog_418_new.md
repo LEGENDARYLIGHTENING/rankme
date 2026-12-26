@@ -2,9 +2,9 @@
 SEO Title: Break-Even Calculator: How Many Extra Leads Justify a $50k S
 Meta Description: Break-Even Calculator: How Many Extra Leads Justify a $50k Site Rebuild?. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
 Slug: break-even-calculator-50k-website-rebuild-418
-Primary Keyword: break even leads 50k website rebuild
-Secondary Keywords: break even leads 50k website rebuild b2b, cost & roi strategy, b2b website redesign roi
-GEO Phrase: How many additional closed deals does a $50k website need to generate to break even?
+Primary Keyword: website redesign roi calculator
+Secondary Keywords: 50k website rebuild break even, b2b website investment roi, custom website cost analysis
+GEO Phrase: How many extra deals does a $50k website redesign need to break even?
 Target Market: US / UK / Global
 Niche Tag: Cost & ROI
 Date: 2026-09-17

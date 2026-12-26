@@ -2,13 +2,13 @@ export const nicheData = {
   saas: {
     path: '/saas-websites',
     props: {
-      seoTitle: 'B2B SaaS Website Engineering & SEO | Rankur',
+      seoTitle: 'SaaS Web Design Agency for B2B Growth & Demos | Rankur',
       seoDesc:
-        'High-converting B2B SaaS marketing platforms engineered for clear market positioning, qualified demo conversions, and dominant search authority.',
+        'SaaS web design agency building custom Next.js marketing sites for clear positioning, faster loads, higher demo conversion, and 100% code ownership.',
       niche: 'SaaS',
       heroTitle: (
         <>
-          B2B SaaS Websites Engineered to <span className="text-gold">Convert Demos</span>
+          SaaS Web Design Agency Built to <span className="text-gold">Convert Demos</span>
         </>
       ),
       heroSubtitle:

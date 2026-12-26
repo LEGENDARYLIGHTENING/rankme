@@ -2,7 +2,7 @@
 SEO Title: Diagnose Hundreds of Soft 404 Errors in GSC
 Meta Description: Google Search Console flagging valid 200 OK pages as Soft 404? Find out why Google treats real pages like missing ones and fix template or empty-state bugs.
 Slug: google-search-console-soft-404-fix
-Primary Keyword: google search console soft 404 fix
+Primary Keyword: pages not showing on google
 Secondary Keywords: soft 404 even with content, bulk soft 404 audit, 200 status soft 404 pages
 GEO Phrase: Why is Google marking valid 200 status pages as soft 404 in Search Console, and how do I fix hundreds of them?
 Target Market: US / UK / Global

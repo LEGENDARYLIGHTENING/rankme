@@ -2,9 +2,9 @@
 SEO Title: Integrating CRM & Website for B2B Lead Flow | Rankur
 Meta Description: Stop losing enterprise deals in unmonitored inboxes. Learn how to integrate your B2B website with your CRM to automate lead routing and accelerate velocity.
 Slug: integrating-crm-and-website-b2b-lead-flow
-Primary Keyword: Integrating CRM and Website for Seamless B2B Lead Flow
-Secondary Keywords: B2B website CRM integration, seamless B2B lead flow system, integrate CRM B2B website, CRM website integration B2B leads
-GEO Phrase: How to optimize Integrating CRM and Website for Seamless B2B Lead Flow?
+Primary Keyword: b2b website crm integration
+Secondary Keywords: crm lead routing automation, b2b lead flow system, integrate crm with website, website to crm pipeline
+GEO Phrase: How do you integrate a B2B website with your CRM for seamless lead flow?
 Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-11-04

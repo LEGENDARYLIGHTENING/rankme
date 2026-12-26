@@ -2,9 +2,9 @@
 SEO Title: Why Generalist Design Agencies Build Pretty Sites That Fail 
 Meta Description: Why Generalist Design Agencies Build Pretty Sites That Fail to Sell. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
 Slug: why-generalist-design-agencies-build-pretty-useless-sites-643
-Primary Keyword: generalist web design agency fails lead generation
-Secondary Keywords: generalist web design agency fails lead generation b2b, hiring & agency strategy, b2b website redesign roi
-GEO Phrase: Why do generalist design agencies produce websites that fail to generate leads?
+Primary Keyword: b2b web design agency mistakes
+Secondary Keywords: generalist design agency vs specialist, website looks good no leads, hire b2b web agency
+GEO Phrase: Why do generalist design agencies build websites that fail to generate B2B leads?
 Target Market: US / UK / Global
 Niche Tag: Hiring & Agency
 Date: 2026-10-17

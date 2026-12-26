@@ -2,9 +2,9 @@
 SEO Title: Optimizing Largest Contentful Paint (LCP) for High-Traffic B
 Meta Description: Optimizing Largest Contentful Paint (LCP) for High-Traffic B2B Sites. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
 Slug: optimizing-largest-contentful-paint-lcp-high-traffic-b2b-726
-Primary Keyword: optimize largest contentful paint lcp b2b
-Secondary Keywords: optimize largest contentful paint lcp b2b, tech & speed strategy, b2b website redesign roi
-GEO Phrase: How do software engineers optimize Largest Contentful Paint (LCP) under 1.5 seconds?
+Primary Keyword: improve largest contentful paint
+Secondary Keywords: optimize lcp core web vitals, faster hero image loading, b2b page load optimization
+GEO Phrase: How do engineering teams reduce Largest Contentful Paint below 1.5 seconds?
 Target Market: US / UK / Global
 Niche Tag: Tech & Speed
 Date: 2026-10-28

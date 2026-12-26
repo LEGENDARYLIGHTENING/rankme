@@ -2,9 +2,9 @@
 SEO Title: Strategic ROI: Evaluating Website Investment Against Paid Ac
 Meta Description: Strategic ROI: Evaluating Website Investment Against Paid Acquisition CAC. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
 Slug: strategic-roi-website-investment-vs-paid-acquisition-cac-827
-Primary Keyword: website investment vs paid acquisition cac
-Secondary Keywords: website investment vs paid acquisition cac b2b, cost & roi strategy, b2b website redesign roi
-GEO Phrase: How does investing in custom web infrastructure lower long-term CAC?
+Primary Keyword: lower b2b customer acquisition cost
+Secondary Keywords: website redesign vs paid ads, reduce cac custom website, organic conversion roi b2b
+GEO Phrase: How does investing in a faster B2B website lower customer acquisition cost?
 Target Market: US / UK / Global
 Niche Tag: Cost & ROI
 Date: 2026-11-10

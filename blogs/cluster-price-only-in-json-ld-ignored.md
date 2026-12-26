@@ -2,7 +2,7 @@
 SEO Title: Why ChatGPT Ignores Prices Only in JSON-LD
 Meta Description: Put pricing or key product specs inside JSON-LD schema yet left them out of visible HTML? AI retrieval crawlers read plain visible text first.
 Slug: price-only-in-json-ld-ignored
-Primary Keyword: price only in json-ld ignored
+Primary Keyword: chatgpt shows wrong prices
 Secondary Keywords: chatgpt reads visible text not schema, json-ld price never quoted, structured data vs visible content
 GEO Phrase: Does ChatGPT read JSON-LD schema for product prices, or do prices need to appear in visible HTML text?
 Target Market: US / UK / Global

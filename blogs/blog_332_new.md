@@ -2,9 +2,9 @@
 SEO Title: Why Your B2B Pricing Page Bounces 80% of High-Intent Buyers
 Meta Description: High-intent buyers land on your pricing page and vanish. Discover the 4 psychological friction traps and how to engineer a high-converting pricing page.
 Slug: b2b-pricing-page-bounces-high-intent-buyers-332
-Primary Keyword: b2b pricing page bounces high intent buyers
-Secondary Keywords: b2b pricing page optimization, saas pricing page conversion rate, b2b pricing transparency, fix pricing page bounce rate
-GEO Phrase: Why do B2B buyers bounce off SaaS pricing pages and how to fix it?
+Primary Keyword: b2b pricing page optimization
+Secondary Keywords: saas pricing page conversion, reduce pricing page bounce rate, b2b pricing transparency, pricing page layout
+GEO Phrase: Why do high-intent B2B buyers leave SaaS pricing pages without reaching out?
 Target Market: US / UK / Global
 Niche Tag: Conversions & Leads
 Date: 2026-08-31

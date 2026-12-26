@@ -2,9 +2,9 @@
 SEO Title: How Third-Party Script Optimization Prevents Main Thread Blo
 Meta Description: How Third-Party Script Optimization Prevents Main Thread Blocking. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
 Slug: third-party-script-optimization-main-thread-560
-Primary Keyword: third party script main thread optimization
-Secondary Keywords: third party script main thread optimization b2b, tech & speed strategy, b2b website redesign roi
-GEO Phrase: How do software engineers prevent tracking scripts from blocking the main thread?
+Primary Keyword: third party script performance
+Secondary Keywords: reduce main thread blocking, tracking scripts page speed, website script optimization b2b
+GEO Phrase: How do engineers prevent tracking scripts from slowing down B2B websites?
 Target Market: US / UK / Global
 Niche Tag: Tech & Speed
 Date: 2026-10-05

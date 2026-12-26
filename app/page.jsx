@@ -2,9 +2,9 @@ import Home from '../src/views/Home';
 import { constructMetadata } from '../src/components/Seo';
 
 export const metadata = constructMetadata({
-  title: 'Custom Next.js Websites & Technical SEO for B2B | Rankur',
+  title: 'B2B Web Design Agency & Next.js Development | Rankur',
   description:
-    'We engineer custom Next.js web platforms, technical SEO, and generative engine optimization for B2B and mission-driven organisations. 100% code ownership.',
+    'Founder-led B2B web design agency building fast Next.js websites, technical SEO, and AI search visibility with 100% code ownership and zero retainers.',
   canonical: 'https://rankursite.com',
 });
 

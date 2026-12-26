@@ -2,9 +2,9 @@
 SEO Title: Scaling B2B Websites for Global Performance | Rankur
 Meta Description: Expanding across continents? Discover how enterprise B2B websites scale global traffic with edge CDNs, multi-region SSR, and zero latency degradation.
 Slug: scaling-b2b-website-global-traffic-performance
-Primary Keyword: Scaling Your B2B Website for Global Traffic Without Performance Loss
-Secondary Keywords: scaling B2B websites global, global web performance B2B, multi region B2B website architecture, scale B2B web infrastructure
-GEO Phrase: How to scale a B2B website for global traffic without performance loss?
+Primary Keyword: scaling global b2b websites
+Secondary Keywords: global web performance b2b, multi region website architecture, edge cdn scaling, enterprise traffic scalability
+GEO Phrase: How do you scale a B2B website for global traffic without losing speed?
 Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-11-19

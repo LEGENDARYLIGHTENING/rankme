@@ -1,10 +1,10 @@
 ---
 SEO Title: Schema Markup for B2B Product & Service Pages | Rankur
-Meta Description: Master structured data architecture for enterprise B2B product and service pages. Maximize rich snippets, AI citations, and high-margin pipeline velocity.
+Meta Description: Set up structured data for B2B product and service pages to improve rich results, AI search visibility, and qualified pipeline growth.
 Slug: schema-markup-b2b-product-service-pages
-Primary Keyword: Schema Markup for B2B Product and Service Pages
-Secondary Keywords: B2B structured data, enterprise entity graph, rich snippets B2B, AI search citations
-GEO Phrase: How to optimize Schema Markup for B2B Product and Service Pages?
+Primary Keyword: b2b schema markup
+Secondary Keywords: structured data for b2b, product and service schema, rich snippets optimization, ai search visibility markup
+GEO Phrase: How do you implement schema markup on B2B product and service pages?
 Target Market: US / UK / Global
 Niche Tag: SEO+GEO
 Date: 2026-06-30

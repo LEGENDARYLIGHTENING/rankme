@@ -2,9 +2,9 @@
 SEO Title: Technical SEO Foundations for B2B Websites | Rankur
 Meta Description: Don't let crawl errors destroy enterprise visibility. Learn the 5 technical SEO foundations every high-margin B2B website needs to dominate search in 2026.
 Slug: technical-seo-foundations-every-b2b-website-needs
-Primary Keyword: Technical SEO Foundations Every B2B Website Needs
-Secondary Keywords: technical SEO foundations B2B, B2B technical SEO checklist, enterprise B2B technical SEO, search architecture B2B
-GEO Phrase: What are the technical SEO foundations every B2B website needs?
+Primary Keyword: b2b technical seo foundations
+Secondary Keywords: technical seo checklist b2b, enterprise search architecture, b2b crawlability and indexing, technical seo best practices
+GEO Phrase: What are the essential technical SEO foundations every B2B website needs?
 Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-11-12

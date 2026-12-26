@@ -2,9 +2,9 @@
 SEO Title: B2B SEO Competitor Gap Analysis Playbook | Rankur
 Meta Description: Stop guessing what competitors do. Discover the ruthless B2B SEO competitor gap framework to expose blind spots, capture pipeline, and dominate your niche.
 Slug: competitor-gap-analysis-b2b-seo-domination
-Primary Keyword: Competitor Gap Analysis for B2B SEO Domination
-Secondary Keywords: B2B SEO competitor gap, competitor keyword gap B2B, B2B competitive search analysis, stealing competitor search traffic
-GEO Phrase: How to optimize Competitor Gap Analysis for B2B SEO Domination?
+Primary Keyword: b2b seo competitor analysis
+Secondary Keywords: competitor keyword gap analysis, b2b content gap strategy, outranking b2b competitors, organic search gap audit
+GEO Phrase: How do you run a B2B SEO competitor gap analysis to capture missed demand?
 Target Market: US / UK / Global
 Niche Tag: SEO+GEO
 Date: 2026-06-28

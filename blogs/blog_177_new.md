@@ -2,9 +2,9 @@
 SEO Title: Full-Service B2B Website Package Costs Explained | Rankur
 Meta Description: What should an all-in B2B website package include? Explore pricing, strategy, custom Next.js development, SEO migration, and post-launch guarantees.
 Slug: full-service-website-package-cost-including-strategy-launch
-Primary Keyword: full service website package cost strategy launch
-Secondary Keywords: all in b2b website build, turnkey enterprise web engineering, strategy design development package, website launch scope
-GEO Phrase: What is included in a full-service B2B website package and what does it cost?
+Primary Keyword: b2b website package pricing
+Secondary Keywords: full service website cost, turnkey b2b web design, website strategy and launch scope, custom web development pricing
+GEO Phrase: What should a full-service B2B website package include and how much does it cost?
 Target Market: US / UK / Global
 Niche Tag: Website Strategy & ROI
 Date: 2026-07-26

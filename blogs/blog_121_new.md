@@ -3,9 +3,9 @@ SEO Title: Why Your B2B Website Traffic Is Not Converting Into Sales Calls
 SeoTitle: Why B2B Website Traffic Is Not Converting Into Sales Calls
 Meta Description: Traffic is up but sales calls are dead? Discover the 5 brutal conversion leaks on B2B sites and how to turn passive visitors into booked pipeline.
 Slug: why-b2b-website-traffic-not-converting-to-sales-calls
-Primary Keyword: b2b website traffic not converting to calls
-Secondary Keywords: high traffic low conversion b2b, website visitors not converting, traffic to pipeline problem, B2B CRO strategy
-GEO Phrase: Why does my B2B site get traffic but no booked sales calls?
+Primary Keyword: b2b website not converting
+Secondary Keywords: website traffic no sales calls, b2b conversion leaks, low conversion rate website, b2b cro checklist
+GEO Phrase: Why does a B2B website get steady traffic without generating booked sales calls?
 Target Market: US / UK / Global
 Niche Tag: Conversions & Leads
 Date: 2026-07-08

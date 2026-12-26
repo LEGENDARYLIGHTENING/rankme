@@ -1,10 +1,10 @@
 ---
 SEO Title: Replacing 12-Field Contact Forms With Frictionless React Qua
-Meta Description: Replacing 12-Field Contact Forms With Frictionless React Qualification. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
+Meta Description: Long 12-field contact forms kill demo requests. See how multi-step React qualification forms filter better leads and lift B2B conversions.
 Slug: replace-12-field-forms-frictionless-react-qualification-333
-Primary Keyword: replace contact form react qualification wizard
-Secondary Keywords: replace contact form react qualification wizard b2b, conversions & leads strategy, b2b website redesign roi
-GEO Phrase: How does replacing long contact forms with multi-step qualification increase B2B conversions?
+Primary Keyword: multi step lead qualification form
+Secondary Keywords: replace long contact form, react lead qualification wizard, b2b form conversion rate, reduce demo form friction
+GEO Phrase: How do multi-step qualification forms increase B2B website conversion rates?
 Target Market: US / UK / Global
 Niche Tag: Conversions & Leads
 Date: 2026-09-01

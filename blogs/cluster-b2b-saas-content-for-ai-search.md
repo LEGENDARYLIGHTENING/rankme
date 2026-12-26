@@ -2,7 +2,7 @@
 SEO Title: Why AI Search Skips Gated SaaS Websites
 Meta Description: Hiding pricing behind "Book a Demo" and locking product specs in gated PDFs makes your SaaS unreadable to AI search. Here is what to ungate safely.
 Slug: b2b-saas-content-for-ai-search
-Primary Keyword: b2b saas content for ai search
+Primary Keyword: get saas recommended by chatgpt
 Secondary Keywords: ai-readable saas product pages, ungated saas pricing visibility, b2b product information for llms
 GEO Phrase: How should a B2B SaaS website structure pricing, features and specs so ChatGPT can understand and cite them?
 Target Market: US / UK / Global

@@ -180,14 +180,14 @@ export default function Home() {
   return (
     <>
       <HeroSection
-        label="Founder-Led B2B Web & Technical SEO"
+        label="Founder-Led Next.js & Technical SEO"
         title={
           <>
-            Stop Losing Qualified Inquiries to a Website That{' '}
-            <span className="text-gold">Looks Busy But Converts Nothing</span>
+            B2B Web Design Agency Built to{' '}
+            <span className="text-gold">Turn Traffic Into Pipeline</span>
           </>
         }
-        subtitle="I build custom Next.js websites for B2B and mission-driven teams to turn organic and direct traffic into qualified inquiries, with 100% GitHub code ownership and zero retainer lock-in."
+        subtitle="Stop losing qualified inquiries to a website that looks busy but converts nothing. I build custom Next.js sites with technical SEO, 100% GitHub code ownership, and zero retainer lock-in."
         primaryCTA={{ to: '/free-audit', label: 'Claim Free Pipeline Audit' }}
         secondaryCTA={{ to: '/case-studies', label: 'Inspect Live Builds' }}
       />

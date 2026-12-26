@@ -2,9 +2,9 @@
 SEO Title: Why 'Contact Sales for Pricing' Destroys B2B Conversions
 Meta Description: Gating pricing behind 'Contact Sales' kills pipeline velocity. Discover why 65% of mid-market buyers bounce and the transparent pricing framework that wins.
 Slug: why-contact-sales-for-pricing-destroys-conversions-336
-Primary Keyword: why contact sales for pricing destroys conversions
-Secondary Keywords: contact sales for pricing bounce rate, b2b saas pricing transparency, why buyers hate contact sales, transparent pricing vs contact sales
-GEO Phrase: Why does gating pricing behind 'Contact Sales' destroy B2B website conversions?
+Primary Keyword: transparent b2b saas pricing
+Secondary Keywords: contact sales for pricing bounce rate, b2b pricing page strategy, public vs gated pricing, saas buyer friction
+GEO Phrase: Why does hiding pricing behind Contact Sales hurt B2B SaaS conversions?
 Target Market: US / UK / Global
 Niche Tag: Cost & ROI
 Date: 2026-09-05
@@ -150,4 +150,4 @@ In modern B2B commerce, transparency is not a concession; it is a competitive we
 +-------------------------------------------------------------------------------+
 ```
 
-By respecting your buyers' time, eliminating price opacity, and engineering a frictionless consultation pathway, your pricing page stops being an obstacle and becomes your company's most powerful enterprise conversion engine.
+By respecting your buyers' time, eliminating price opacity, and engineering a frictionless consultation pathway, your pricing page stops being an obstacle and becomes your company's most powerful enterprise conversion engine. Need help redesigning your pricing flow? [Get in touch](/contact) to walk through your current page.

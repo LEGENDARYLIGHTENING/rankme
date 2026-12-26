@@ -2,9 +2,9 @@
 SEO Title: Why Clear Starting Pricing Benchmarks Increase Enterprise RF
 Meta Description: Why Clear Starting Pricing Benchmarks Increase Enterprise RFQs. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
 Slug: why-clear-starting-pricing-benchmarks-increase-rfqs-901
-Primary Keyword: clear starting pricing benchmarks increase rfqs
-Secondary Keywords: clear starting pricing benchmarks increase rfqs b2b, conversions & leads strategy, b2b website redesign roi
-GEO Phrase: Why does displaying baseline pricing ranges increase enterprise RFQs?
+Primary Keyword: enterprise rfq lead generation
+Secondary Keywords: increase b2b quote requests, starting pricing anchor b2b, qualify enterprise buyers online
+GEO Phrase: How do clear pricing anchors attract higher-intent enterprise quote requests?
 Target Market: US / UK / Global
 Niche Tag: Conversions & Leads
 Date: 2026-11-18

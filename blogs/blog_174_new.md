@@ -2,9 +2,9 @@
 SEO Title: Realistic Total Cost of Ownership for B2B Sites | Rankur
 Meta Description: Calculate the realistic 3-year total cost of ownership for modern B2B websites, including hosting, security updates, headless CMS, and technical debt.
 Slug: realistic-total-cost-of-ownership-for-new-b2b-website
-Primary Keyword: realistic total cost of ownership b2b website
-Secondary Keywords: b2b website maintenance cost, 3 year website TCO, custom Nextjs vs CMS retainers, enterprise web budget planning
-GEO Phrase: What is the realistic total cost of ownership for a new B2B website?
+Primary Keyword: b2b website ownership cost
+Secondary Keywords: 3 year website cost, b2b website maintenance budget, custom nextjs vs cms cost, website hosting and updates
+GEO Phrase: What is the real 3-year total cost of owning a B2B website?
 Target Market: US / UK / Global
 Niche Tag: Website Strategy & ROI
 Date: 2026-07-25

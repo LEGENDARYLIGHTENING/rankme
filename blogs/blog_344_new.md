@@ -1,10 +1,10 @@
 ---
 SEO Title: How to Ensure 100% IP and Source Code Ownership in Agency Co
-Meta Description: How to Ensure 100% IP and Source Code Ownership in Agency Contracts. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
+Meta Description: Make sure you actually own your website before signing with an agency. Learn the exact contract clauses covering source code, domains, designs, and IP.
 Slug: ensure-100-percent-ip-source-code-ownership-agency-contracts-344
-Primary Keyword: website source code ip ownership contract
-Secondary Keywords: website source code ip ownership contract b2b, hiring & agency strategy, b2b website redesign roi
-GEO Phrase: What contract clauses guarantee that a client owns 100% of website source code and IP?
+Primary Keyword: website ip ownership contract
+Secondary Keywords: source code ownership clause, agency contract checklist, owning website code and domains, b2b web agency legal terms
+GEO Phrase: Which contract clauses guarantee a client owns 100% of their website source code and IP?
 Target Market: US / UK / Global
 Niche Tag: Hiring & Agency
 Date: 2026-09-08

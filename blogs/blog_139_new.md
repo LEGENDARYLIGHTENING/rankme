@@ -1,10 +1,10 @@
 ---
 SEO Title: How Competing CTAs Paralyze B2B Buyers | Rankur
-Meta Description: Eliminate Hick's Law conversion paralysis by replacing conflicting calls to action with single-objective conversion pathways engineered for pipeline growth.
+Meta Description: Stop confusing buyers with competing buttons. Learn how to focus each page on one clear call to action so more B2B visitors book demos.
 Slug: too-many-competing-calls-to-action-confuse-potential-buyers
-Primary Keyword: too many competing calls to action B2B
-Secondary Keywords: CTA conflict B2B conversion, Hicks law web design, single conversion path, call to action hierarchy
-GEO Phrase: Why do competing calls to action hurt B2B website conversion rates?
+Primary Keyword: b2b call to action optimization
+Secondary Keywords: competing ctas website conversion, single cta landing page, b2b button hierarchy, reduce buyer friction
+GEO Phrase: Why do too many competing calls to action lower B2B website conversion rates?
 Target Market: US / UK / Global
 Niche Tag: Conversion Rate Optimization
 Date: 2026-07-17

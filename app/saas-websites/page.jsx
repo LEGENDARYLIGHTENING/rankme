@@ -4,19 +4,19 @@ import { constructMetadata } from '../../src/components/Seo';
 import JsonLd, { buildBreadcrumbSchema } from '../../src/components/JsonLd';
 
 export const metadata = constructMetadata({
-  title: 'B2B SaaS Website Engineering & SEO | Rankur',
+  title: 'SaaS Web Design Agency for B2B Growth & Demos | Rankur',
   description:
-    'High-converting B2B SaaS marketing platforms engineered for clear market positioning, qualified demo conversions, and dominant search authority.',
+    'SaaS web design agency building custom Next.js marketing sites for clear positioning, faster loads, higher demo conversion, and 100% code ownership.',
   canonical: '/saas-websites',
 });
 
 const saasServiceSchema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
-  name: 'B2B SaaS Website Engineering & Technical SEO',
+  name: 'SaaS Web Design Agency — B2B Next.js Websites & SEO',
   provider: { '@id': 'https://rankursite.com/#organization' },
   url: 'https://rankursite.com/saas-websites',
-  serviceType: 'Custom Next.js SaaS Website Development and Technical SEO',
+  serviceType: 'SaaS Web Design Agency, Custom Next.js Development, and Technical SEO',
 };
 
 const breadcrumbSchema = buildBreadcrumbSchema([

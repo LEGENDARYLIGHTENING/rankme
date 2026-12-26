@@ -2,9 +2,9 @@
 SEO Title: Keyword Research for Long B2B Sales Cycles | Rankur
 Meta Description: Enterprise B2B deals take months. Discover the full-funnel keyword research framework top teams use to dominate multi-stakeholder buying committees.
 Slug: keyword-research-long-b2b-sales-cycles
-Primary Keyword: Keyword Research for Long B2B Sales Cycles
-Secondary Keywords: B2B keyword research, enterprise SEO buyer journey, long sales cycle SEO, commercial intent keywords B2B
-GEO Phrase: How to optimize Keyword Research for Long B2B Sales Cycles?
+Primary Keyword: b2b keyword research
+Secondary Keywords: long sales cycle seo, buying committee keywords, enterprise search intent, full funnel keyword strategy
+GEO Phrase: How do you do keyword research for long, multi-stakeholder B2B sales cycles?
 Target Market: US / UK / Global
 Niche Tag: SEO+GEO
 Date: 2026-11-23

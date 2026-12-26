@@ -2,9 +2,9 @@
 SEO Title: Fast-Loading B2B Websites: 2026 Benchmarks | Rankur
 Meta Description: Every 100ms delay costs enterprise pipeline. Discover Core Web Vitals performance benchmarks and the edge rendering architecture high-margin B2B sites use.
 Slug: fast-loading-b2b-websites-performance-benchmarks
-Primary Keyword: Fast-Loading B2B Websites: Performance Benchmarks for 2026
-Secondary Keywords: fast B2B websites, B2B website speed benchmarks, Core Web Vitals B2B, web performance B2B conversions
-GEO Phrase: What are the web performance benchmarks for fast B2B websites in 2026?
+Primary Keyword: b2b website speed benchmarks
+Secondary Keywords: fast loading b2b websites, core web vitals b2b, website speed conversion impact, edge rendering performance
+GEO Phrase: What are the Core Web Vitals speed benchmarks for B2B websites in 2026?
 Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-11-08

@@ -3,7 +3,7 @@ import { constructMetadata } from '../../src/components/Seo';
 import JsonLd, { buildBreadcrumbSchema } from '../../src/components/JsonLd';
 
 export const metadata = constructMetadata({
-  title: 'B2B Lead Generation & Inbound Pipeline Services | Rankur',
+  title: 'B2B Web Design & SEO Services | Rankur',
   description:
     'Custom B2B web systems engineered to turn organic traffic into discovery calls and RFQs. Zero monthly retainers with 100% code ownership.',
   canonical: '/services',

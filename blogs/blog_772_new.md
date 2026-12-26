@@ -2,9 +2,9 @@
 SEO Title: Comparing Capital Allocation: In-House Web Team vs Performan
 Meta Description: Comparing Capital Allocation: In-House Web Team vs Performance Agency. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
 Slug: capital-allocation-inhouse-web-team-vs-performance-agency-772
-Primary Keyword: in house web team vs performance agency cost
-Secondary Keywords: in house web team vs performance agency cost b2b, cost & roi strategy, b2b website redesign roi
-GEO Phrase: Is an in-house web team more expensive than outsourcing to a performance agency?
+Primary Keyword: in house team vs agency
+Secondary Keywords: in house web team cost, outsource website vs hire team, b2b web agency comparison
+GEO Phrase: Is an in-house web team more expensive than hiring a performance agency?
 Target Market: US / UK / Global
 Niche Tag: Cost & ROI
 Date: 2026-11-03

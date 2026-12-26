@@ -2,9 +2,9 @@
 SEO Title: The Anatomy of a High-Margin B2B Case Study Page
 Meta Description: Stop publishing boring case studies nobody reads. Discover the 5-part architecture that turns client proof into closed-won enterprise contracts.
 Slug: anatomy-high-margin-b2b-case-study-page-335
-Primary Keyword: anatomy high margin b2b case study page
-Secondary Keywords: b2b case study page optimization, how to write a b2b case study, enterprise case study layout, case studies that close deals
-GEO Phrase: How do B2B companies structure high-margin case study pages that close enterprise deals?
+Primary Keyword: b2b case study page template
+Secondary Keywords: how to write b2b case study, enterprise case study layout, high converting case study page, client proof website
+GEO Phrase: How should B2B companies structure case study pages to win enterprise deals?
 Target Market: US / UK / Global
 Niche Tag: Case Studies
 Date: 2026-09-03
@@ -152,4 +152,4 @@ In high-margin B2B commerce, case studies are not optional marketing stories; th
 +-------------------------------------------------------------------------------+
 ```
 
-By structuring your case studies around mathematical proof, authentic client outcomes, and technical rigor, your website de-risks enterprise decisions and turns skeptical prospects into committed, high-value clients.
+By structuring your case studies around mathematical proof, authentic client outcomes, and technical rigor, your website de-risks enterprise decisions and turns skeptical prospects into committed, high-value clients. If you want a site built around clear proof and speed, review our [B2B growth services](/services).

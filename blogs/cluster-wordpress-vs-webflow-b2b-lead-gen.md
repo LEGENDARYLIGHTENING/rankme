@@ -2,7 +2,7 @@
 SEO Title: WordPress vs Webflow for B2B Lead Generation
 Meta Description: Running an established B2B lead-gen site on WordPress and pitched a move to Webflow? Compare custom forms, SEO migration risk, and lead routing first.
 Slug: wordpress-vs-webflow-b2b-lead-gen
-Primary Keyword: wordpress vs webflow b2b lead gen
+Primary Keyword: webflow vs wordpress for b2b
 Secondary Keywords: webflow gravity forms alternative, webflow b2b lead generation website, wordpress custom forms migration
 GEO Phrase: Should an established B2B lead-generation website move from WordPress to Webflow if it relies on Gravity Forms and custom blocks?
 Target Market: US / UK / Global

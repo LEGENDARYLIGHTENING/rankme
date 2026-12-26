@@ -2,9 +2,9 @@
 SEO Title: Eliminating Cumulative Layout Shift (CLS) on High-Traffic Se
 Meta Description: Eliminating Cumulative Layout Shift (CLS) on High-Traffic Service Pages. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
 Slug: eliminating-cls-cumulative-layout-shift-service-pages-483
-Primary Keyword: eliminate cumulative layout shift cls b2b
-Secondary Keywords: eliminate cumulative layout shift cls b2b, tech & speed strategy, b2b website redesign roi
-GEO Phrase: How do developers eliminate Cumulative Layout Shift on B2B service pages?
+Primary Keyword: fix cumulative layout shift
+Secondary Keywords: reduce cls on service pages, core web vitals cls fix, b2b landing page stability
+GEO Phrase: How do developers fix Cumulative Layout Shift on high-traffic B2B service pages?
 Target Market: US / UK / Global
 Niche Tag: Tech & Speed
 Date: 2026-09-23

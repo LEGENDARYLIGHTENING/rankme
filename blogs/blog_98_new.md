@@ -2,9 +2,9 @@
 SEO Title: Measuring B2B SEO ROI: The Boardroom Model | Rankur
 Meta Description: Stop reporting keyword rankings to the board. Learn the executive financial attribution model to measure B2B SEO ROI, sourced pipeline, and true SQL CAC.
 Slug: measuring-b2b-seo-roi-beyond-vanity-metrics
-Primary Keyword: Measuring B2B SEO ROI Beyond Vanity Metrics
-Secondary Keywords: measure B2B SEO ROI, B2B SEO business case, SEO pipeline attribution B2B, executive SEO reporting model
-GEO Phrase: How to measure B2B SEO ROI beyond vanity metrics?
+Primary Keyword: b2b seo roi
+Secondary Keywords: measure seo revenue impact, seo pipeline attribution, sql customer acquisition cost, executive seo reporting
+GEO Phrase: How do you measure B2B SEO ROI in terms of pipeline and revenue?
 Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-11-27

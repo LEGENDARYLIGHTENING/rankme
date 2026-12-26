@@ -45,13 +45,13 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({
         success: true,
         action: 'exchange_code',
+        connected: Boolean(tokens.access_token),
         tokens: {
           access_token: tokens.access_token ? '[PRESENT]' : null,
           refresh_token: tokens.refresh_token ? '[PRESENT]' : null,
           expiry_date: tokens.expiry_date,
           scope: tokens.scope,
         },
-        rawTokens: tokens,
       });
     }
 
@@ -109,6 +109,6 @@ export async function POST(request: NextRequest) {
 
     return NextResponse.json({ error: `Invalid action: ${action}` }, { status: 400 });
   } catch (err: any) {
-    return NextResponse.json({ success: false, error: err.message, stack: err.stack }, { status: 500 });
+    return NextResponse.json({ success: false, error: err?.message || 'Internal server error' }, { status: 500 });
   }
 }

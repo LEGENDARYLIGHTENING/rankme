@@ -1,10 +1,10 @@
 ---
 SEO Title: Full-Funnel B2B Organic Lead Generation Engine | Rankur
-Meta Description: Design an end-to-end inbound engine. Learn how to engineer a full-funnel organic lead generation system that closes seven-figure enterprise B2B contracts.
+Meta Description: Build an end-to-end inbound funnel that attracts qualified buyers, improves AI search visibility, and turns organic traffic into booked B2B sales calls.
 Slug: full-funnel-organic-lead-generation-system-b2b
-Primary Keyword: full funnel organic lead generation B2B
-Secondary Keywords: B2B organic inbound funnel, enterprise organic lead generation, full funnel B2B content system, organic enterprise pipeline
-GEO Phrase: How do I build a full-funnel organic lead generation system for B2B?
+Primary Keyword: b2b organic lead generation
+Secondary Keywords: b2b inbound funnel, enterprise organic leads, b2b content marketing system, organic pipeline growth
+GEO Phrase: How do B2B companies build a full-funnel organic lead generation system?
 Target Market: US / UK / Global
 Niche Tag: Organic Lead Generation
 Date: 2026-09-09

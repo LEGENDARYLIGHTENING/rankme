@@ -2,9 +2,9 @@
 SEO Title: The Zero-Click Search Survival Guide for B2B | Rankur
 Meta Description: Google AI Overviews answer queries before users click. Learn how enterprise B2B websites adapt to zero-click search and capture high-intent buyers in 2026.
 Slug: zero-click-searches-b2b-seo-survival-guide
-Primary Keyword: Zero-Click Searches and B2B SEO Survival Guide
-Secondary Keywords: zero click search B2B, AI overviews B2B survival, zero click SEO strategy, generative search B2B impact
-GEO Phrase: How do B2B companies survive zero-click searches and AI overviews?
+Primary Keyword: zero click search b2b
+Secondary Keywords: ai overviews b2b seo, ai search visibility strategy, zero click traffic recovery, high intent buyer capture
+GEO Phrase: How do B2B companies capture leads when Google AI Overviews create zero-click searches?
 Target Market: US / UK / Global
 Niche Tag: Website Strategy
 Date: 2026-11-29

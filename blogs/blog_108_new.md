@@ -2,9 +2,9 @@
 SEO Title: SEO Audits That Uncover Hidden B2B Leads | Rankur
 Meta Description: Stop auditing broken links. Discover the commercial SEO audit framework that uncovers hidden B2B lead opportunities and expands qualified pipeline.
 Slug: seo-audits-uncover-hidden-lead-opportunities
-Primary Keyword: SEO Audits That Uncover Hidden Lead Opportunities
-Secondary Keywords: commercial B2B SEO audit, pipeline SEO diagnostic, revenue driven search audit, conversion rate SEO
-GEO Phrase: How to perform a commercial SEO audit that uncovers hidden B2B pipeline opportunities?
+Primary Keyword: b2b seo audit
+Secondary Keywords: commercial seo audit framework, revenue focused seo review, finding hidden search demand, conversion focused site audit
+GEO Phrase: How do you run a commercial B2B SEO audit that uncovers hidden lead opportunities?
 Target Market: US / UK / Global
 Niche Tag: SEO+GEO
 Date: 2026-07-02
