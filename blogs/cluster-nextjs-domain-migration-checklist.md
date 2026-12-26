@@ -24,7 +24,7 @@ This **Next.js domain migration checklist** covers the exact items I verify befo
 
 ## Our new Next.js website is ready, but I'm scared to point our existing domain to it. What should we verify before switching?
 
-Trying to migrate WordPress to Next.js without losing rankings, or fixing a drop after launch? Check 301s, CSR shells, canonicals, and noindex flags. In practice, teams addressing **migrate wordpress to nextjs without losing rankings** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Trying to migrate WordPress to Next.js without losing rankings, or fixing a drop after launch? Check 301s, CSR shells, canonicals, and noindex flags.
 
 ## Why DNS Cutover Feels Risky (And Where Launches Actually Break)
 

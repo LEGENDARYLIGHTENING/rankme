@@ -34,7 +34,7 @@ This guide analyzes the commercial psychology behind the "Contact Sales" frictio
 
 ## Why does hiding pricing behind Contact Sales hurt B2B SaaS conversions?
 
-Gating pricing behind 'Contact Sales' kills pipeline velocity. Discover why 65% of mid-market buyers bounce and the transparent pricing framework that wins. In practice, teams addressing **transparent b2b saas pricing** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Gating pricing behind 'Contact Sales' kills pipeline velocity. Discover why 65% of mid-market buyers bounce and the transparent pricing framework that wins.
 
 ## 1. The Psychology of Modern B2B Procurement: Why Buyers Hate "Contact Sales"
 

@@ -24,7 +24,7 @@ However, when executed with surgical precision, a migration is an opportunity to
 
 ## How to optimize Website Migration Guide for Growing B2B Companies?
 
-Will migrating hurt SEO? If you just shipped a move and Search Console is slipping, see what breaks in a move, what is normal, and what to fix. In practice, teams addressing **will migrating hurt seo** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Will migrating hurt SEO? If you just shipped a move and Search Console is slipping, see what breaks in a move, what is normal, and what to fix.
 
 ## Phase 1: Pre-Migration Auditing and Mapping
 

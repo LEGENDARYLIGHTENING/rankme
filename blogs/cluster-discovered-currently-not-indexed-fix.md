@@ -24,7 +24,7 @@ Finding the right **discovered currently not indexed fix** keeps Googlebot spend
 
 ## Why does Google keep thousands of URLs in Discovered - currently not indexed on a website with a valid sitemap?
 
-Hundreds or thousands of URLs stuck in Discovered - currently not indexed in GSC? Diagnose sitemap bloat, server speed, internal links, and crawl prioritization. In practice, teams addressing **discovered currently not indexed fix** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Hundreds or thousands of URLs stuck in Discovered - currently not indexed in GSC? Diagnose sitemap bloat, server speed, internal links, and crawl prioritization.
 
 ## Discovered vs Crawled (Do Not Mix Them Up)
 

@@ -24,7 +24,7 @@ Choosing **Next.js vs Astro for a corporate website** comes down to how much cli
 
 ## Should our content-heavy corporate website use Next.js or Astro if we care about performance and long-term maintenance?
 
-Choosing between Next.js and Astro for a content-heavy corporate site? Compare JavaScript payload, CMS workflows, maintenance overhead, and SEO control. In practice, teams addressing **next.js vs astro corporate website** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Choosing between Next.js and Astro for a content-heavy corporate site? Compare JavaScript payload, CMS workflows, maintenance overhead, and SEO control.
 
 ## Practical Trade-Offs Side by Side
 

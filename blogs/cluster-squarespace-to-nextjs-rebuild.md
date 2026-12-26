@@ -24,7 +24,7 @@ Deciding on a **Squarespace to Next.js rebuild** should come down to whether you
 
 ## Our established Squarespace website converts decently, but its structure is getting messy as we add pages. When is a Next.js rebuild justified?
 
-Established service business outgrowing Squarespace as page counts climb? Weigh staying vs rebuilding in custom Next.js while protecting existing URLs. In practice, teams addressing **squarespace to next.js rebuild** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Established service business outgrowing Squarespace as page counts climb? Weigh staying vs rebuilding in custom Next.js while protecting existing URLs.
 
 ## Stay on Squarespace vs Rebuild on Next.js
 

@@ -24,7 +24,7 @@ Smart **WebGL mobile LCP optimization** keeps the headline and CTA instant while
 
 ## Our site uses WebGL, Three.js, or GSAP in the hero section. How do we prevent it from ruining mobile LCP and Core Web Vitals?
 
-Flashy 3D globes, shaders, GSAP scroll rigs, and hero videos tank mobile LCP and TBT. Keep desktop polish without choking mid-range phones. In practice, teams addressing **webgl mobile lcp optimization** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Flashy 3D globes, shaders, GSAP scroll rigs, and hero videos tank mobile LCP and TBT. Keep desktop polish without choking mid-range phones.
 
 ## Why Heavy Visuals Crush Mobile Core Web Vitals
 

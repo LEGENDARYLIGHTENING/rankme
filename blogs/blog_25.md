@@ -28,7 +28,7 @@ To protect enterprise valuation and capture qualified demand, organizations must
 
 ## How do I monitor my B2B brand in AI search engines?
 
-How is your brand represented in ChatGPT, Perplexity, and Claude? Learn how enterprise B2B teams monitor AI citations, hallucinations, and sentiment. In practice, teams addressing **monitor AI search mentions** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+How is your brand represented in ChatGPT, Perplexity, and Claude? Learn how enterprise B2B teams monitor AI citations, hallucinations, and sentiment.
 
 ## 1. The Generative Reputation Risk: Why AI Mentions Require Dedicated Governance
 

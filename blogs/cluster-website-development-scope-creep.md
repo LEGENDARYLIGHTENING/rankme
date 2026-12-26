@@ -24,7 +24,7 @@ Stopping **website development scope creep** takes a short, specific Statement o
 
 ## Our website redesign keeps getting new requests and surprise extra charges. What should our statement of work specify?
 
-Tired of small website requests turning into surprise invoices and months of delay? Structure clear page counts, revisions, and change orders up front. In practice, teams addressing **website development scope creep** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Tired of small website requests turning into surprise invoices and months of delay? Structure clear page counts, revisions, and change orders up front.
 
 ## 5 Things Every Web SOW Must Specify
 

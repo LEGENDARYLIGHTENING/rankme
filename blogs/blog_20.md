@@ -28,7 +28,7 @@ To dominate generative search and capture high-margin enterprise demand, leaders
 
 ## What are the technical requirements for B2B GEO?
 
-GEO is an engineering discipline. Discover the 5 technical infrastructure requirements B2B websites need to win citations in Perplexity and ChatGPT. In practice, teams addressing **technical GEO requirements** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+GEO is an engineering discipline. Discover the 5 technical infrastructure requirements B2B websites need to win citations in Perplexity and ChatGPT.
 
 ## 1. The Core Infrastructure Problem: How AI Crawlers Ingest the Web
 

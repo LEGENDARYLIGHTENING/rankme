@@ -28,7 +28,7 @@ To secure dominant citation share, organizations must execute a deliberate **Lin
 
 ## How do I optimize my B2B LinkedIn profile for AI search?
 
-How do Perplexity and ChatGPT evaluate executive LinkedIn footprints? Learn how B2B founders engineer LinkedIn authority to win high-value AI citations. In practice, teams addressing **LinkedIn content AI citation** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+How do Perplexity and ChatGPT evaluate executive LinkedIn footprints? Learn how B2B founders engineer LinkedIn authority to win high-value AI citations.
 
 ## 1. The Machine Perspective: How AI Engines Scrape and Verify LinkedIn
 

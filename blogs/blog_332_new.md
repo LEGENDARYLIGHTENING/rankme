@@ -30,7 +30,7 @@ This guide breaks down the psychological root causes behind B2B pricing page bou
 
 ## Why do high-intent B2B buyers leave SaaS pricing pages without reaching out?
 
-High-intent buyers land on your pricing page and vanish. Discover the 4 psychological friction traps and how to engineer a high-converting pricing page. In practice, teams addressing **b2b pricing page optimization** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+High-intent buyers land on your pricing page and vanish. Discover the 4 psychological friction traps and how to engineer a high-converting pricing page.
 
 ## 1. The Four Fatal Friction Traps of B2B Pricing Pages
 

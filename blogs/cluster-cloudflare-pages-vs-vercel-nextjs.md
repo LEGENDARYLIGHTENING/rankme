@@ -24,7 +24,7 @@ Comparing **Cloudflare vs Vercel for Next.js** comes down to whether your priori
 
 ## Should a B2B company host its Next.js marketing site on Vercel or Cloudflare? Compare cost, DX, and SEO performance?
 
-Weighing Vercel vs Cloudflare Workers/Pages for hosting a production B2B Next.js site? Compare pricing predictability, DX, middleware, and edge performance. In practice, teams addressing **cloudflare vs vercel next.js** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Weighing Vercel vs Cloudflare Workers/Pages for hosting a production B2B Next.js site? Compare pricing predictability, DX, middleware, and edge performance.
 
 ## Side-by-Side Comparison
 

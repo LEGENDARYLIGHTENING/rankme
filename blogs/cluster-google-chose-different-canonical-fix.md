@@ -24,7 +24,7 @@ Resolving a **Google chose different canonical fix** means aligning *every* cano
 
 ## Why does Google Search Console choose a different canonical when my declared canonical and redirects appear correct?
 
-Search Console shows "Duplicate, Google chose different canonical than user" or a blank canonical? Check host redirects, internal links, and near-duplicate copy. In practice, teams addressing **google chose different canonical fix** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Search Console shows "Duplicate, Google chose different canonical than user" or a blank canonical? Check host redirects, internal links, and near-duplicate copy.
 
 ## Every Signal Google Weighs (Not Just the HTML Tag)
 

@@ -24,7 +24,7 @@ Understanding **ChatGPT and Perplexity visibility differences** keeps you from a
 
 ## Why does my SaaS appear in ChatGPT but not Perplexity, and should I optimize for each engine separately?
 
-Showing up in ChatGPT but invisible in Perplexity or Gemini? Understand why each AI engine retrieves different sources and how to cover all three cleanly. In practice, teams addressing **chatgpt perplexity visibility differences** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Showing up in ChatGPT but invisible in Perplexity or Gemini? Understand why each AI engine retrieves different sources and how to cover all three cleanly.
 
 ## Why Different AI Engines Disagree on the Same Query
 

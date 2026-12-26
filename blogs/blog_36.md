@@ -30,7 +30,7 @@ To build an organic acquisition engine that generates seven-figure revenue, orga
 
 ## How do I target high-intent keywords for B2B organic leads?
 
-Stop chasing vanity search volume. Learn how to target high-intent, bottom-of-funnel commercial keywords that drive qualified enterprise sales opportunities. In practice, teams addressing **high intent B2B keywords** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Stop chasing vanity search volume. Learn how to target high-intent, bottom-of-funnel commercial keywords that drive qualified enterprise sales opportunities.
 
 ## 1. The Four Tiers of B2B Search Intent: The Commercial Hierarchy
 

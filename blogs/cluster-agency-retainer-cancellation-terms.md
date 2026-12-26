@@ -24,7 +24,7 @@ Checking **agency retainer cancellation terms** before signing keeps incentives 
 
 ## Our SEO agency requires a 60-day cancellation notice even though promised work isn't shipping. Which clauses should we review before signing?
 
-Stuck in a 60-day SEO retainer notice period while nothing ships? Review termination rights, deliverable accountability, and exit terms before signing. In practice, teams addressing **agency retainer cancellation terms** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Stuck in a 60-day SEO retainer notice period while nothing ships? Review termination rights, deliverable accountability, and exit terms before signing.
 
 ## 5 Contract Terms to Read Carefully Before Signing
 

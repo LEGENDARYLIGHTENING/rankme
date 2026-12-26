@@ -24,7 +24,7 @@ Moving **Create React App to Next.js** turns a client-only bundle into server-re
 
 ## Our production site was built with Create React App and React Helmet previews fail. How should we migrate safely to Next.js?
 
-Running a mature Create React App (CRA) site and struggling with broken social previews, routing debt, or weak SEO? Migrate cleanly to Next.js App Router. In practice, teams addressing **create react app to next.js** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Running a mature Create React App (CRA) site and struggling with broken social previews, routing debt, or weak SEO? Migrate cleanly to Next.js App Router.
 
 ## Why CRA Breaks Social Previews & AI Search
 

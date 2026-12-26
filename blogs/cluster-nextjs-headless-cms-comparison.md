@@ -24,7 +24,7 @@ This **Next.js headless CMS comparison** keeps the focus on real B2B operating t
 
 ## We are choosing between Contentful, Sanity, and Payload CMS for a Next.js marketing site. Which fits a B2B team best?
 
-Picking a headless CMS for a growing Next.js B2B website? Compare Contentful, Sanity, and Payload on editor workflow, cost, hosting control, and lock-in. In practice, teams addressing **next.js headless cms comparison** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Picking a headless CMS for a growing Next.js B2B website? Compare Contentful, Sanity, and Payload on editor workflow, cost, hosting control, and lock-in.
 
 ## Practical Side-by-Side Comparison
 

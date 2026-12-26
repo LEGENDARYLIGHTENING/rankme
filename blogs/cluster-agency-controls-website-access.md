@@ -24,7 +24,7 @@ When an **agency controls website access**, follow a calm recovery order so you 
 
 ## Our previous agency controls our domain, hosting, and CMS and won't give us admin access. What should we secure first?
 
-Previous web or SEO agency controls your domain, hosting, or CMS and refuses to hand over access? Secure your critical accounts in the right order. In practice, teams addressing **agency controls website access** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Previous web or SEO agency controls your domain, hosting, or CMS and refuses to hand over access? Secure your critical accounts in the right order.
 
 ## Priority Recovery Order (Most Critical First)
 

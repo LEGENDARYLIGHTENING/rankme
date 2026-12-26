@@ -24,7 +24,7 @@ Fixing **Next.js sitemap stale cache** problems comes down to generating sitemap
 
 ## We published new pages on Next.js, but sitemap.xml still lists old URLs on production. How do we make it stay fresh automatically?
 
-Published new blog posts or service pages on Next.js yet sitemap.xml still shows old URLs? Fix static generation, build scripts, and CDN caching cleanly. In practice, teams addressing **next.js sitemap stale cache** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Published new blog posts or service pages on Next.js yet sitemap.xml still shows old URLs? Fix static generation, build scripts, and CDN caching cleanly.
 
 ## 3 Reasons `sitemap.xml` Goes Stale
 

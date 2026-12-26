@@ -24,7 +24,7 @@ Check these four layers in order instead of guessing blindly.
 
 ## Our Next.js SSR pages show intermittent multi-second TTFB even though application code is fast. How do we isolate the bottleneck?
 
-Seeing random 3 to 7 second TTFB spikes on SSR pages even though app code runs in 200ms? Isolate cold starts, region hops, and upstream API latency. In practice, teams addressing **next.js ssr ttfb spikes** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Seeing random 3 to 7 second TTFB spikes on SSR pages even though app code runs in 200ms? Isolate cold starts, region hops, and upstream API latency.
 
 ## Why Fast Code Still Shows Slow TTFB
 

@@ -30,7 +30,7 @@ To win in the generative era, organizations must master a deliberate **B2B gener
 
 ## How do I improve my CTR from Google AI Overviews?
 
-Are AI Overviews eroding your website clicks? Learn the proven B2B CTR strategies required to force high-value buyers to click your citation links in 2026. In practice, teams addressing **B2B AI overviews CTR** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Are AI Overviews eroding your website clicks? Learn the proven B2B CTR strategies required to force high-value buyers to click your citation links in 2026.
 
 ## 1. The Information Gap Architecture: The Mechanics of Compelling a Click
 

@@ -24,7 +24,7 @@ Checking **website source code ownership rights** *before* signing prevents expe
 
 ## If we paid an agency to build our business website, should we own the full source code and GitHub repository after final payment?
 
-Paid an agency to build your business website? Verify who legally owns the source code, GitHub repository, custom assets, and hosting rights after final payment. In practice, teams addressing **website source code ownership rights** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Paid an agency to build your business website? Verify who legally owns the source code, GitHub repository, custom assets, and hosting rights after final payment.
 
 ## What You Should Own 100% Upon Final Payment
 

@@ -24,7 +24,7 @@ One of the sneakiest **sitemap success pages not indexed** bugs happens when a g
 
 ## Why does Google Search Console show sitemap status Success while my pages stay stuck in Discovered - currently not indexed?
 
-Trusting GSC's green "Success" sitemap status? A www vs non-www or trailing-slash mismatch inside sitemap.xml can stall indexing with zero errors reported. In practice, teams addressing **sitemap success pages not indexed** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Trusting GSC's green "Success" sitemap status? A www vs non-www or trailing-slash mismatch inside sitemap.xml can stall indexing with zero errors reported.
 
 ## 4 Sitemap Mismatches GSC Marks as "Success"
 

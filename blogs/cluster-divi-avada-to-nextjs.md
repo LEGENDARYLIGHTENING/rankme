@@ -24,7 +24,7 @@ Planning a clean **Divi or Avada to Next.js** exit lets you strip out builder bl
 
 ## Our company WordPress site runs on Divi or Avada and feels slow and locked in. How do we extract content cleanly and move to Next.js?
 
-Stuck with slow Divi shortcodes or Avada Fusion Builder bloat on WordPress? Extract clean content safely and rebuild on fast, maintainable Next.js. In practice, teams addressing **divi avada to next.js** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Stuck with slow Divi shortcodes or Avada Fusion Builder bloat on WordPress? Extract clean content safely and rebuild on fast, maintainable Next.js.
 
 ## Why Exiting Divi / Avada Needs a Content Cleanup Pass
 

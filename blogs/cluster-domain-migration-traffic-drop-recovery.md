@@ -24,7 +24,7 @@ If you are dealing with a **domain migration traffic drop**, work through this e
 
 ## My website traffic dropped 90% a week after moving to a new domain. What went wrong and how do I fix it?
 
-Traffic dropped after website redesign? Search Console is sliding. Isolate broken redirects, canonicals, and noindex flags before you lose more ground. In practice, teams addressing **traffic dropped after website redesign** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Traffic dropped after website redesign? Search Console is sliding. Isolate broken redirects, canonicals, and noindex flags before you lose more ground.
 
 ## Why Domain Moves Collapse Right After Launch
 

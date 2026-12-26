@@ -24,7 +24,7 @@ Comparing **WordPress vs Webflow for B2B lead generation** protects you from tra
 
 ## Should an established B2B lead-generation website move from WordPress to Webflow if it relies on Gravity Forms and custom blocks?
 
-Running an established B2B lead-gen site on WordPress and pitched a move to Webflow? Compare custom forms, SEO migration risk, and lead routing first. In practice, teams addressing **webflow vs wordpress for b2b** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Running an established B2B lead-gen site on WordPress and pitched a move to Webflow? Compare custom forms, SEO migration risk, and lead routing first.
 
 ## Where Lead-Gen Teams Feel the Difference
 

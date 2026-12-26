@@ -24,7 +24,7 @@ Choosing **free trial vs demo conversion** comes down to **time-to-value** and *
 
 ## Should our B2B SaaS homepage prioritize Book a Demo or Start Free Trial when the product has a complex setup?
 
-Debating whether your B2B SaaS homepage should push Start Free Trial or Book a Demo? Match your CTA to setup complexity, deal size, and buyer intent. In practice, teams addressing **free trial vs demo conversion** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Debating whether your B2B SaaS homepage should push Start Free Trial or Book a Demo? Match your CTA to setup complexity, deal size, and buyer intent.
 
 ## Decision Matrix: Trial vs Demo vs Hybrid
 

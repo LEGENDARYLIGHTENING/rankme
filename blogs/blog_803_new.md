@@ -21,7 +21,7 @@ This in-depth guide examines **nextjs app router vs webflow enterprise scale** f
 
 ## When should a growing B2B company migrate from Webflow to Next.js?
 
-Why Next.js App Router Outperforms Monolithic Webflow for Scale. Learn how B2B founders optimize website pipeline, page speed, and conversion friction. In practice, teams addressing **migrating from webflow to nextjs** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+Why Next.js App Router Outperforms Monolithic Webflow for Scale. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
 
 ## 1. Core Web Vitals: The Metric That Drives Conversions
 
