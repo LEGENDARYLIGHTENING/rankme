@@ -21,6 +21,11 @@ Here is the exact phased approach I use to keep a **large website SEO migration*
 
 ---
 
+
+## We have 1,000 website URLs and four weeks to complete a rebrand and migration. How should we prioritize URL mapping, redirects and SEO validation?
+
+Lost rankings after redesign across hundreds of URLs and Search Console errors are piling up. Triage redirect maps, orphans, and unmapped slugs first. In practice, teams addressing **lost rankings after redesign** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+
 ## Why Big Migrations Break Under Tight Deadlines
 
 When a site only has 20 pages, you can check every URL in a browser. At 1,000 URLs, manual spot-checking misses the failures that actually cost revenue:

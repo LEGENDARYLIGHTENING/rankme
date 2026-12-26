@@ -21,6 +21,11 @@ When an **agency controls website access**, follow a calm recovery order so you 
 
 ---
 
+
+## Our previous agency controls our domain, hosting, and CMS and won't give us admin access. What should we secure first?
+
+Previous web or SEO agency controls your domain, hosting, or CMS and refuses to hand over access? Secure your critical accounts in the right order. In practice, teams addressing **agency controls website access** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+
 ## Priority Recovery Order (Most Critical First)
 
 1. **Domain registrar & DNS (highest priority):** Whoever controls the domain registrar controls everything—website routing and company email (`MX` records). Gather invoices, trademark/business registration proof, and payment receipts before contacting the registrar's ownership-dispute team if the agency refuses to transfer.

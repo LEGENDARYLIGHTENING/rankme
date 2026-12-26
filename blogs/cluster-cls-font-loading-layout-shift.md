@@ -21,6 +21,11 @@ Here is how to eliminate **CLS font loading layout shift** permanently without d
 
 ---
 
+
+## Our mobile pages shift right after custom fonts load. How do I fix CLS from font swaps, hero images, and late banners?
+
+Pages jumping on mobile right after custom fonts or hero banners load? Fix cumulative layout shift with metric-matched fonts and explicit image dimensions. In practice, teams addressing **cls font loading layout shift** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+
 ## The 3 Biggest CLS Triggers on B2B Sites
 
 | Trigger | Why the Page Jumps | Clean Fix |

@@ -21,6 +21,11 @@ Real **SaaS website trust signals** come from transparency and inspectable evide
 
 ---
 
+
+## We are an early-stage B2B SaaS with few customers and no recognizable logos. What trust signals should our website show?
+
+Launching a B2B SaaS without Fortune 500 logos or dozens of reviews yet? Use inspectable proof, clear ownership, and real technical signals to earn trust. In practice, teams addressing **saas website trust signals** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+
 ## 5 Credible Trust Signals You Can Ship Today
 
 | Proof Type | Why Buyers Trust It | How to Display It Cleanly |

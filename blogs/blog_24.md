@@ -29,6 +29,11 @@ Here is an executive analysis of how **buyers use AI search B2B** to evaluate so
 
 ---
 
+
+## How do B2B buyers use AI search to evaluate vendors?
+
+Discover how enterprise buying committees use Perplexity and ChatGPT to audit vendors, compare pricing, and filter shortlists before sales calls. In practice, teams addressing **buyers use AI search B2B** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+
 ## 1. The Anatomy of the Invisible Buying Committee
 
 To understand how modern procurement operates, leadership must recognize the multi-stakeholder dynamic of enterprise deals:

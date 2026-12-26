@@ -21,6 +21,11 @@ That is one of the most expensive **Next.js CSR SEO problems** in B2B migrations
 
 ---
 
+
+## We migrated our B2B website to Next.js and lost most of our organic traffic. How can I check whether Googlebot is seeing the actual page content?
+
+Moved to Next.js and watched Google traffic crash? Check whether client-side rendering is hiding your pages from Googlebot and fix it cleanly. In practice, teams addressing **next.js csr seo problems** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+
 ## Why This Happens Even on a "Clean" Next.js Build
 
 In the browser, your laptop downloads JavaScript, runs React, fetches copy, and paints the page in a fraction of a second. It looks complete to founders and stakeholders reviewing staging links.

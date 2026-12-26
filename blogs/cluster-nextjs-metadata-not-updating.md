@@ -21,6 +21,11 @@ Here is the fast checklist to fix **Next.js metadata not updating** in five minu
 
 ---
 
+
+## I updated my Next.js metadata and OG image, but LinkedIn, X, and Google still show old previews. How do I debug and fix it?
+
+Updated titles, meta descriptions, or og:image in Next.js yet LinkedIn, X, or Google still show the old preview? Fix caching, file paths, and head tags cleanly. In practice, teams addressing **next.js metadata not updating** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+
 ## Check Raw HTML First (Before Blaming LinkedIn)
 
 Run `curl -s https://yourdomain.com/your-page | grep -iE "<title>|og:title|og:image|canonical"`.

@@ -25,6 +25,11 @@ To evaluate digital capital allocation accurately, B2B executives must adopt a n
 
 ---
 
+
+## How do I measure GEO success for my B2B website?
+
+Discover the core B2B GEO metrics and KPIs required to track Generative Engine Optimization, measure AI citations, and prove ROI to executive leadership. In practice, teams addressing **measure GEO success** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+
 ## 1. The Executive Reporting Disconnect: Zero-Click Search vs Pipeline Velocity
 
 The fundamental reason traditional SEO metrics fail in generative search is the decoupling of information consumption from website traffic:

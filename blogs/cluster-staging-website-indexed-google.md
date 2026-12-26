@@ -21,6 +21,11 @@ Fixing a **staging website indexed by Google** takes two steps: **lock staging i
 
 ---
 
+
+## Our staging subdomain got indexed by Google and is competing with our production site. How do we clean it up safely?
+
+Found your staging subdomain indexed in Google or competing with production? Contain staging environments cleanly without hurting live SEO or backlinks. In practice, teams addressing **staging website indexed google** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+
 ## Why `robots.txt` Alone Fails on Staging
 
 Adding `Disallow: /` to `staging.yourdomain.com/robots.txt` stops Googlebot from *crawling* the page—it does **not** guarantee Google removes an already-indexed URL (especially if external links point to staging). Worse, Googlebot cannot even read a `<meta name="robots" content="noindex">` tag on a URL that `robots.txt` blocks from crawling.

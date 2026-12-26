@@ -21,6 +21,11 @@ The gap is rarely about "writing more blog posts." In practice, AI retrieval eng
 
 ---
 
+
+## How did a B2B brand optimize their website to dominate Perplexity and ChatGPT search results?
+
+Practical B2B GEO teardown: how Next.js SSR HTML, nested JSON-LD schema, AI crawler rules, and /llms.txt help Perplexity and ChatGPT cite your site accurately. In practice, teams addressing **B2B GEO case study** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+
 ## 1. Why AI Search Engines Skip Traditional B2B Sites
 
 When Perplexity (`PerplexityBot`) or OpenAI (`OAI-SearchBot`, `GPTBot`) fetches a page during answer synthesis, it operates under strict timeouts and prefers clean HTML over client-rendered JavaScript:

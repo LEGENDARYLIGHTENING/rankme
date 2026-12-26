@@ -21,6 +21,11 @@ A practical **Next.js INP performance fix** separates the three parts of every s
 
 ---
 
+
+## Our Next.js pages have poor INP over 200ms on mobile. How do I isolate hydration work, client bundles, and long main-thread tasks?
+
+Mobile INP stuck over 200ms on Next.js even after deferring scripts? Isolate oversized client bundles, hydration work, and re-rendering components cleanly. In practice, teams addressing **next.js inp performance fix** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+
 ## Where Slow Mobile INP Actually Hides
 
 | INP Phase | What Causes It on Next.js Sites | First Tool to Check |

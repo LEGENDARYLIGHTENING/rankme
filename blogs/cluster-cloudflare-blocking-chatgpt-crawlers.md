@@ -21,6 +21,11 @@ Your `robots.txt` can explicitly say `Allow: /` for `GPTBot`, `OAI-SearchBot`, a
 
 ---
 
+
+## Why is ChatGPT Search not citing our website even though robots.txt allows GPTBot, and could Cloudflare be blocking AI crawlers?
+
+Allowed GPTBot in robots.txt yet ChatGPT still never cites your site? Check whether Cloudflare rate limits or Bot Fight Mode are blocking AI crawlers. In practice, teams addressing **cloudflare blocking chatgpt crawlers** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+
 ## Why `robots.txt` Looks Clean While Crawlers Get Blocked
 
 Cloudflare sits in front of your origin server and intercepts requests **before** your application ever sees them. Three Cloudflare defaults regularly trip up AI retrieval bots and Bingbot (which powers a large slice of ChatGPT Search citations):

@@ -18,6 +18,11 @@ This in-depth guide examines **generalist web design agency fails lead generatio
 
 ---
 
+
+## Why do generalist design agencies build websites that fail to generate B2B leads?
+
+Why Generalist Design Agencies Build Pretty Sites That Fail to Sell. Learn how B2B founders optimize website pipeline, page speed, and conversion friction. In practice, teams addressing **b2b web design agency mistakes** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+
 ## 1. Avoiding the Web Agency Pitch Trap
 
 Founders often get sold by senior agency partners during sales pitches, only to have their project reassigned to junior staff once the contract is signed.

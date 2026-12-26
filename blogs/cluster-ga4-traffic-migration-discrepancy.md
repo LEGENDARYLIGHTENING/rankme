@@ -21,6 +21,11 @@ Separating a **GA4 traffic migration discrepancy** from a real SEO loss takes ab
 
 ---
 
+
+## We migrated from WordPress to Webflow and GA4 traffic dropped, but Search Console impressions look different. How do I establish whether we actually lost organic traffic?
+
+Think traffic dropped after Webflow migration? Before tearing up your new site, compare GA4 against Search Console to rule out a broken tag or CSP. In practice, teams addressing **traffic dropped after webflow migration** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+
 ## GA4 vs Search Console: Which One Tells the Truth?
 
 GA4 and Google Search Console measure completely different things. Mixing them up leads teams to rip apart working pages when only the tracking script is broken.

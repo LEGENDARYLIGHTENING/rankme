@@ -21,6 +21,11 @@ Checking for **`robots.txt` blocking Next.js static assets** takes ten seconds a
 
 ---
 
+
+## Google Search Console shows unstyled or broken layout screenshots on our Next.js site. Could robots.txt be blocking /_next/static/?
+
+Googlebot showing broken layout or unstyled mobile pages in Search Console? Verify your robots.txt never disallows /_next/static/, CSS, JS, or fonts. In practice, teams addressing **robots.txt blocking next.js static** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+
 ## Safe `robots.txt` Baseline for Next.js
 
 Always explicitly allow static frontend assets while blocking private app routes:

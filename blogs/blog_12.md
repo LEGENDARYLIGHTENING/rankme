@@ -29,6 +29,11 @@ This guide provides an executive testing framework to **audit your B2B GEO perfo
 
 ---
 
+
+## How do B2B founders test and audit their brand's presence in AI search engines?
+
+How does your brand appear in ChatGPT and Perplexity? Learn the 4 enterprise prompt archetypes and testing protocols to audit your B2B GEO presence. In practice, teams addressing **test B2B GEO performance** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+
 ## 1. The Four Enterprise Prompt Archetypes Used by Real B2B Buyers
 
 To audit your AI search presence effectively, you cannot test simple, generic queries like *"Tell me about [Your Company]."* 

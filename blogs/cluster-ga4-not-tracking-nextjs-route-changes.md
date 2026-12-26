@@ -21,6 +21,11 @@ Fixing **GA4 Next.js route changes** ensures funnel drop-offs and CTA clicks sho
 
 ---
 
+
+## GA4 only tracks the first page a visitor opens on our Next.js site. How do we track client-side route changes cleanly?
+
+GA4 only counting the landing page on Next.js client navigations? Track App Router soft transitions accurately without double-counting pageviews. In practice, teams addressing **ga4 next.js route changes** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+
 ## Check Enhanced Measurement First
 
 Before writing custom React listeners, open **GA4 Admin → Data Streams → Web Stream → Enhanced measurement → Page views → Advanced settings**:

@@ -21,6 +21,11 @@ Comparing **Clutch vs G2 vs Sortlist** helps a lean agency pick the right direct
 
 ---
 
+
+## Should a small B2B web or SEO agency focus on Clutch, G2, or Sortlist for reviews, backlinks, and AI recommendations?
+
+Deciding where to invest time collecting client reviews and building your agency profile? Compare Clutch, G2, and Sortlist on verification, SEO, and AI trust. In practice, teams addressing **clutch vs g2 vs sortlist** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+
 ## Practical Directory Comparison
 
 | Directory | Best Fit | Review Friction | SEO / AI Citation Value |

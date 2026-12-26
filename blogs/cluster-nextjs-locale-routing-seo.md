@@ -21,6 +21,11 @@ Solid **Next.js locale routing SEO** preserves every deep URL path and synchroni
 
 ---
 
+
+## Our Next.js language switcher works on the homepage but drops deep links and messes up canonicals. How do we fix it?
+
+Language switcher working on the homepage yet dumping users back to /fr or /de from deep pages? Keep route paths, canonicals, and lang attributes synced. In practice, teams addressing **next.js locale routing seo** get the strongest results by pairing clear buyer-focused positioning with fast, crawlable HTML pages, verifiable proof, and direct internal links to the relevant service or contact page.
+
 ## The 3 Locale Bugs That Hurt Both UX and Search
 
 | Bug | Impact | Clean Fix |
