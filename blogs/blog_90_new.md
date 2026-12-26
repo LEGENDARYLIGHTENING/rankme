@@ -15,7 +15,7 @@ DateModified: 2026-11-19
 
 When an enterprise B2B organization expands its commercial reach into international markets: targeting enterprise accounts across North America, the United Kingdom, continental Europe, and the Asia-Pacific region: digital infrastructure is put to the ultimate stress test.
 
-In domestic commerce, minor architectural inefficiencies can often hide behind custom Next.js local broadband connections. When your market becomes global, however, distance is an unforgiving adversary.
+In domestic commerce, minor architectural inefficiencies can often hide behind fast local broadband connections. When your market becomes global, however, distance is an unforgiving adversary.
 
 The most common engineering mistake growing B2B enterprises make is deploying a centralized monolithic web platform on a single origin server (for example, hosted in northern Virginia or Frankfurt) and assuming that a basic Content Delivery Network (CDN) plugin will resolve international latency.
 

@@ -55,7 +55,7 @@ To understand headless architecture, compare it to a high-end restaurant:
 | Frontend) are completely decoupled:                                           |
 | * The kitchen prepares the ingredients (text, images, case studies).          |
 | * A dedicated express conveyor system instantly delivers prepared meals to    |
-|   hundreds of clean, custom Next.js dining locations across the world.            |
+|   hundreds of clean, physical dining locations across the world.            |
 | * Result: Blistering speed, pristine presentation, and absolute safety.       |
 +-------------------------------------------------------------------------------+
 ```
@@ -64,7 +64,7 @@ In a traditional monolithic CMS (like standard WordPress or Drupal), the content
 
 In a **Headless CMS**, the "Head" (the public visual website that buyers see) is completely separated from the "Body" (the content database where marketing teams write and organize text). 
 
-They communicate smoothly via custom Next.js Application Programming Interfaces (APIs).
+They communicate smoothly via modern Application Programming Interfaces (APIs).
 
 ---
 

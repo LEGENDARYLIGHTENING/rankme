@@ -1,5 +1,5 @@
 ---
-SEO Title: Headless CMS Architecture: Eliminating Monolithic Technical 
+SEO Title: Headless CMS Architecture Without Tech Debt | Rankur
 Meta Description: Headless CMS Architecture: Eliminating Monolithic Technical Debt. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
 Slug: headless-cms-architecture-eliminating-technical-debt-707
 Primary Keyword: headless cms for b2b websites

@@ -24,7 +24,7 @@ Checking **website source code ownership rights** *before* signing prevents expe
 
 ## If we paid an agency to build our business website, should we own the full source code and GitHub repository after final payment?
 
-Paid an agency to build your business website? Verify who legally owns the source code, GitHub repository, custom assets, and hosting rights after final payment.
+Yes. Unless you signed a rental model, custom source code, designs, and content should transfer upon final payment. Keep the domain, DNS, GitHub org, hosting, GA4, and Search Console in your own accounts from day one. Verify handover by cloning the repo and running a clean build from committed config and .env.example.
 
 ## What You Should Own 100% Upon Final Payment
 

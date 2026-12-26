@@ -26,7 +26,7 @@ This guide provides a comprehensive, executive evaluation of **React vs WordPres
 
 ## Why are enterprise B2B companies migrating from WordPress to custom React Next.js?
 
-Slow WordPress sites cost enterprise pipeline. Discover the 3-year TCO, security vulnerabilities, and speed advantages of custom React Next.js systems.
+Enterprise B2B companies migrate from WordPress to custom React Next.js to cut mobile LCP from 3.8–6.5s down to under 1.2s, drop TTFB from 800–2,400ms to sub-50ms, and reduce the attack surface of plugins and public databases. Over three years, a $28,000 Next.js build totals roughly $31,400 versus $67,500 for WordPress with ongoing retainers and plugins.
 
 ## 1. Executive Comparison: Architecture, Speed, and Economics
 

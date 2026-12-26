@@ -1,5 +1,5 @@
 ---
-SEO Title: How to Structure Milestone Payments for Website Rebuild Proj
+SEO Title: B2B Website Speed & Performance Optimization | Rankur
 Meta Description: How to Structure Milestone Payments for Website Rebuild Projects. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
 Slug: structure-milestone-payments-website-rebuild-projects-510
 Primary Keyword: website project payment milestone structure

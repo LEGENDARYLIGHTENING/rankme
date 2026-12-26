@@ -24,7 +24,7 @@ For B2B teams evaluating **Webflow code ownership limitations**, the real questi
 
 ## We want to own our website code and host it independently instead of depending on Webflow. What do we gain and lose by moving to Next.js?
 
-Stuck with Webflow vendor lock-in, export limits, and zero infrastructure control? See what B2B teams gain and give up when moving to owned Next.js code.
+You gain a portable GitHub repository, full control over HTTP headers and redirects, automated SEO checks on every deploy, and freedom to switch hosts or developers without rebuilding. You give up drag-and-drop visual layout edits and a zero-config managed runtime—marketers still edit content in Markdown or a headless CMS, while engineers handle templates, dependency updates, and CI/CD.
 
 ## What You Actually Control (And What Stays Locked)
 

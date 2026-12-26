@@ -179,6 +179,6 @@ Verify server-rendered mobile rendering times and implement enterprise structure
 
 A high-traffic website that fails to generate qualified sales pipeline is a depreciating marketing asset that wastes sales development resources and misleads executive leadership.
 
-By aligning your content architecture with commercial buyer intent, eliminating cognitive messaging friction, and engineering custom Next.js digital pathways, your website becomes the most reliable revenue driver in your organization.
+By aligning your content architecture with commercial buyer intent, eliminating cognitive messaging friction, and engineering modern digital pathways, your website becomes the most reliable revenue driver in your organization.
 
 Review our transparent [pricing packages](/pricing) or book a strategic infrastructure review with our senior partners via our [consultation calendar](/contact). We help ambitious enterprise brands turn digital visibility into closed-won commercial revenue.

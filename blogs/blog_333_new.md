@@ -1,5 +1,5 @@
 ---
-SEO Title: Replacing 12-Field Contact Forms With Frictionless React Qua
+SEO Title: Multi-Step Lead Qualification Forms for B2B | Rankur
 Meta Description: Long 12-field contact forms kill demo requests. See how multi-step React qualification forms filter better leads and lift B2B conversions.
 Slug: replace-12-field-forms-frictionless-react-qualification-333
 Primary Keyword: multi step lead qualification form

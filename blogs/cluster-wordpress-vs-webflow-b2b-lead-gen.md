@@ -24,7 +24,7 @@ Comparing **WordPress vs Webflow for B2B lead generation** protects you from tra
 
 ## Should an established B2B lead-generation website move from WordPress to Webflow if it relies on Gravity Forms and custom blocks?
 
-Running an established B2B lead-gen site on WordPress and pitched a move to Webflow? Compare custom forms, SEO migration risk, and lead routing first.
+Not unless you are ready to replace your form stack and map every redirect carefully. Webflow's native forms are basic, so Gravity Forms conditional logic and CRM routing require third-party tools or custom JavaScript, and WordPress trailing-slash URLs change automatically. Stay on WordPress if your pipeline converts reliably; pick Next.js if you want custom forms without plugin bloat.
 
 ## Where Lead-Gen Teams Feel the Difference
 
@@ -72,7 +72,7 @@ Check [web.dev's guide to form best practices](https://web.dev/learn/forms) when
 
 - Stay on (or pick) **WordPress** if you rely heavily on complex multi-step forms, custom backend integrations, or a large established blog archive.
 - Pick **Webflow** if your marketing team wants clean visual landing pages under ~150 pages with minimal dev maintenance.
-- Move to **Next.js** when you outgrow *both*—needing sub-second performance, full repository ownership, and custom SEO/GEO architecture at scale.\
+- Move to **Next.js** when you outgrow *both*—needing sub-second performance, full repository ownership, and custom SEO/GEO architecture at scale.
 
 
 ---

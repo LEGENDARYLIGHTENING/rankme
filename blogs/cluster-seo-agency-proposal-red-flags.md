@@ -24,7 +24,7 @@ Checking these **SEO agency proposal red flags** takes five minutes and saves mo
 
 ## How can we tell credible technical deliverables and case studies from vague promises when reviewing SEO and web agency proposals?
 
-Reviewing web development or SEO agency proposals? Separate concrete deliverables and inspectable proof from guaranteed rankings and vague fluff.
+Look for named execution staff, specific deliverable counts, live inspectable URLs, and 100% client ownership of your repo, DNS, and GA4. Treat guaranteed rankings, vague "ongoing optimization" lines, and anonymous chart screenshots as red flags. Before signing, test one portfolio URL in PageSpeed Insights, inspect its raw HTML, and request one anonymized technical ticket the team actually shipped.
 
 ## Red Flag vs Green Flag Checklist
 

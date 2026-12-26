@@ -68,7 +68,7 @@ When you ask for basic B2B commercial features (such as an interactive ROI calcu
 Every minor modification requires additional billable hours. The $4,500 project quickly balloons to $12,000, and delivery stretches from three weeks to five months.
 
 ### Stage 4: The Inevitable Post-Launch Rebuild
-The site finally launches. It looks visually passable on a custom Next.js desktop monitor in the agency's office. 
+The site finally launches. It looks visually passable on a fast desktop monitor in the agency's office. 
 
 In the real world, mobile load times soar past 4 seconds, bounce rates spike to 70%, and inbound demo volume dries up. 
 
@@ -167,4 +167,4 @@ In modern B2B sales, your website is the foundation of your company's enterprise
 +-------------------------------------------------------------------------------+
 ```
 
-By investing in custom Next.js custom architecture, clear commercial positioning, and intelligent qualification funnels, your company commands enterprise authority, protects its sales pipeline, and generates compounding financial returns for years to come. Explore our [B2B web development services](/services) to see how we build sites meant to last.
+By investing in custom Next.js architecture, clear commercial positioning, and intelligent qualification funnels, your company commands enterprise authority, protects its sales pipeline, and generates compounding financial returns for years to come. Explore our [B2B web development services](/services) to see how we build sites meant to last.

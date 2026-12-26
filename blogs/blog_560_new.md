@@ -1,5 +1,5 @@
 ---
-SEO Title: How Third-Party Script Optimization Prevents Main Thread Blo
+SEO Title: Third-Party Script Optimization for Faster Sites | Rankur
 Meta Description: How Third-Party Script Optimization Prevents Main Thread Blocking. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
 Slug: third-party-script-optimization-main-thread-560
 Primary Keyword: third party script performance

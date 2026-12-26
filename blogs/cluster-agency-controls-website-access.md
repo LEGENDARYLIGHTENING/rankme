@@ -24,7 +24,7 @@ When an **agency controls website access**, follow a calm recovery order so you 
 
 ## Our previous agency controls our domain, hosting, and CMS and won't give us admin access. What should we secure first?
 
-Previous web or SEO agency controls your domain, hosting, or CMS and refuses to hand over access? Secure your critical accounts in the right order.
+Start with your domain registrar and DNS zone, because whoever controls DNS controls both website routing and company email. Export MX, SPF, DKIM, and DMARC records immediately, then verify Google Search Console independently with a TXT record. Next, pull full hosting and CMS backups while documenting every transfer request in writing.
 
 ## Priority Recovery Order (Most Critical First)
 

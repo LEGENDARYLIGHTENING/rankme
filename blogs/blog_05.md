@@ -46,7 +46,7 @@ Converting LinkedIn attention into closed-won B2B revenue requires a disciplined
 |                  |                                                            |
 | [Stage 2: Profile as a Landing Page]-> Crisp positioning, clear proof, 1 link |
 |                  |                                                            |
-| [Stage 3: Server-Rendered Website Asset] -> Fast custom Next.js landing diagnostic |
+| [Stage 3: Server-Rendered Website Asset] -> Fast focused landing diagnostic |
 |                  |                                                            |
 | [Stage 4: 2-Step Calendar Booking]  -> Immediate qualification within 48 hours|
 +-------------------------------------------------------------------------------+

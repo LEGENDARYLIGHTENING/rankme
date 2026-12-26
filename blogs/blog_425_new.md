@@ -1,5 +1,5 @@
 ---
-SEO Title: How Core Web Vitals Directly Impact Enterprise B2B Deal Velo
+SEO Title: How Core Web Vitals Affect B2B Deal Velocity | Rankur
 Meta Description: How Core Web Vitals Directly Impact Enterprise B2B Deal Velocity. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
 Slug: core-web-vitals-impact-b2b-deal-velocity-425
 Primary Keyword: website speed b2b conversion rate

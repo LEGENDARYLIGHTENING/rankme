@@ -1,5 +1,5 @@
 ---
-SEO Title: Replacing 12-Field Contact Forms With Frictionless React Qua
+SEO Title: Interactive Lead Qualification Form Guide | Rankur
 Meta Description: Replacing 12-Field Contact Forms With Frictionless React Qualification. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
 Slug: replace-12-field-forms-frictionless-react-qualification-377
 Primary Keyword: interactive lead qualification form

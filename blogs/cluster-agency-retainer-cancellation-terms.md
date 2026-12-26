@@ -24,7 +24,7 @@ Checking **agency retainer cancellation terms** before signing keeps incentives 
 
 ## Our SEO agency requires a 60-day cancellation notice even though promised work isn't shipping. Which clauses should we review before signing?
 
-Stuck in a 60-day SEO retainer notice period while nothing ships? Review termination rights, deliverable accountability, and exit terms before signing.
+Review the initial lock-in term, notice period, auto-renewal window, and missed-deliverable clause first. Check whether ownership of code, content, and accounts transfers as work is produced or only after paying every disputed invoice. Also confirm in writing what exit handover includes, whether pause options exist, and that hosting, DNS, and analytics stay under your company's name.
 
 ## 5 Contract Terms to Read Carefully Before Signing
 
@@ -42,7 +42,7 @@ Stuck in a 60-day SEO retainer notice period while nothing ships? Review termina
 
 For technical website rebuilds, migrations, Search Console cleanups, and initial GEO setup, **you rarely need an open-ended annual retainer.** Fixed-scope milestones tie every payment to concrete, inspectable work you can verify on your live domain—instead of funding recurring monthly status calls.
 
-Combine this contract review with [SEO agency senior-to-junior handoff checks](/blog/seo-agency-proposal-red-flags) and [proposal red flags to spot early](/blog/seo-agency-proposal-red-flags).
+Combine this contract review with [proposal red flags and senior-to-junior handoff checks](/blog/seo-agency-proposal-red-flags) and [website source code ownership rights](/blog/website-source-code-ownership-rights).
 
 
 ---

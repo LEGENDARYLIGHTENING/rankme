@@ -1,5 +1,5 @@
 ---
-SEO Title: Why Next.js App Router Outperforms Monolithic Webflow for Sc
+SEO Title: Migrating From Webflow to Next.js App Router | Rankur
 Meta Description: Why Next.js App Router Outperforms Monolithic Webflow for Scale. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
 Slug: nextjs-app-router-outperforms-webflow-scale-803
 Primary Keyword: migrating from webflow to nextjs

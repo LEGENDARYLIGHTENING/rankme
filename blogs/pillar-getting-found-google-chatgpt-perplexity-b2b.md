@@ -34,7 +34,7 @@ Welcome to the era of **Generative Engine Optimization (GEO)**. This comprehensi
 
 ## How do B2B companies get found in Google, ChatGPT, and Perplexity simultaneously?
 
-Traditional SEO is no longer enough. Learn how B2B companies engineer their websites to rank on Google and get cited by ChatGPT, Perplexity, and Claude.
+B2B companies get found in Google, ChatGPT, and Perplexity simultaneously by pairing traditional SEO with four Generative Engine Optimization layers: 120–180 word factual content chunks, nested Schema.org JSON-LD entity graphs with `sameAs` links, fast edge-cached HTML delivery, and owned comparison hubs. Publishing a structured `/llms.txt` file also gives AI tools verified capabilities and credentials.
 
 ## 1. The Dual Discovery Reality: Traditional SEO vs. Generative AI Search
 

@@ -1,5 +1,5 @@
 ---
-SEO Title: How to Ensure 100% IP and Source Code Ownership in Agency Co
+SEO Title: Website IP & Source Code Ownership in Contracts | Rankur
 Meta Description: Make sure you actually own your website before signing with an agency. Learn the exact contract clauses covering source code, domains, designs, and IP.
 Slug: ensure-100-percent-ip-source-code-ownership-agency-contracts-344
 Primary Keyword: website ip ownership contract

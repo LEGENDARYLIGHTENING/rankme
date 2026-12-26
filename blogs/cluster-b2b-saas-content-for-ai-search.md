@@ -24,7 +24,7 @@ Structuring **B2B SaaS content for AI search** means removing unnecessary ambigu
 
 ## How should a B2B SaaS website structure pricing, features and specs so ChatGPT can understand and cite them?
 
-Hiding pricing behind "Book a Demo" and locking product specs in gated PDFs makes your SaaS unreadable to AI search. Here is what to ungate safely.
+Publish core product facts in public, server-rendered HTML instead of gated PDFs, JS-only tabs, or vague slogans. State who the product is for in the first 50 words, list plain-text capabilities and integrations, share a pricing model with starting ranges, and define "best for / not for" boundaries. Add concise FAQs and comparison tables crawlers can extract.
 
 ## The 4 Information Patterns That Hide SaaS Products From AI
 
@@ -69,7 +69,7 @@ AI retrieval tools consistently favor **clear, ungated, plainly written facts** 
 | Client-side JS tabs/accordions | Invisible to non-rendering AI fetchers | Render core documentation and FAQs in server HTML |
 | Jargon-heavy headlines | Fails to match how buyers phrase prompts | State *who it is for, problem solved, and concrete output* plainly |
 
-Start with four high-signal ungated pages: **Integrations, Pricing/Scope, Security/Compliance, and 3–5 honest Comparison pages.** Those are the exact pages buyers and AI assistants cite during shortlist research.\
+Start with four high-signal ungated pages: **Integrations, Pricing/Scope, Security/Compliance, and 3–5 honest Comparison pages.** Those are the exact pages buyers and AI assistants cite during shortlist research.
 
 ---
 

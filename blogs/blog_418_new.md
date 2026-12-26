@@ -1,5 +1,5 @@
 ---
-SEO Title: Break-Even Calculator: How Many Extra Leads Justify a $50k S
+SEO Title: Website Redesign Break-Even ROI Calculator | Rankur
 Meta Description: Break-Even Calculator: How Many Extra Leads Justify a $50k Site Rebuild?. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
 Slug: break-even-calculator-50k-website-rebuild-418
 Primary Keyword: website redesign roi calculator

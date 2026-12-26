@@ -30,7 +30,7 @@ This guide provides the definitive **B2B Website Redesign Checklist for Founders
 
 ## What is the definitive website redesign checklist for B2B founders in 2026?
 
-Staring at falling graphs and asking how long for rankings to recover after migration? See the checks that speed recovery and stop silent launch leaks.
+A 2026 B2B website redesign checklist spans four phases: commercial positioning and break-even economics, technical architecture with a contractual sub-1.2s mobile LCP and under-50ms TTFB SLA, conversion engineering using two-step forms and 48-hour calendar windows, and SEO governance covering 1:1 single-hop 301 redirects, nested JSON-LD schema, `/llms.txt`, and 90-day Search Console monitoring.
 
 ## 1. Phase 1: Commercial Positioning & Economic Architecture
 
@@ -71,7 +71,7 @@ The single most common mistake in B2B redesigns is choosing an outdated, monolit
 | [ ] Mandate custom Next.js static edge generation over bloated CMS monoliths. |
 | [ ] Enforce sub-50ms server Time to First Byte (TTFB) across global CDN nodes.|
 | [ ] Pre-compile all imagery into modern WebP formats with explicit aspect ratios|
-| [ ] Isolate the public edge frontend from database exposure (zero attack surface|
+| [ ] Isolate the edge frontend from database exposure (zero attack surface).   |
 +-------------------------------------------------------------------------------+
 ```
 

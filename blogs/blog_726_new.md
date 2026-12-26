@@ -1,5 +1,5 @@
 ---
-SEO Title: Optimizing Largest Contentful Paint (LCP) for High-Traffic B
+SEO Title: Optimize Largest Contentful Paint (LCP) for B2B | Rankur
 Meta Description: Optimizing Largest Contentful Paint (LCP) for High-Traffic B2B Sites. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
 Slug: optimizing-largest-contentful-paint-lcp-high-traffic-b2b-726
 Primary Keyword: improve largest contentful paint
