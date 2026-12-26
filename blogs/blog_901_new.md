@@ -1,6 +1,6 @@
 ---
 SEO Title: Pricing Transparency & Enterprise RFQ Leads | Rankur
-Meta Description: Why Clear Starting Pricing Benchmarks Increase Enterprise RFQs. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
+Meta Description: Learn how transparent pricing ranges qualify enterprise RFQs faster, cut tire-kicker discovery calls, and improve B2B sales pipeline quality.
 Slug: why-clear-starting-pricing-benchmarks-increase-rfqs-901
 Primary Keyword: enterprise rfq lead generation
 Secondary Keywords: increase b2b quote requests, starting pricing anchor b2b, qualify enterprise buyers online

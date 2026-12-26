@@ -1,6 +1,6 @@
 ---
 SEO Title: Migrating From Webflow to Next.js App Router | Rankur
-Meta Description: Why Next.js App Router Outperforms Monolithic Webflow for Scale. Learn how B2B founders optimize website pipeline, page speed, and conversion friction.
+Meta Description: Step-by-step guide to migrating from Webflow to Next.js App Router: preserve URLs, redirects, Core Web Vitals, and full GitHub code ownership.
 Slug: nextjs-app-router-outperforms-webflow-scale-803
 Primary Keyword: migrating from webflow to nextjs
 Secondary Keywords: webflow scale limitations b2b, when to leave webflow, nextjs performance advantages
