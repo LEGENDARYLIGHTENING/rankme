@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { Component, useEffect, useRef, useState } from 'react';
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import './WorldGlobe3D.css';
@@ -8,11 +8,42 @@ import './WorldGlobe3D.css';
 const WorldGlobe3DCanvas = dynamic(() => import('./WorldGlobe3DCanvas'), {
   ssr: false,
   loading: () => (
-    <div style={{ color: '#64748B', fontSize: '0.85rem', fontWeight: 500 }}>
-      Loading 3D Globe…
+    <div className="wg-fallback" role="img" aria-label="Global B2B Edge Regions">
+      <div className="wg-fallback-ring" />
+      <span className="wg-fallback-label">Loading interactive map…</span>
     </div>
   ),
 });
+
+class GlobeErrorBoundary extends Component {
+  constructor(props) {
+    super(props);
+    this.state = { hasError: false };
+  }
+  static getDerivedStateFromError() {
+    return { hasError: true };
+  }
+  render() {
+    if (this.state.hasError) {
+      return this.props.fallback;
+    }
+    return this.props.children;
+  }
+}
+
+function canUseWebGL() {
+  if (typeof window === 'undefined') return false;
+  if (window.matchMedia && window.matchMedia('(max-width: 768px)').matches) return false;
+  try {
+    const canvas = document.createElement('canvas');
+    return Boolean(
+      window.WebGLRenderingContext &&
+        (canvas.getContext('webgl2') || canvas.getContext('webgl') || canvas.getContext('experimental-webgl'))
+    );
+  } catch {
+    return false;
+  }
+}
 
 const MARKET_HUBS = [
   { id: 'us', label: 'US · New York', lat: 40.71, lng: -74.0 },
@@ -24,9 +55,48 @@ const MARKET_HUBS = [
 
 export default function WorldGlobe3D() {
   const [selectedHub, setSelectedHub] = useState(MARKET_HUBS[0]);
+  const [shouldLoadGlobe, setShouldLoadGlobe] = useState(false);
+  const [webglReady, setWebglReady] = useState(false);
+  const sectionRef = useRef(null);
+
+  useEffect(() => {
+    setWebglReady(canUseWebGL());
+    const el = sectionRef.current;
+    if (!el || typeof IntersectionObserver === 'undefined') return;
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setShouldLoadGlobe(true);
+          io.disconnect();
+        }
+      },
+      { rootMargin: '200px' }
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+
+  const staticFallback = (
+    <div className="wg-fallback" aria-label={`Active market hub: ${selectedHub.label}`}>
+      <div className="wg-fallback-ring" />
+      <div className="wg-fallback-hubs">
+        {MARKET_HUBS.map((hub) => (
+          <button
+            key={hub.id}
+            type="button"
+            onClick={() => setSelectedHub(hub)}
+            className={`wg-fallback-chip ${selectedHub.id === hub.id ? 'wg-fallback-chip--active' : ''}`}
+          >
+            {hub.label}
+          </button>
+        ))}
+      </div>
+      <span className="wg-fallback-label">Edge-served in 5 global B2B regions</span>
+    </div>
+  );
 
   return (
-    <section className="wg-section" id="global-3d-globe">
+    <section className="wg-section" id="global-3d-globe" ref={sectionRef}>
       <div className="container">
         <div className="wg-shell">
           <div className="wg-copy">
@@ -77,8 +147,14 @@ export default function WorldGlobe3D() {
           </div>
 
           <div className="wg-canvas-wrap">
-            <WorldGlobe3DCanvas activeHub={selectedHub} />
-            <span className="wg-hint">Drag 3D globe to rotate · Hover &amp; inspect</span>
+            {shouldLoadGlobe && webglReady ? (
+              <GlobeErrorBoundary fallback={staticFallback}>
+                <WorldGlobe3DCanvas activeHub={selectedHub} />
+                <span className="wg-hint">Drag 3D globe to rotate · Hover &amp; inspect</span>
+              </GlobeErrorBoundary>
+            ) : (
+              staticFallback
+            )}
           </div>
         </div>
       </div>
