@@ -60,8 +60,8 @@ export default function CaseStudies() {
       />
 
       <ClientTrustBar
-        title="Featured Client Platform"
-        subtitle="Rebuilt from WordPress to Next.js 16 with React 19 (App Router) and hosted on Vercel."
+        title="Featured Client Platforms"
+        subtitle="Production Next.js platforms built for live organizations and search-driven directories, hosted on Vercel."
       />
 
       {/* 01 · Client Build: Wafa Educational & Charitable Trust */}
@@ -187,7 +187,119 @@ export default function CaseStudies() {
         </div>
       </section>
 
-      {/* 02 · Live Reference Architecture: rankursite.com */}
+      {/* 02 · Client Build: TechoMails */}
+      <section
+        className="case-full"
+        id="techomails-case-study"
+        style={{ borderBottom: '1px solid var(--color-border)', padding: 'var(--space-5xl) 0' }}
+      >
+        <div className="container">
+          <div className="case-full__verified-banner">
+            <span className="case-full__verified-pulse"></span>
+            Live Directory Platform · Inspectable
+          </div>
+          <p className="section-label">02 · Live Directory Build</p>
+          <h2 className="section-title" style={{ textAlign: 'left', margin: '0 0 var(--space-md) 0' }}>
+            TechoMails: Consumer Home Tech Troubleshooting Directory
+          </h2>
+
+          <div className="case-full__layout">
+            <div
+              className="case-full__image"
+              style={{
+                position: 'relative',
+                overflow: 'hidden',
+                minHeight: '340px',
+                borderRadius: '16px',
+                border: '1px solid var(--color-border)',
+                background: 'linear-gradient(135deg, #f8fafc 0%, #eff6ff 55%, #f1f5f9 100%)',
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                justifyContent: 'center',
+                padding: '2.5rem',
+                textAlign: 'center',
+              }}
+            >
+              <div
+                style={{
+                  width: '72px',
+                  height: '72px',
+                  borderRadius: '14px',
+                  background: '#2563eb',
+                  color: '#ffffff',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  fontSize: '2rem',
+                  fontWeight: 900,
+                  marginBottom: '1rem',
+                  boxShadow: '0 10px 28px rgba(37, 99, 235, 0.22)',
+                }}
+              >
+                T
+              </div>
+              <span style={{ color: '#0f172a', fontWeight: 800, fontSize: '1.35rem', letterSpacing: '-0.02em' }}>
+                Techo<span style={{ color: '#2563eb' }}>Mails</span>
+              </span>
+              <span style={{ color: '#475569', fontSize: '0.9rem', marginTop: '0.35rem', marginBottom: '1.25rem' }}>
+                Live Directory · https://techomails.com/
+              </span>
+              <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', justifyContent: 'center', marginBottom: '1.35rem' }}>
+                <span style={{ fontSize: '0.78rem', padding: '0.3rem 0.7rem', borderRadius: '999px', background: '#ffffff', border: '1px solid #cbd5e1', color: '#0f172a', fontWeight: 600 }}>Next.js 14</span>
+                <span style={{ fontSize: '0.78rem', padding: '0.3rem 0.7rem', borderRadius: '999px', background: '#ffffff', border: '1px solid #cbd5e1', color: '#0f172a', fontWeight: 600 }}>100 Guides</span>
+                <span style={{ fontSize: '0.78rem', padding: '0.3rem 0.7rem', borderRadius: '999px', background: '#ffffff', border: '1px solid #cbd5e1', color: '#0f172a', fontWeight: 600 }}>106 Sitemap URLs</span>
+              </div>
+              <a
+                href="https://techomails.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn--secondary"
+                style={{ fontSize: '0.85rem', padding: '0.6rem 1.25rem' }}
+              >
+                Visit Live Site &rarr;
+              </a>
+            </div>
+
+            <div className="case-full__content">
+              <div className="case-full__tech-pills">
+                <span className="case-full__tech-pill">Consumer Tech Directory</span>
+                <span className="case-full__tech-pill">Next.js 14 + React 18</span>
+                <span className="case-full__tech-pill">Tailwind CSS</span>
+                <span className="case-full__tech-pill">JSON-LD + llms.txt</span>
+              </div>
+
+              <h3>What Was Built</h3>
+              <ul>
+                <li>
+                  <strong>Structured Troubleshooting Directory:</strong> Built an independent home-technology reference publication covering printers, TV inputs, Wi-Fi routers, broadband gateways, and email recovery for everyday users and seniors across the US, UK, Canada, and Australia.
+                </li>
+                <li>
+                  <strong>Programmatic Content Architecture:</strong> Organized 100 step-by-step troubleshooting guides with dynamic App Router routes, callback advisory intake, and regulatory disclosure pages.
+                </li>
+                <li>
+                  <strong>Search &amp; AI Crawler Readiness:</strong> Configured canonical metadata, <code>robots.js</code>, dynamic <code>sitemap.xml</code> (106 URLs), <code>llms.txt</code>, and <code>Organization</code> + <code>WebSite</code> JSON-LD structured data.
+                </li>
+              </ul>
+
+              <div className="case-full__live-box">
+                <span className="case-full__live-box-title">Live Platform</span>
+                <p>Deployed on Vercel and inspectable live at:</p>
+                <a
+                  href="https://techomails.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="case-full__live-link"
+                >
+                  https://techomails.com/ &rarr;
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 03 · Live Reference Architecture: rankursite.com */}
       <section
         className="case-full"
         id="rankur-reference-architecture"
@@ -202,7 +314,7 @@ export default function CaseStudies() {
             <span className="case-full__verified-pulse"></span>
             In-House Reference Build · Inspectable Live
           </div>
-          <p className="section-label">02 · Live B2B Reference Architecture</p>
+          <p className="section-label">03 · Live B2B Reference Architecture</p>
           <h2 className="section-title" style={{ textAlign: 'left', margin: '0 0 var(--space-md) 0' }}>
             Rankur (rankursite.com): Automated Technical SEO &amp; Edge Governance
           </h2>

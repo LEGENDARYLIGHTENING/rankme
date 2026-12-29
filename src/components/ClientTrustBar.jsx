@@ -18,10 +18,52 @@ const platformsBuilt = [
       />
     ),
   },
+  {
+    id: 'techomails',
+    name: 'TechoMails',
+    url: 'https://techomails.com/',
+    niche: 'Consumer Home Tech Troubleshooting Directory & Advisory',
+    badge: 'Live Platform · Next.js Directory & 100 Guides',
+    external: true,
+    renderLogo: () => (
+      <div
+        aria-label="TechoMails logo"
+        style={{
+          display: 'inline-flex',
+          alignItems: 'center',
+          gap: '0.5rem',
+          fontWeight: 900,
+          fontSize: '1.25rem',
+          letterSpacing: '-0.02em',
+          color: '#0f172a',
+        }}
+      >
+        <span
+          style={{
+            width: '32px',
+            height: '32px',
+            borderRadius: '7px',
+            backgroundColor: '#2563eb',
+            color: '#ffffff',
+            display: 'inline-flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            fontWeight: 900,
+            fontSize: '1rem',
+          }}
+        >
+          T
+        </span>
+        <span>
+          Techo<span style={{ color: '#2563eb' }}>Mails</span>
+        </span>
+      </div>
+    ),
+  },
 ];
 
 export default function ClientTrustBar({
-  title = "Featured Client Platform",
+  title = "Featured Client Platforms",
   subtitle = "Custom digital infrastructure engineered with Next.js and structured search architecture.",
 }) {
   return (
@@ -30,13 +72,20 @@ export default function ClientTrustBar({
         <div className="client-trust-bar__header">
           <span className="client-trust-bar__meta-tag">
             <span className="client-trust-bar__live-dot"></span>
-            Client Build · Live Platform
+            Client Builds · Live Platforms
           </span>
           <h2 className="client-trust-bar__title">{title}</h2>
           <p className="client-trust-bar__subtitle">{subtitle}</p>
         </div>
 
-        <div className="client-trust-bar__grid" style={{ gridTemplateColumns: 'minmax(320px, 720px)', justifyContent: 'center' }}>
+        <div
+          className="client-trust-bar__grid"
+          style={{
+            gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))',
+            maxWidth: '920px',
+            margin: '0 auto',
+          }}
+        >
           {platformsBuilt.map((item) => (
             <a
               key={item.id}

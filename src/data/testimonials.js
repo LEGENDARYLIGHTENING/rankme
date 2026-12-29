@@ -14,6 +14,18 @@ export const TESTIMONIALS = [
     relationship: 'client',
     consent: true,
   },
+  {
+    id: 'techomails',
+    quote:
+      'Built as an independent household technology troubleshooting directory in Next.js featuring 100 structured guides across printers, TVs, Wi-Fi routers, and email recovery.',
+    name: 'TechoMails',
+    role: 'Consumer Tech Directory',
+    company: 'TechoMails',
+    domain: 'https://techomails.com/',
+    linkedin: '',
+    relationship: 'client',
+    consent: true,
+  },
 ];
 
 export const APPROVED_TESTIMONIALS = TESTIMONIALS.filter(
