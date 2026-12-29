@@ -1,0 +1,64 @@
+/* =============================================
+   GLOWING CURVED EDGE TRANSITION
+   ============================================= */
+.glowing-edge {
+  position: relative;
+  width: 100%;
+  height: clamp(86px, 11vw, 150px);
+  background-color: var(--ge-bottom, #0F172A);
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.glowing-edge__top {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    var(--ge-top, #FFFFFF) 0%,
+    var(--ge-top, #FFFFFF) 42%,
+    transparent 100%
+  );
+}
+
+.glowing-edge__curve-wrap {
+  position: absolute;
+  left: -12%;
+  right: -12%;
+  bottom: -48%;
+  height: 120%;
+  transform-origin: center bottom;
+  will-change: transform;
+}
+
+.glowing-edge__glow {
+  position: absolute;
+  inset: -14px 4% auto;
+  height: 82%;
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+  background: radial-gradient(
+    ellipse 62% 58% at 50% 24%,
+    var(--ge-glow, rgba(16, 185, 129, 0.55)) 0%,
+    rgba(16, 185, 129, 0.22) 38%,
+    transparent 74%
+  );
+  filter: blur(42px);
+  opacity: 0.95;
+}
+
+.glowing-edge__arc {
+  position: absolute;
+  inset: 14px 0 0;
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+  background-color: var(--ge-bottom, #0F172A);
+  box-shadow:
+    0 -2px 26px var(--ge-glow, rgba(16, 185, 129, 0.55)),
+    0 -1px 0 rgba(167, 243, 208, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glowing-edge__curve-wrap {
+    transform: none;
+  }
+}

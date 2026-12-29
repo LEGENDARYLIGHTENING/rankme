@@ -2,11 +2,13 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Compass, Code2, Search, FileText, BarChart3, Cpu, Factory, Briefcase, HeartHandshake } from 'lucide-react';
+import { Cpu, Factory, Briefcase, HeartHandshake } from 'lucide-react';
 import HeroSection from '../components/HeroSection';
 import ClientTrustBar from '../components/ClientTrustBar';
 import TechStackBar from '../components/TechStackBar';
-import SpotlightCard from '../components/SpotlightCard';
+import GlowingEdge from '../components/GlowingEdge';
+import MinimalBentoGrid from '../components/MinimalBentoGrid';
+import StackingPanels from '../components/StackingPanels';
 import ProcessSteps from '../components/ProcessSteps';
 import Testimonials from '../components/Testimonials';
 import Guarantee from '../components/Guarantee';
@@ -40,53 +42,6 @@ const portfolioShowcases = [
       { value: 'Vercel Edge', label: 'Prerendered Pages' },
       { value: 'Live Platform', label: 'wafatrustindia.org' },
     ],
-  },
-];
-
-const capabilities = [
-  {
-    icon: Compass,
-    title: 'Clear Positioning & Messaging',
-    badge: 'Discovery & Copy',
-    description:
-      'Most B2B sites bury what they actually sell under vague buzzwords. I rewrite your homepage and service pages so buyers understand your offer in five seconds.',
-    deliverables: ['Above-the-Fold Positioning', 'Buyer Intent Alignment', 'Plain-English Service Copy'],
-  },
-  {
-    icon: Code2,
-    title: 'Custom Next.js Websites You Own',
-    badge: 'Engineering & Speed',
-    description:
-      'Built from scratch for B2B and mission-driven teams. You get fast server-rendered pages, simple demo booking flows, and 100% GitHub code ownership without plugin bloat.',
-    deliverables: ['Custom Next.js Architecture', 'Clean Lead Capture Flows', '100% Client Code Ownership'],
-  },
-  {
-    icon: Search,
-    title: 'Google SEO & AI Search Visibility',
-    badge: 'SEO & GEO',
-    description:
-      'Built so Google, ChatGPT, and Perplexity can read and cite your pages accurately. I fix crawl errors, add structured schema, and protect rankings during redesigns.',
-    deliverables: [
-      'Clean Crawlability for Google & AI Bots',
-      'Structured JSON-LD Service Schema',
-      'Intent-Mapped Commercial Pages',
-    ],
-  },
-  {
-    icon: FileText,
-    title: 'Bottom-of-Funnel Content That Converts',
-    badge: 'Content Equity',
-    description:
-      'I skip high-volume filler blogs and focus on comparison pages, migration guides, and proof-backed articles for buyers actively comparing options.',
-    deliverables: ['Solution & Comparison Pages', 'Buyer Decision Guides', 'Clean Internal Linking'],
-  },
-  {
-    icon: BarChart3,
-    title: 'Conversion & Analytics Setup',
-    badge: 'Analytics & CRO',
-    description:
-      'I turn existing traffic into qualified inquiries with cleaner page layouts and privacy-compliant conversion tracking.',
-    deliverables: ['2-Step Lead Capture Forms', 'Qualified Lead Routing', 'GA4 Conversion Event Setup'],
   },
 ];
 
@@ -279,70 +234,24 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Aceternity Bento Capabilities Section */}
-      <section className="services-overview" id="services-overview" style={{ padding: 'var(--space-5xl) 0', backgroundColor: 'var(--color-dark-surface)' }}>
-        <div className="container">
-          <div style={{ textAlign: 'center', maxWidth: '780px', margin: '0 auto var(--space-4xl)' }}>
-            <div className="aceternity-badge" style={{ margin: '0 auto var(--space-md)' }}>
-              <span className="aceternity-badge__dot"></span>
-              Proprietary Engineering Architecture
-            </div>
-            <h2 className="section-title" style={{ marginBottom: 'var(--space-md)' }}>
-              Engineered for Pipeline Velocity &amp; Market Dominance
-            </h2>
-            <p className="section-subtitle">
-              We eliminate low-converting agency templates and architect bespoke digital platforms engineered for clean technical SEO, <Link href="/blog/geo-optimization-saas-ai-search-2026" style={{ color: 'var(--color-gold)', textDecoration: 'underline' }}>generative AI citation readiness</Link>, and B2B buyer conversion.
-            </p>
-          </div>
+      {/* Glowing curved edge into minimal bento grid */}
+      <GlowingEdge
+        topColor="#FFFFFF"
+        bottomColor="#0F172A"
+        glowColor="rgba(16, 185, 129, 0.6)"
+      />
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 340px), 1fr))', gap: 'var(--space-xl)' }}>
-            {capabilities.map((service, i) => (
-              <SpotlightCard key={i} style={{ padding: 'var(--space-2xl)' }}>
-                <div style={{ display: 'flex', flexDirection: 'column', height: '100%', justifyContent: 'space-between' }}>
-                  <div>
-                    <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 'var(--space-lg)' }}>
-                      <div style={{
-                        width: '46px',
-                        height: '46px',
-                        borderRadius: '12px',
-                        backgroundColor: 'rgba(201, 168, 76, 0.08)',
-                        border: '1px solid rgba(201, 168, 76, 0.25)',
-                        display: 'flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        color: 'var(--color-gold)',
-                      }}>
-                        {React.createElement(service.icon, { size: 24, strokeWidth: 1.8 })}
-                      </div>
-                      <span className="cert-skill-tag" style={{ color: 'var(--color-gold)', borderColor: 'rgba(201, 168, 76, 0.3)' }}>
-                        {service.badge}
-                      </span>
-                    </div>
+      <MinimalBentoGrid />
 
-                    <h3 style={{ fontSize: '1.25rem', color: 'var(--color-white)', fontWeight: 700, marginBottom: 'var(--space-sm)', lineHeight: '1.35' }}>
-                      {service.title}
-                    </h3>
-                    <p style={{ color: 'var(--color-text-muted)', fontSize: '0.92rem', lineHeight: '1.7', marginBottom: 'var(--space-xl)' }}>
-                      {service.description}
-                    </p>
+      {/* Glowing curved edge back to light editorial surface */}
+      <GlowingEdge
+        topColor="#0F172A"
+        bottomColor="#FFFFFF"
+        glowColor="rgba(16, 185, 129, 0.45)"
+      />
 
-                    <div style={{ marginBottom: 'var(--space-xl)' }}>
-                      <p style={{ fontSize: '0.78rem', textTransform: 'uppercase', letterSpacing: '0.06em', color: 'var(--color-text-muted)', marginBottom: '0.5rem', fontWeight: 600 }}>
-                        Key Deliverables:
-                      </p>
-                      <ul style={{ paddingLeft: '1.2rem', margin: 0, color: 'var(--color-text-muted)', fontSize: '0.88rem', display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
-                        {service.deliverables.map((del, dIdx) => (
-                          <li key={dIdx}>{del}</li>
-                        ))}
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </SpotlightCard>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* Alternating tilted stacking service panels */}
+      <StackingPanels />
 
       <WorldGlobe3D />
 
