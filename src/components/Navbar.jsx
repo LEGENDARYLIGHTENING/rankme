@@ -25,7 +25,7 @@ const navLinks = [
     to: '/services',
     label: 'Services',
     panel: {
-      eyebrow: 'Core Capabilities',
+      eyebrow: 'Core Services',
       width: 500,
       items: [
         { to: '/services', title: 'All Services', desc: 'End-to-end Next.js builds, SEO, GEO, and conversion tracking.' },

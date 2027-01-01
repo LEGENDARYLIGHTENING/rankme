@@ -5,7 +5,7 @@ import JsonLd, { buildBreadcrumbSchema } from '../../src/components/JsonLd';
 export const metadata = constructMetadata({
   title: 'B2B Web Architecture & Client Case Studies | Rankur',
   description:
-    'Case study of the Wafa Educational & Charitable Trust website rebuild from WordPress to Next.js 16 with React 19 (App Router), hosted on Vercel.',
+    'Case studies of Wafa Educational & Charitable Trust (WordPress to Next.js 16 rebuild) and TechoMails (Next.js home tech directory with 100 structured guides).',
   canonical: '/case-studies',
 });
 
